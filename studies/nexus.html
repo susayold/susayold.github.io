@@ -1,0 +1,1562 @@
+<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';style-src 'unsafe-inline';script-src 'unsafe-inline'">
+<title>CreditRisk Nexus · Cards | Mỹ</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:14px/1.52 "Segoe UI",Arial,sans-serif;color:#143049;background:#f2f5f7;font-variant-numeric:tabular-nums}header{color:#fff;background:#102e42}main,header div{width:min(1220px,94%);margin:auto;padding:21px 0}.row,header div{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px}header b{font-size:19px;letter-spacing:1px}i{color:#5de5be;font-style:normal}header span{color:#c7d9e3}h1,h2,p{margin:0}h1{font-size:26px;letter-spacing:-.6px}h2{font-size:17px}p,small,footer{color:#526c80}article{padding:19px;background:#fff;border-radius:11px;min-width:0;border:1px solid #dae5e9}.grid,.kpi{display:grid;grid-template-columns:1.35fr 1fr;gap:14px;margin:16px 0}.kpi{grid-template-columns:repeat(4,1fr)}.value{font-size:27px;font-weight:660;margin:5px 0}.scroll{overflow:auto}table{border-collapse:collapse;width:100%;margin-top:12px;font-size:13px}td,th{padding:10px 8px;border-bottom:1px solid #e4edf0;white-space:nowrap;text-align:right}th{background:#f4f7f9;color:#486579}td:first-child,th:first-child{text-align:left}button{padding:10px 14px;font:inherit;cursor:pointer;color:inherit;border:1px solid #d1e1e8;border-radius:7px;background:white;font-weight:600}button.on{background:#114e5a;color:#fff}nav{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0}.hint{padding:12px 16px;background:#e2f3ec;border-left:4px solid #1d8778;color:#175d57;border-radius:6px}.REVIEW{background:#fff1cf;color:#7b450b;border-color:#de952a}.HOLD{color:#a02d1c;background:#ffe7e0;border-color:#bb4932}.pill{display:inline-block;font-size:11px;border-radius:5px;font-weight:700;padding:4px 8px}svg{width:100%;display:block;margin:8px auto}text{fill:#536e7c;font:12px 'Segoe UI',Arial}footer{font-size:12px;margin:20px 0;overflow-wrap:anywhere}a{color:#106b67}.bar{display:flex;align-items:center;gap:8px;margin:14px 0}.bar span{width:130px}.bar div{background:#f0f4f6;flex:1}.bar b{display:block;height:10px;background:#0a897a;border-radius:2px}.item{padding:14px 0;border-bottom:1px solid #e4edf0}.item p{margin:5px 0}.num{color:#0c8172}@media(max-width:870px){.grid{grid-template-columns:1fr}.kpi{grid-template-columns:1fr 1fr}article{padding:13px}.value{font-size:22px}button{padding:8px;font-size:13px}.grid,.kpi{gap:8px}}@media print{nav,button{display:none}article{break-inside:avoid}}
+</style>
+<header><div><b><i>▥</i> NEXUS <i>/</i> RISKOPS 3</b><span>US CREDIT CARDS &nbsp; · &nbsp; FDIC BANKFIND</span></div></header>
+<main><div class="row"><div><h1>Danh mục thẻ tín dụng Mỹ</h1><p id="sub"></p></div><button onclick="print()">In báo cáo</button></div><div id="summary"></div><nav id="tabs"></nav><div id="body"></div><footer id="foot"></footer></main>
+<script>
+const D={
+  "alerts": [
+    {
+      "action": "Kiểm tra phân bố điểm và thay đổi danh sách ngân hàng.",
+      "driver": "",
+      "level": "REVIEW",
+      "limits": [
+        0.1,
+        0.25
+      ],
+      "metric": "score_psi",
+      "quarter": "20260930",
+      "value": 0.13763842684137387
+    },
+    {
+      "action": "Đối chiếu trường dữ liệu đóng góp lớn nhất với báo cáo gốc.",
+      "driver": "early",
+      "level": "REVIEW",
+      "limits": [
+        0.1,
+        0.25
+      ],
+      "metric": "feature_psi",
+      "quarter": "20260930",
+      "value": 0.18880925629819675
+    }
+  ],
+  "code": "4485188eb53b51690d21c7a91265c90c0345cc1b9a66abbe5a874bfbd6be44dd",
+  "event": "1e402b7449af5b5f1c25",
+  "limits": {
+    "abs_move_bp": [
+      10,
+      25
+    ],
+    "abs_oe_gap": [
+      0.15,
+      0.3
+    ],
+    "auc_drop": [
+      0.03,
+      0.06
+    ],
+    "auc_floor": [
+      0.8,
+      0.7
+    ],
+    "feature_psi": [
+      0.1,
+      0.25
+    ],
+    "score_psi": [
+      0.1,
+      0.25
+    ]
+  },
+  "model": "48cb2859a36936aaf525cc71627e7bbc14961db8a227e734bbd6df86018b6dbc",
+  "observed": "2026-12-12",
+  "periods": [
+    {
+      "market": {
+        "banks": 726,
+        "book": 1167253397,
+        "early": 0.015474714441974761,
+        "noncurrent": 0.017578852246424432
+      },
+      "model": {
+        "coverage": 0.9970326409495549,
+        "drift": {
+          "card_share": {
+            "after": 0.1543026706231454,
+            "before": 0.10006323110970597,
+            "bin": 0,
+            "part": 0.02287235660557524,
+            "psi": 0.06862005393600273
+          },
+          "early": {
+            "after": 0.18694362017804153,
+            "before": 0.10006323110970597,
+            "bin": 9,
+            "part": 0.05292220458291992,
+            "psi": 0.18787592811393905
+          },
+          "log_book": {
+            "after": 0.06824925816023739,
+            "before": 0.09990515333544103,
+            "bin": 3,
+            "part": 0.011674366821442366,
+            "psi": 0.02094076170474437
+          },
+          "nonaccrual": {
+            "after": 0.13649851632047477,
+            "before": 0.10006323110970597,
+            "bin": 2,
+            "part": 0.011783947785307322,
+            "psi": 0.01757463546468343
+          },
+          "noncurrent": {
+            "after": 0.17804154302670624,
+            "before": 0.10006323110970597,
+            "bin": 7,
+            "part": 0.04428172171486067,
+            "psi": 0.06559263636713061
+          },
+          "score": {
+            "after": 0.17804154302670624,
+            "before": 0.10006323110970597,
+            "bin": 9,
+            "part": 0.043780885217526815,
+            "psi": 0.10157290136410084
+          }
+        },
+        "eligible": 337,
+        "metrics": {
+          "actual": 0.1636904761904762,
+          "auc": 0.9440310579100615,
+          "baseline_auc": 0.9426075703655775,
+          "brier": 0.055231465259119934,
+          "events": 55,
+          "expected": 0.15509373745338936,
+          "n": 336,
+          "oe": 1.0554293092567353
+        },
+        "missing": 1,
+        "predicted": 0.15467366792197176,
+        "state": "MATURE"
+      },
+      "quarter": "20241231",
+      "source_hash": "1079493575a8dfc46e03fad2747fd95a17aa82fb94b089cc2395a27c9a09d57c"
+    },
+    {
+      "bridge": {
+        "delta_bp": -4.042594635180821,
+        "entries": 7,
+        "exits": 15,
+        "mix_bp": -0.08797979113852679,
+        "top": [
+          {
+            "cert": 4297,
+            "mix_bp": 0.1330762908696285,
+            "name": "CAPITAL ONE NATIONAL ASSN",
+            "net_bp": -1.553309905081904,
+            "rate0": 0.02789830383198116,
+            "rate1": 0.02658317630007514,
+            "share0": 0.12798560054222743,
+            "share1": 0.1284741199089813,
+            "status": "continuing",
+            "within_bp": -1.6863861959515325
+          },
+          {
+            "cert": 27314,
+            "mix_bp": -0.11995815070994846,
+            "name": "SYNCHRONY BANK",
+            "net_bp": -0.9826998948497871,
+            "rate0": 0.025661804430037818,
+            "rate1": 0.024570415492317484,
+            "share0": 0.07928869621443475,
+            "share1": 0.07881108184303978,
+            "status": "continuing",
+            "within_bp": -0.8627417441398387
+          },
+          {
+            "cert": 7213,
+            "mix_bp": -0.12562323803065192,
+            "name": "CITIBANK NATIONAL ASSN",
+            "net_bp": -0.3451978184996006,
+            "rate0": 0.01568384002248915,
+            "rate1": 0.015533323072187164,
+            "share0": 0.14628271842159393,
+            "share1": 0.14547788399349643,
+            "status": "continuing",
+            "within_bp": -0.21957458046894865
+          },
+          {
+            "cert": 628,
+            "mix_bp": -0.18295877164188853,
+            "name": "JPMORGAN CHASE BANK NA",
+            "net_bp": 0.2957503459938311,
+            "rate0": 0.011072249621755448,
+            "rate1": 0.011348025111847255,
+            "share0": 0.17440257661550418,
+            "share1": 0.1727704933889086,
+            "status": "continuing",
+            "within_bp": 0.47870911763571966
+          },
+          {
+            "cert": 27471,
+            "mix_bp": 0.06418904620680929,
+            "name": "AMERICAN EXPRESS NB",
+            "net_bp": -0.29151913984207767,
+            "rate0": 0.007837993730073708,
+            "rate1": 0.007450569651593264,
+            "share0": 0.09139379955901726,
+            "share1": 0.09223349972710213,
+            "status": "continuing",
+            "within_bp": -0.35570818604888693
+          },
+          {
+            "cert": 5649,
+            "mix_bp": 0.12980189284325425,
+            "name": "DISCOVER BANK",
+            "net_bp": -0.27376295433317255,
+            "rate0": 0.020775726597675133,
+            "rate1": 0.02031846435051744,
+            "share0": 0.08794089635020355,
+            "share1": 0.08857262501962496,
+            "status": "continuing",
+            "within_bp": -0.40356484717642677
+          },
+          {
+            "cert": 33124,
+            "mix_bp": 0.004834055893514173,
+            "name": "GOLDMAN SACHS BANK USA",
+            "net_bp": -0.25814497239891754,
+            "rate0": 0.022912255939778876,
+            "rate1": 0.021468926553672316,
+            "share0": 0.018209413701110864,
+            "share1": 0.018231197960213143,
+            "status": "continuing",
+            "within_bp": -0.2629790282924317
+          },
+          {
+            "cert": 34519,
+            "mix_bp": -0.002556935749306653,
+            "name": "MERRICK BANK",
+            "net_bp": -0.16140794487884208,
+            "rate0": 0.06662568147108425,
+            "rate1": 0.061618509226334835,
+            "share0": 0.0031744632395359824,
+            "share1": 0.0031704756347401605,
+            "status": "continuing",
+            "within_bp": -0.15885100912953543
+          },
+          {
+            "cert": 3511,
+            "mix_bp": 0.06963372811069392,
+            "name": "WELLS FARGO BANK NA",
+            "net_bp": -0.1518043401648853,
+            "rate0": 0.015068444695978211,
+            "rate1": 0.01461351108832201,
+            "share0": 0.04844021027937947,
+            "share1": 0.0489094093349722,
+            "status": "continuing",
+            "within_bp": -0.22143806827557924
+          },
+          {
+            "cert": 32188,
+            "mix_bp": 0.004986389393161147,
+            "name": "USAA FEDERAL SAVINGS BANK",
+            "net_bp": 0.11490032702591367,
+            "rate0": 0.015586499341011976,
+            "rate1": 0.016320918275841454,
+            "share0": 0.014950481227856303,
+            "share1": 0.014981736589559579,
+            "status": "continuing",
+            "within_bp": 0.10991393763275252
+          }
+        ],
+        "within_bp": -3.9546148440423066
+      },
+      "market": {
+        "banks": 718,
+        "book": 1116492731,
+        "early": 0.015004383400683332,
+        "noncurrent": 0.01717459278290635
+      },
+      "model": {
+        "coverage": 0.9753086419753086,
+        "drift": {
+          "card_share": {
+            "after": 0.040123456790123455,
+            "before": 0.09990515333544103,
+            "bin": 7,
+            "part": 0.05238617099280269,
+            "psi": 0.11254923458409072
+          },
+          "early": {
+            "after": 0.2006172839506173,
+            "before": 0.10006323110970597,
+            "bin": 9,
+            "part": 0.06812381577250011,
+            "psi": 0.17147435179643275
+          },
+          "log_book": {
+            "after": 0.06790123456790123,
+            "before": 0.09990515333544103,
+            "bin": 0,
+            "part": 0.011944917985440296,
+            "psi": 0.03551703999654738
+          },
+          "nonaccrual": {
+            "after": 0.12962962962962962,
+            "before": 0.10006323110970597,
+            "bin": 2,
+            "part": 0.00808571099171654,
+            "psi": 0.013561258900830066
+          },
+          "noncurrent": {
+            "after": 0.2006172839506173,
+            "before": 0.10006323110970597,
+            "bin": 7,
+            "part": 0.06881801734369346,
+            "psi": 0.1271735366820442
+          },
+          "score": {
+            "after": 0.19753086419753085,
+            "before": 0.10006323110970597,
+            "bin": 9,
+            "part": 0.0645560665088334,
+            "psi": 0.15783541568526968
+          }
+        },
+        "eligible": 324,
+        "metrics": {
+          "actual": 0.1550632911392405,
+          "auc": 0.9393105556829473,
+          "baseline_auc": 0.9464954521134297,
+          "brier": 0.06261605878294808,
+          "events": 49,
+          "expected": 0.15494904277444618,
+          "n": 316,
+          "oe": 1.0007373286259058
+        },
+        "missing": 8,
+        "predicted": 0.15920968115553402,
+        "state": "MATURE"
+      },
+      "quarter": "20250331",
+      "source_hash": "75fd6cdc4e3af399ad802686920d342531f7d3b64a6bedf910d7ab2d58874340"
+    },
+    {
+      "bridge": {
+        "delta_bp": -17.435096197646658,
+        "entries": 7,
+        "exits": 18,
+        "mix_bp": 2.7920592215026527,
+        "top": [
+          {
+            "cert": 5649,
+            "mix_bp": -17.996597238929986,
+            "name": "DISCOVER BANK",
+            "net_bp": -17.996597238929986,
+            "rate0": 0.02031846435051744,
+            "rate1": null,
+            "share0": 0.08857262501962496,
+            "share1": 0,
+            "status": "left",
+            "within_bp": 0.0
+          },
+          {
+            "cert": 4297,
+            "mix_bp": 20.573326616172267,
+            "name": "CAPITAL ONE NATIONAL ASSN",
+            "net_bp": 10.520076104536006,
+            "rate0": 0.02658317630007514,
+            "rate1": 0.02073660913112985,
+            "share0": 0.1284741199089813,
+            "share1": 0.21542855737608446,
+            "status": "continuing",
+            "within_bp": -10.05325051163626
+          },
+          {
+            "cert": 27314,
+            "mix_bp": -0.3153712811355653,
+            "name": "SYNCHRONY BANK",
+            "net_bp": -2.2668174772891416,
+            "rate0": 0.024570415492317484,
+            "rate1": 0.02207288237224089,
+            "share0": 0.07881108184303978,
+            "share1": 0.0774588134762046,
+            "status": "continuing",
+            "within_bp": -1.9514461961535763
+          },
+          {
+            "cert": 7213,
+            "mix_bp": 0.10133869437501328,
+            "name": "CITIBANK NATIONAL ASSN",
+            "net_bp": -1.95098006130935,
+            "rate0": 0.015533323072187164,
+            "rate1": 0.014125885865720144,
+            "share0": 0.14547788399349643,
+            "share1": 0.14616123798710542,
+            "status": "continuing",
+            "within_bp": -2.052318755684363
+          },
+          {
+            "cert": 628,
+            "mix_bp": 0.42545095545594325,
+            "name": "JPMORGAN CHASE BANK NA",
+            "net_bp": -1.3606408313578418,
+            "rate0": 0.011348025111847255,
+            "rate1": 0.01032584436839756,
+            "share0": 0.1727704933889086,
+            "share1": 0.17669642784970002,
+            "status": "continuing",
+            "within_bp": -1.786091786813785
+          },
+          {
+            "cert": 3510,
+            "mix_bp": -0.08148449923902892,
+            "name": "BANK OF AMERICA NA",
+            "net_bp": -0.9325363325267124,
+            "rate0": 0.013375981389938936,
+            "rate1": 0.012419844085012203,
+            "share0": 0.08932525687890036,
+            "share1": 0.08869349187244105,
+            "status": "continuing",
+            "within_bp": -0.8510518332876835
+          },
+          {
+            "cert": 57803,
+            "mix_bp": -0.7702692333963793,
+            "name": "ALLY BANK",
+            "net_bp": -0.7702692333963793,
+            "rate0": 0.03825622775800712,
+            "rate1": null,
+            "share0": 0.0020134479496221637,
+            "share1": 0,
+            "status": "left",
+            "within_bp": 0.0
+          },
+          {
+            "cert": 3511,
+            "mix_bp": -0.06011337918335483,
+            "name": "WELLS FARGO BANK NA",
+            "net_bp": -0.7413367866260764,
+            "rate0": 0.01461351108832201,
+            "rate1": 0.013214505224339274,
+            "share0": 0.0489094093349722,
+            "share1": 0.0484773743777697,
+            "status": "continuing",
+            "within_bp": -0.6812234074427216
+          },
+          {
+            "cert": 34519,
+            "mix_bp": 1.102517874225091,
+            "name": "MERRICK BANK",
+            "net_bp": 0.43509261104162344,
+            "rate0": 0.061618509226334835,
+            "rate1": 0.0457184645227191,
+            "share0": 0.0031704756347401605,
+            "share1": 0.0052247870909261675,
+            "status": "continuing",
+            "within_bp": -0.6674252631834675
+          },
+          {
+            "cert": 6548,
+            "mix_bp": 0.017973552655927053,
+            "name": "U S BANK NATIONAL ASSN",
+            "net_bp": -0.40591196378450983,
+            "rate0": 0.013988472074368565,
+            "rate1": 0.0123731722036831,
+            "share0": 0.02617372795058529,
+            "share1": 0.026310089343420648,
+            "status": "continuing",
+            "within_bp": -0.42388551644043687
+          }
+        ],
+        "within_bp": -20.227155419149298
+      },
+      "market": {
+        "banks": 707,
+        "book": 1141109656,
+        "early": 0.01437807130430592,
+        "noncurrent": 0.015431083163141684
+      },
+      "model": {
+        "coverage": 0.9814814814814815,
+        "drift": {
+          "card_share": {
+            "after": 0.043209876543209874,
+            "before": 0.09990515333544103,
+            "bin": 7,
+            "part": 0.04569178905146654,
+            "psi": 0.09320036518927907
+          },
+          "early": {
+            "after": 0.2037037037037037,
+            "before": 0.10006323110970597,
+            "bin": 9,
+            "part": 0.07176129773832388,
+            "psi": 0.18689629228713195
+          },
+          "log_book": {
+            "after": 0.07407407407407407,
+            "before": 0.09990515333544103,
+            "bin": 0,
+            "part": 0.007474739442518847,
+            "psi": 0.022817540343359193
+          },
+          "nonaccrual": {
+            "after": 0.13580246913580246,
+            "before": 0.10006323110970597,
+            "bin": 2,
+            "part": 0.011400095441523608,
+            "psi": 0.017367827564791712
+          },
+          "noncurrent": {
+            "after": 0.18518518518518517,
+            "before": 0.10006323110970597,
+            "bin": 7,
+            "part": 0.05158731402840871,
+            "psi": 0.07180521923169743
+          },
+          "score": {
+            "after": 0.17592592592592593,
+            "before": 0.10006323110970597,
+            "bin": 9,
+            "part": 0.04166368506412589,
+            "psi": 0.11656567742187778
+          }
+        },
+        "eligible": 324,
+        "metrics": {
+          "actual": 0.1540880503144654,
+          "auc": 0.9454517866626204,
+          "baseline_auc": 0.9324027008572946,
+          "brier": 0.06296651647433342,
+          "events": 49,
+          "expected": 0.14061554244467447,
+          "n": 318,
+          "oe": 1.0958109440504538
+        },
+        "missing": 6,
+        "predicted": 0.14580755099341347,
+        "state": "MATURE"
+      },
+      "quarter": "20250630",
+      "source_hash": "361fa00eb78e17b2d9010d393b695463fe84dcd405f2d35d3f33a78665e5e441"
+    },
+    {
+      "bridge": {
+        "delta_bp": 4.434987804112899,
+        "entries": 6,
+        "exits": 14,
+        "mix_bp": -0.10239822912193654,
+        "top": [
+          {
+            "cert": 4297,
+            "mix_bp": -0.15282225371416408,
+            "name": "CAPITAL ONE NATIONAL ASSN",
+            "net_bp": 2.2608869840429566,
+            "rate0": 0.02073660913112985,
+            "rate1": 0.021858900332034845,
+            "share0": 0.21542855737608446,
+            "share1": 0.21471100636828952,
+            "status": "continuing",
+            "within_bp": 2.4137092377571205
+          },
+          {
+            "cert": 27471,
+            "mix_bp": 0.018778875207912507,
+            "name": "AMERICAN EXPRESS NB",
+            "net_bp": 0.7811313973643743,
+            "rate0": 0.007237273232437491,
+            "rate1": 0.008061631947538847,
+            "share0": 0.09235550452655183,
+            "share1": 0.09260099758617928,
+            "status": "continuing",
+            "within_bp": 0.7623525221564618
+          },
+          {
+            "cert": 27314,
+            "mix_bp": -0.023925075415376716,
+            "name": "SYNCHRONY BANK",
+            "net_bp": 0.4500099941906973,
+            "rate0": 0.02207288237224089,
+            "rate1": 0.022685159189174013,
+            "share0": 0.0774588134762046,
+            "share1": 0.07735190497627595,
+            "status": "continuing",
+            "within_bp": 0.473935069606074
+          },
+          {
+            "cert": 628,
+            "mix_bp": 0.01963475125465754,
+            "name": "JPMORGAN CHASE BANK NA",
+            "net_bp": 0.3704851017392026,
+            "rate0": 0.01032584436839756,
+            "rate1": 0.010524299689624013,
+            "share0": 0.17669642784970002,
+            "share1": 0.1768847694860937,
+            "status": "continuing",
+            "within_bp": 0.3508503504845451
+          },
+          {
+            "cert": 3511,
+            "mix_bp": 0.13763321547355956,
+            "name": "WELLS FARGO BANK NA",
+            "net_bp": 0.23069528750992827,
+            "rate0": 0.013214505224339274,
+            "rate1": 0.013404449435048073,
+            "share0": 0.0484773743777697,
+            "share1": 0.04951147370461928,
+            "status": "continuing",
+            "within_bp": 0.09306207203636871
+          },
+          {
+            "cert": 34519,
+            "mix_bp": 0.040402757430673494,
+            "name": "MERRICK BANK",
+            "net_bp": 0.1818978326805799,
+            "rate0": 0.0457184645227191,
+            "rate1": 0.04840454644639985,
+            "share0": 0.0052247870909261675,
+            "share1": 0.005310638057686951,
+            "status": "continuing",
+            "within_bp": 0.1414950752499064
+          },
+          {
+            "cert": 7213,
+            "mix_bp": -0.16805339843163108,
+            "name": "CITIBANK NATIONAL ASSN",
+            "net_bp": -0.1543304711625284,
+            "rate0": 0.014125885865720144,
+            "rate1": 0.014135313116060567,
+            "share0": 0.14616123798710542,
+            "share1": 0.14497195087625092,
+            "status": "continuing",
+            "within_bp": 0.013722927269102682
+          },
+          {
+            "cert": 57570,
+            "mix_bp": -0.01739349139085772,
+            "name": "COMENITY CAPITAL BANK",
+            "net_bp": 0.12398532140741128,
+            "rate0": 0.037562281284049925,
+            "rate1": 0.03909112662115356,
+            "share0": 0.009270115228960958,
+            "share1": 0.00922473305518372,
+            "status": "continuing",
+            "within_bp": 0.141378812798269
+          },
+          {
+            "cert": 32188,
+            "mix_bp": 0.024949486630092794,
+            "name": "USAA FEDERAL SAVINGS BANK",
+            "net_bp": 0.10993577343128065,
+            "rate0": 0.015512013062747841,
+            "rate1": 0.01607459527486986,
+            "share0": 0.015027477779926876,
+            "share1": 0.015185452870911111,
+            "status": "continuing",
+            "within_bp": 0.08498628680118786
+          },
+          {
+            "cert": 57203,
+            "mix_bp": 0.21554092998889227,
+            "name": "BARCLAYS BANK DELAWARE",
+            "net_bp": 0.10701928371782345,
+            "rate0": 0.01644319202303905,
+            "rate1": 0.016068496364062868,
+            "share0": 0.028299646602937868,
+            "share1": 0.029625575465336795,
+            "status": "continuing",
+            "within_bp": -0.10852164627106882
+          }
+        ],
+        "within_bp": 4.537386033234807
+      },
+      "market": {
+        "banks": 699,
+        "book": 1151167512,
+        "early": 0.01548724474427315,
+        "noncurrent": 0.015874581943552974
+      },
+      "model": {
+        "coverage": 0.9937694704049844,
+        "drift": {
+          "card_share": {
+            "after": 0.17757009345794392,
+            "before": 0.10006323110970597,
+            "bin": 0,
+            "part": 0.043259714158066793,
+            "psi": 0.11965590231487735
+          },
+          "early": {
+            "after": 0.1806853582554517,
+            "before": 0.10006323110970597,
+            "bin": 9,
+            "part": 0.046367225517931224,
+            "psi": 0.11507430804928533
+          },
+          "log_book": {
+            "after": 0.07476635514018691,
+            "before": 0.09990515333544103,
+            "bin": 3,
+            "part": 0.007046630165513122,
+            "psi": 0.01822468781070897
+          },
+          "nonaccrual": {
+            "after": 0.1308411214953271,
+            "before": 0.10006323110970597,
+            "bin": 2,
+            "part": 0.00870142673709391,
+            "psi": 0.014324317534658333
+          },
+          "noncurrent": {
+            "after": 0.19003115264797507,
+            "before": 0.10006323110970597,
+            "bin": 7,
+            "part": 0.056790353383297826,
+            "psi": 0.08743809776159532
+          },
+          "score": {
+            "after": 0.17133956386292834,
+            "before": 0.10006323110970597,
+            "bin": 9,
+            "part": 0.03729757597335519,
+            "psi": 0.12420293664751579
+          }
+        },
+        "eligible": 321,
+        "metrics": {
+          "actual": 0.15987460815047022,
+          "auc": 0.928372841673983,
+          "baseline_auc": 0.9209833187006146,
+          "brier": 0.07118938493573121,
+          "events": 51,
+          "expected": 0.14878723991297982,
+          "n": 319,
+          "oe": 1.0745182735023178
+        },
+        "missing": 2,
+        "predicted": 0.1478974837153183,
+        "state": "MATURE"
+      },
+      "quarter": "20250930",
+      "source_hash": "f4e56be2f3d68760908f17f9c14f29c1f42941f5fe27934e02d2b15b68e9a310"
+    },
+    {
+      "bridge": {
+        "delta_bp": 3.580227305455888,
+        "entries": 6,
+        "exits": 7,
+        "mix_bp": -0.5118516414062134,
+        "top": [
+          {
+            "cert": 4297,
+            "mix_bp": -0.4828505754533681,
+            "name": "CAPITAL ONE NATIONAL ASSN",
+            "net_bp": 2.09837212817094,
+            "rate0": 0.021858900332034845,
+            "rate1": 0.02306713294364165,
+            "share0": 0.21471100636828952,
+            "share1": 0.21256147060807457,
+            "status": "continuing",
+            "within_bp": 2.581222703624308
+          },
+          {
+            "cert": 628,
+            "mix_bp": 0.2519805374288951,
+            "name": "JPMORGAN CHASE BANK NA",
+            "net_bp": 0.7376847826417263,
+            "rate0": 0.010524299689624013,
+            "rate1": 0.0107970651992663,
+            "share0": 0.1768847694860937,
+            "share1": 0.17924841307778694,
+            "status": "continuing",
+            "within_bp": 0.48570424521283123
+          },
+          {
+            "cert": 27471,
+            "mix_bp": 0.1650546130865219,
+            "name": "AMERICAN EXPRESS NB",
+            "net_bp": -0.5056882478556634,
+            "rate0": 0.008061631947538847,
+            "rate1": 0.007345579272149349,
+            "share0": 0.09260099758617928,
+            "share1": 0.0947435607111088,
+            "status": "continuing",
+            "within_bp": -0.6707428609421853
+          },
+          {
+            "cert": 7213,
+            "mix_bp": -0.1690505654597068,
+            "name": "CITIBANK NATIONAL ASSN",
+            "net_bp": 0.4056289934182111,
+            "rate0": 0.014135313116060567,
+            "rate1": 0.01453333949234358,
+            "share0": 0.14497195087625092,
+            "share1": 0.14379261002777205,
+            "status": "continuing",
+            "within_bp": 0.5746795588779179
+          },
+          {
+            "cert": 3510,
+            "mix_bp": -0.08395546753961236,
+            "name": "BANK OF AMERICA NA",
+            "net_bp": 0.28851268878005276,
+            "rate0": 0.012329961119979629,
+            "rate1": 0.012751468965452196,
+            "share0": 0.0887003836849072,
+            "share1": 0.0880309205222913,
+            "status": "continuing",
+            "within_bp": 0.3724681563196651
+          },
+          {
+            "cert": 57203,
+            "mix_bp": 0.011818534922167615,
+            "name": "BARCLAYS BANK DELAWARE",
+            "net_bp": 0.2876503876057014,
+            "rate0": 0.016068496364062868,
+            "rate1": 0.016998434354730484,
+            "share0": 0.029625575465336795,
+            "share1": 0.02969705796864304,
+            "status": "continuing",
+            "within_bp": 0.2758318526835338
+          },
+          {
+            "cert": 33124,
+            "mix_bp": -0.21015758564999915,
+            "name": "GOLDMAN SACHS BANK USA",
+            "net_bp": -0.2198434773417431,
+            "rate0": 0.021032122695708647,
+            "rate1": 0.020974769480190496,
+            "share0": 0.01738843373474216,
+            "share1": 0.016387847522508284,
+            "status": "continuing",
+            "within_bp": -0.009685891691743932
+          },
+          {
+            "cert": 27314,
+            "mix_bp": -0.11131742715743814,
+            "name": "SYNCHRONY BANK",
+            "net_bp": 0.1954435854571986,
+            "rate0": 0.022685159189174013,
+            "rate1": 0.023082988582723944,
+            "share0": 0.07735190497627595,
+            "share1": 0.07686546437259573,
+            "status": "continuing",
+            "within_bp": 0.30676101261463673
+          },
+          {
+            "cert": 3511,
+            "mix_bp": -0.010459902660749941,
+            "name": "WELLS FARGO BANK NA",
+            "net_bp": 0.12164837812185961,
+            "rate0": 0.013404449435048073,
+            "rate1": 0.013671481357070877,
+            "share0": 0.04951147370461928,
+            "share1": 0.04943421022850052,
+            "status": "continuing",
+            "within_bp": 0.13210828078260956
+          },
+          {
+            "cert": 32188,
+            "mix_bp": 0.0005736933350957954,
+            "name": "USAA FEDERAL SAVINGS BANK",
+            "net_bp": 0.11622811833589033,
+            "rate0": 0.01607459527486986,
+            "rate1": 0.016836121132611785,
+            "share0": 0.015185452870911111,
+            "share1": 0.015188939232787848,
+            "status": "continuing",
+            "within_bp": 0.11565442500079454
+          }
+        ],
+        "within_bp": 4.092078946862123
+      },
+      "market": {
+        "banks": 698,
+        "book": 1204429073,
+        "early": 0.015264502835527285,
+        "noncurrent": 0.016232604674098563
+      },
+      "model": {
+        "coverage": 0.9808917197452229,
+        "drift": {
+          "card_share": {
+            "after": 0.044585987261146494,
+            "before": 0.09990515333544103,
+            "bin": 7,
+            "part": 0.04288041328287874,
+            "psi": 0.13630727563551598
+          },
+          "early": {
+            "after": 0.17834394904458598,
+            "before": 0.10006323110970597,
+            "bin": 9,
+            "part": 0.0439973847937662,
+            "psi": 0.15487024586638912
+          },
+          "log_book": {
+            "after": 0.07006369426751592,
+            "before": 0.09990515333544103,
+            "bin": 0,
+            "part": 0.010225751425191647,
+            "psi": 0.02891070073182641
+          },
+          "nonaccrual": {
+            "after": 0.12420382165605096,
+            "before": 0.10006323110970597,
+            "bin": 2,
+            "part": 0.0056063488998994,
+            "psi": 0.010918711789875269
+          },
+          "noncurrent": {
+            "after": 0.18471337579617833,
+            "before": 0.10006323110970597,
+            "bin": 7,
+            "part": 0.051065695839819535,
+            "psi": 0.08568394062356598
+          },
+          "score": {
+            "after": 0.18152866242038215,
+            "before": 0.10006323110970597,
+            "bin": 9,
+            "part": 0.0471941990297196,
+            "psi": 0.1132476648506143
+          }
+        },
+        "eligible": 314,
+        "metrics": {
+          "actual": 0.1331168831168831,
+          "auc": 0.9519503060199141,
+          "baseline_auc": 0.9485247099662008,
+          "brier": 0.04889280753851855,
+          "events": 41,
+          "expected": 0.1468340707887246,
+          "n": 308,
+          "oe": 0.9065803488375749
+        },
+        "missing": 6,
+        "predicted": 0.14586497986079192,
+        "state": "MATURE"
+      },
+      "quarter": "20251231",
+      "source_hash": "ec62e67c0543e2503e3d5895d3e007c03f6c18c182dba07e73c878fb803393ea"
+    },
+    {
+      "bridge": {
+        "delta_bp": 1.6504769101292547,
+        "entries": 3,
+        "exits": 15,
+        "mix_bp": -0.16721655129211374,
+        "top": [
+          {
+            "cert": 4297,
+            "mix_bp": -0.03954468656125149,
+            "name": "CAPITAL ONE NATIONAL ASSN",
+            "net_bp": -1.4716013644267194,
+            "rate0": 0.02306713294364165,
+            "rate1": 0.022393142986887667,
+            "share0": 0.21256147060807457,
+            "share1": 0.212387495920276,
+            "status": "continuing",
+            "within_bp": -1.432056677865468
+          },
+          {
+            "cert": 27314,
+            "mix_bp": 0.0032269360806146366,
+            "name": "SYNCHRONY BANK",
+            "net_bp": 0.780069962572201,
+            "rate0": 0.023082988582723944,
+            "rate1": 0.02409355153062939,
+            "share0": 0.07686546437259573,
+            "share1": 0.07687914463008329,
+            "status": "continuing",
+            "within_bp": 0.7768430264915863
+          },
+          {
+            "cert": 7213,
+            "mix_bp": -0.0728403413253312,
+            "name": "CITIBANK NATIONAL ASSN",
+            "net_bp": 0.7165065211420788,
+            "rate0": 0.01453333949234358,
+            "rate1": 0.015083228171383932,
+            "share0": 0.14379261002777205,
+            "share1": 0.14330072087874995,
+            "status": "continuing",
+            "within_bp": 0.78934686246741
+          },
+          {
+            "cert": 628,
+            "mix_bp": -0.1879995123555345,
+            "name": "JPMORGAN CHASE BANK NA",
+            "net_bp": 0.693549224254445,
+            "rate0": 0.0107970651992663,
+            "rate1": 0.011291214387568024,
+            "share0": 0.17924841307778694,
+            "share1": 0.1775461572582111,
+            "status": "continuing",
+            "within_bp": 0.8815487366099795
+          },
+          {
+            "cert": 33124,
+            "mix_bp": 0.0034985151220176267,
+            "name": "GOLDMAN SACHS BANK USA",
+            "net_bp": -0.337243562325663,
+            "rate0": 0.020974769480190496,
+            "rate1": 0.018896645845362447,
+            "share0": 0.016387847522508284,
+            "share1": 0.01640539651139394,
+            "status": "continuing",
+            "within_bp": -0.34074207744768065
+          },
+          {
+            "cert": 3510,
+            "mix_bp": 0.06727963284521184,
+            "name": "BANK OF AMERICA NA",
+            "net_bp": 0.3225240412118424,
+            "rate0": 0.012751468965452196,
+            "rate1": 0.013040560909435686,
+            "share0": 0.0880309205222913,
+            "share1": 0.0885526292297608,
+            "status": "continuing",
+            "within_bp": 0.2552444083666306
+          },
+          {
+            "cert": 3511,
+            "mix_bp": -0.015498952346662853,
+            "name": "WELLS FARGO BANK NA",
+            "net_bp": 0.2426018547235463,
+            "rate0": 0.013671481357070877,
+            "rate1": 0.014194179164411545,
+            "share0": 0.04943421022850052,
+            "share1": 0.04932296971198943,
+            "status": "continuing",
+            "within_bp": 0.25810080707020916
+          },
+          {
+            "cert": 27471,
+            "mix_bp": 0.0293517630277632,
+            "name": "AMERICAN EXPRESS NB",
+            "net_bp": 0.23622893124243466,
+            "rate0": 0.007345579272149349,
+            "rate1": 0.007563481342266172,
+            "share0": 0.0947435607111088,
+            "share1": 0.09513730467374831,
+            "status": "continuing",
+            "within_bp": 0.20687716821467145
+          },
+          {
+            "cert": 57203,
+            "mix_bp": -0.020256008528029515,
+            "name": "BARCLAYS BANK DELAWARE",
+            "net_bp": 0.22208354899940458,
+            "rate0": 0.016998434354730484,
+            "rate1": 0.01781607522342872,
+            "share0": 0.02969705796864304,
+            "share1": 0.029580692644107565,
+            "status": "continuing",
+            "within_bp": 0.24233955752743408
+          },
+          {
+            "cert": 32188,
+            "mix_bp": 0.04772158038070055,
+            "name": "USAA FEDERAL SAVINGS BANK",
+            "net_bp": 0.10366493253748048,
+            "rate0": 0.016836121132611785,
+            "rate1": 0.017201068804275216,
+            "share0": 0.015188939232787848,
+            "share1": 0.015469347694644938,
+            "status": "continuing",
+            "within_bp": 0.05594335215677993
+          }
+        ],
+        "within_bp": 1.8176934614213642
+      },
+      "market": {
+        "banks": 686,
+        "book": 1161264221,
+        "early": 0.01441170467267845,
+        "noncurrent": 0.01639765236511149
+      },
+      "model": {
+        "coverage": 0.9808917197452229,
+        "drift": {
+          "card_share": {
+            "after": 0.03503184713375796,
+            "before": 0.09990515333544103,
+            "bin": 7,
+            "part": 0.06508816449413714,
+            "psi": 0.1554466646837525
+          },
+          "early": {
+            "after": 0.18471337579617833,
+            "before": 0.10006323110970597,
+            "bin": 9,
+            "part": 0.05047580364384061,
+            "psi": 0.15718165789783672
+          },
+          "log_book": {
+            "after": 0.12738853503184713,
+            "before": 0.09990515333544103,
+            "bin": 7,
+            "part": 0.006483336978135515,
+            "psi": 0.011886673727362535
+          },
+          "nonaccrual": {
+            "after": 0.1337579617834395,
+            "before": 0.10006323110970597,
+            "bin": 2,
+            "part": 0.010263931107093876,
+            "psi": 0.01625666431329587
+          },
+          "noncurrent": {
+            "after": 0.1624203821656051,
+            "before": 0.10006323110970597,
+            "bin": 7,
+            "part": 0.029779971212592345,
+            "psi": 0.07224693022380214
+          },
+          "score": {
+            "after": 0.16560509554140126,
+            "before": 0.10006323110970597,
+            "bin": 9,
+            "part": 0.032100400463553204,
+            "psi": 0.1295715254948571
+          }
+        },
+        "eligible": 314,
+        "metrics": {
+          "actual": 0.13636363636363635,
+          "auc": 0.9295560329394916,
+          "baseline_auc": 0.8805048335123523,
+          "brier": 0.049962993705073726,
+          "events": 42,
+          "expected": 0.13907293935995982,
+          "n": 308,
+          "oe": 0.9805188341542778
+        },
+        "missing": 6,
+        "predicted": 0.13686138050988975,
+        "state": "MATURE"
+      },
+      "quarter": "20260331",
+      "source_hash": "3da211df4dc12bebec82eced78c09893c70a87e5c78c65b990a6e4cfee103e65"
+    },
+    {
+      "bridge": {
+        "delta_bp": -19.872380554119534,
+        "entries": 5,
+        "exits": 24,
+        "mix_bp": -0.4842421869466802,
+        "top": [
+          {
+            "cert": 4297,
+            "mix_bp": -0.3756283943010218,
+            "name": "CAPITAL ONE NATIONAL ASSN",
+            "net_bp": -6.647290659253538,
+            "rate0": 0.022393142986887667,
+            "rate1": 0.019427668160897974,
+            "share0": 0.212387495920276,
+            "share1": 0.21059112524265508,
+            "status": "continuing",
+            "within_bp": -6.271662264952516
+          },
+          {
+            "cert": 628,
+            "mix_bp": 0.4365608938868815,
+            "name": "JPMORGAN CHASE BANK NA",
+            "net_bp": -2.537015668584325,
+            "rate0": 0.011291214387568024,
+            "rate1": 0.00963584553041097,
+            "share0": 0.1775461572582111,
+            "share1": 0.18171837156445314,
+            "status": "continuing",
+            "within_bp": -2.9735765624712065
+          },
+          {
+            "cert": 27314,
+            "mix_bp": -0.12847804549446598,
+            "name": "SYNCHRONY BANK",
+            "net_bp": -2.2149004498886335,
+            "rate0": 0.02409355153062939,
+            "rate1": 0.021369639690250377,
+            "share0": 0.07687914463008329,
+            "share1": 0.07631394873404394,
+            "status": "continuing",
+            "within_bp": -2.0864224043941677
+          },
+          {
+            "cert": 7213,
+            "mix_bp": 0.6589716871896548,
+            "name": "CITIBANK NATIONAL ASSN",
+            "net_bp": -2.0783804229446847,
+            "rate0": 0.015083228171383932,
+            "rate1": 0.013203570190838176,
+            "share0": 0.14330072087874995,
+            "share1": 0.1479599380778921,
+            "status": "continuing",
+            "within_bp": -2.7373521101343394
+          },
+          {
+            "cert": 57203,
+            "mix_bp": -1.0263327067677965,
+            "name": "BARCLAYS BANK DELAWARE",
+            "net_bp": -1.1847082898670764,
+            "rate0": 0.01781607522342872,
+            "rate1": 0.017221828490432318,
+            "share0": 0.029580692644107565,
+            "share1": 0.023722278766671295,
+            "status": "continuing",
+            "within_bp": -0.15837558309928
+          },
+          {
+            "cert": 27471,
+            "mix_bp": 0.01573039879271898,
+            "name": "AMERICAN EXPRESS NB",
+            "net_bp": -1.1299510013422847,
+            "rate0": 0.007563481342266172,
+            "rate1": 0.006360669718456491,
+            "share0": 0.09513730467374831,
+            "share1": 0.09536324877223043,
+            "status": "continuing",
+            "within_bp": -1.1456814001350037
+          },
+          {
+            "cert": 3510,
+            "mix_bp": 0.03301150360448254,
+            "name": "BANK OF AMERICA NA",
+            "net_bp": -1.1156731060293412,
+            "rate0": 0.013040560909435686,
+            "rate1": 0.011745331680216546,
+            "share0": 0.0885526292297608,
+            "share1": 0.08881900255874282,
+            "status": "continuing",
+            "within_bp": -1.1486846096338237
+          },
+          {
+            "cert": 3511,
+            "mix_bp": -0.03204497939116682,
+            "name": "WELLS FARGO BANK NA",
+            "net_bp": -0.6290958265077939,
+            "rate0": 0.014194179164411545,
+            "rate1": 0.012980785697160668,
+            "share0": 0.04932296971198943,
+            "share1": 0.04908712779238142,
+            "status": "continuing",
+            "within_bp": -0.5970508471166271
+          },
+          {
+            "cert": 6548,
+            "mix_bp": 0.050558076700686266,
+            "name": "U S BANK NATIONAL ASSN",
+            "net_bp": -0.37368563883479,
+            "rate0": 0.012657694227848917,
+            "rate1": 0.01111403771449502,
+            "share0": 0.027270357105060587,
+            "share1": 0.02769572011035873,
+            "status": "continuing",
+            "within_bp": -0.42424371553547624
+          },
+          {
+            "cert": 34519,
+            "mix_bp": 0.000557881601659988,
+            "name": "MERRICK BANK",
+            "net_bp": -0.3689003399996923,
+            "rate0": 0.05208055036339841,
+            "rate1": 0.04507922612468699,
+            "share0": 0.0052764021220972415,
+            "share1": 0.005277550501852373,
+            "status": "continuing",
+            "within_bp": -0.3694582216013523
+          }
+        ],
+        "within_bp": -19.388138367172868
+      },
+      "market": {
+        "banks": 667,
+        "book": 1189599038,
+        "early": 0.013698817399346284,
+        "noncurrent": 0.014410414309699535
+      },
+      "model": {
+        "coverage": 0.9967637540453075,
+        "drift": {
+          "card_share": {
+            "after": 0.042071197411003236,
+            "before": 0.09990515333544103,
+            "bin": 7,
+            "part": 0.04798615411248637,
+            "psi": 0.11975206308236672
+          },
+          "early": {
+            "after": 0.18122977346278318,
+            "before": 0.10006323110970597,
+            "bin": 9,
+            "part": 0.04686963999049842,
+            "psi": 0.11400842415607586
+          },
+          "log_book": {
+            "after": 0.12297734627831715,
+            "before": 0.09990515333544103,
+            "bin": 7,
+            "part": 0.004650203570204068,
+            "psi": 0.014201959553369803
+          },
+          "nonaccrual": {
+            "after": 0.12944983818770225,
+            "before": 0.10006323110970597,
+            "bin": 2,
+            "part": 0.008019211588695056,
+            "psi": 0.013782877845422925
+          },
+          "noncurrent": {
+            "after": 0.1650485436893204,
+            "before": 0.10006323110970597,
+            "bin": 7,
+            "part": 0.03204672706940792,
+            "psi": 0.08506111951309472
+          },
+          "score": {
+            "after": 0.15857605177993528,
+            "before": 0.10006323110970597,
+            "bin": 8,
+            "part": 0.026172079120973878,
+            "psi": 0.11530311424456753
+          }
+        },
+        "eligible": 309,
+        "metrics": {
+          "actual": 0.13636363636363635,
+          "auc": 0.9513963480128894,
+          "baseline_auc": 0.9528732545649838,
+          "brier": 0.053211470011689306,
+          "events": 42,
+          "expected": 0.13954999993877448,
+          "n": 308,
+          "oe": 0.9771668679574625
+        },
+        "missing": 1,
+        "predicted": 0.1391621831227218,
+        "state": "MATURE"
+      },
+      "quarter": "20260630",
+      "source_hash": "4a4a55241faaebbabd792276f42adefe3421006918ac2c5822a0fd9525f20bf9"
+    },
+    {
+      "bridge": {
+        "delta_bp": 3.5157632072889933,
+        "entries": 7,
+        "exits": 8,
+        "mix_bp": 0.3302606305514747,
+        "top": [
+          {
+            "cert": 4297,
+            "mix_bp": -0.11288288873640472,
+            "name": "CAPITAL ONE NATIONAL ASSN",
+            "net_bp": 3.2099074952219393,
+            "rate0": 0.019427668160897974,
+            "rate1": 0.021007602297371367,
+            "share0": 0.21059112524265508,
+            "share1": 0.21003278650789675,
+            "status": "continuing",
+            "within_bp": 3.322790383958344
+          },
+          {
+            "cert": 27314,
+            "mix_bp": 0.13327248137088038,
+            "name": "SYNCHRONY BANK",
+            "net_bp": 0.5769630268289668,
+            "rate0": 0.021369639690250377,
+            "rate1": 0.021948706826438215,
+            "share0": 0.07631394873404394,
+            "share1": 0.07692926530121502,
+            "status": "continuing",
+            "within_bp": 0.44369054545808645
+          },
+          {
+            "cert": 628,
+            "mix_bp": 0.04893991177116475,
+            "name": "JPMORGAN CHASE BANK NA",
+            "net_bp": -0.44159030023353424,
+            "rate0": 0.00963584553041097,
+            "rate1": 0.009366287773011723,
+            "share0": 0.18171837156445314,
+            "share1": 0.18223347069558438,
+            "status": "continuing",
+            "within_bp": -0.490530212004699
+          },
+          {
+            "cert": 3510,
+            "mix_bp": 0.08402359277007362,
+            "name": "BANK OF AMERICA NA",
+            "net_bp": -0.32946319776444644,
+            "rate0": 0.011745331680216546,
+            "rate1": 0.011281697751113264,
+            "share0": 0.08881900255874282,
+            "share1": 0.08954878486106406,
+            "status": "continuing",
+            "within_bp": -0.41348679053452003
+          },
+          {
+            "cert": 57570,
+            "mix_bp": 0.04233720043159465,
+            "name": "COMENITY CAPITAL BANK",
+            "net_bp": 0.30029213138368765,
+            "rate0": 0.0338020921217911,
+            "rate1": 0.036548901710225914,
+            "share0": 0.009330894398386358,
+            "share1": 0.009451254319761987,
+            "status": "continuing",
+            "within_bp": 0.257954930952093
+          },
+          {
+            "cert": 57203,
+            "mix_bp": 0.022958795764291825,
+            "name": "BARCLAYS BANK DELAWARE",
+            "net_bp": -0.28962686201435706,
+            "rate0": 0.017221828490432318,
+            "rate1": 0.015907978463044543,
+            "share0": 0.023722278766671295,
+            "share1": 0.02386087779803017,
+            "status": "continuing",
+            "within_bp": -0.3125856577786489
+          },
+          {
+            "cert": 34519,
+            "mix_bp": 0.11672094351213227,
+            "name": "MERRICK BANK",
+            "net_bp": 0.26558095065880294,
+            "rate0": 0.04507922612468699,
+            "rate1": 0.04783427370260953,
+            "share0": 0.005277550501852373,
+            "share1": 0.005528796970296868,
+            "status": "continuing",
+            "within_bp": 0.14886000714667064
+          },
+          {
+            "cert": 7213,
+            "mix_bp": -0.11270581128981884,
+            "name": "CITIBANK NATIONAL ASSN",
+            "net_bp": -0.15664349009028516,
+            "rate0": 0.013203570190838176,
+            "rate1": 0.013173788527518644,
+            "share0": 0.1479599380778921,
+            "share1": 0.1471053732786396,
+            "status": "continuing",
+            "within_bp": -0.04393767880046634
+          },
+          {
+            "cert": 34403,
+            "mix_bp": -0.0856963189760104,
+            "name": "COASTAL COMMUNITY BANK",
+            "net_bp": -0.1540097252242562,
+            "rate0": 0.06311844852652766,
+            "rate1": 0.052472284367824876,
+            "share0": 0.000715809254042117,
+            "share1": 0.0005675338398627899,
+            "status": "continuing",
+            "within_bp": -0.06831340624824582
+          },
+          {
+            "cert": 33124,
+            "mix_bp": 0.03677545575189172,
+            "name": "GOLDMAN SACHS BANK USA",
+            "net_bp": 0.1534936228153456,
+            "rate0": 0.01743410932212081,
+            "rate1": 0.01814161515654053,
+            "share0": 0.016393759054132657,
+            "share1": 0.016600503716628287,
+            "status": "continuing",
+            "within_bp": 0.11671816706345386
+          }
+        ],
+        "within_bp": 3.1855025767375245
+      },
+      "market": {
+        "banks": 666,
+        "book": 1198698566,
+        "early": 0.015132138733200086,
+        "noncurrent": 0.014761990630428434
+      },
+      "model": {
+        "drift": {
+          "card_share": {
+            "after": 0.048859934853420196,
+            "before": 0.09990515333544103,
+            "bin": 7,
+            "part": 0.035089204653899315,
+            "psi": 0.14367107206874247
+          },
+          "early": {
+            "after": 0.20846905537459284,
+            "before": 0.10006323110970597,
+            "bin": 9,
+            "part": 0.07739965703241776,
+            "psi": 0.18880925629819675
+          },
+          "log_book": {
+            "after": 0.08143322475570032,
+            "before": 0.09990515333544103,
+            "bin": 0,
+            "part": 0.003649276444959129,
+            "psi": 0.01149589238013733
+          },
+          "nonaccrual": {
+            "after": 0.13029315960912052,
+            "before": 0.10006323110970597,
+            "bin": 2,
+            "part": 0.00844425991216986,
+            "psi": 0.014312477575387351
+          },
+          "noncurrent": {
+            "after": 0.1758957654723127,
+            "before": 0.10006323110970597,
+            "bin": 7,
+            "part": 0.04210609525893734,
+            "psi": 0.07238162018179094
+          },
+          "score": {
+            "after": 0.1758957654723127,
+            "before": 0.10006323110970597,
+            "bin": 9,
+            "part": 0.04157254910862574,
+            "psi": 0.13763842684137387
+          }
+        },
+        "eligible": 307,
+        "metrics": null,
+        "predicted": 0.1466170869429673,
+        "state": "PENDING"
+      },
+      "quarter": "20260930",
+      "source_hash": "f67816c95b20f13d6a7d50f7e0c02b8595b0caee6d4e8b017d2557cfec4d48b1"
+    }
+  ],
+  "revisions": [],
+  "source_age_days": 73,
+  "status": "REVIEW",
+  "version": "3.0"
+},A=D.periods,T=A.at(-1),B=T.bridge,M=A.at(-2).model.metrics,$=id=>document.getElementById(id)
+const fmt=(v,n=2)=>v==null?'—':v.toLocaleString('vi-VN',{minimumFractionDigits:n,maximumFractionDigits:n}),pct=v=>v==null?'—':fmt(100*v)+'%',bp=v=>(v>0?'+':'')+fmt(v),q=s=>'Q'+Math.ceil(Number(s.slice(4,6))/3)+'/'+s.slice(0,4)
+const html=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;')
+const card=(t,s,b)=>'<article><h2>'+t+'</h2><p>'+s+'</p>'+b+'</article>',table=(cols,rows)=>'<div class="scroll"><table><thead><tr>'+cols.map(c=>'<th>'+c+'</th>').join('')+'</tr></thead><tbody>'+rows.map(row=>'<tr>'+row.map(v=>'<td>'+html(v)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>'
+const pill=s=>'<span class="pill '+s+'">'+s+'</span>'
+const fields={early:'Trễ 30–89 ngày',noncurrent:'90+ và ngừng lãi',nonaccrual:'Ngừng lãi',log_book:'Log dư nợ thẻ',card_share:'Thẻ / tài sản',score:'Điểm dự báo'}
+function trend(){
+ let max=Math.ceil(200*Math.max(...A.flatMap(t=>[t.market.early,t.market.noncurrent])))/200
+ const x=i=>55+74*i,y=v=>185-155*v/max
+ let s='<svg viewBox="0 0 610 225" role="img" aria-label="Diễn biến tỷ lệ theo tám quý">'
+ for(let i=0;i<=4;i++){let v=i*max/4;s+='<path d="M50 '+y(v)+'H590" stroke="#dce6eb"/><text x="44" y="'+(y(v)+4)+'" text-anchor="end">'+pct(v)+'</text>'}
+ A.forEach((r,i)=>s+='<text x="'+x(i)+'" y="211" text-anchor="middle">'+q(r.quarter).replace('/20','/')+'</text>')
+ for(let [name,c] of [['early','#3865af'],['noncurrent','#0d8779']]){
+ s+='<polyline fill="none" stroke="'+c+'" stroke-width="3" points="'+A.map((r,i)=>x(i)+','+y(r.market[name])).join(' ')+'"/>'
+ A.forEach((r,i)=>s+='<circle cx="'+x(i)+'" cy="'+y(r.market[name])+'" fill="'+c+'" r="4"><title>'+q(r.quarter)+' · '+pct(r.market[name])+'</title></circle>')}
+ return s+'</svg><b style="color:#3865af">● Trễ 30–89 ngày</b> &nbsp; <b class="num">● 90+ hoặc ngừng ghi nhận lãi</b>'
+}
+function stock(){return '<div class="grid">'+card('Tỷ lệ trên tổng dư nợ thẻ','Tám kỳ báo cáo gần nhất · Di chuột để xem giá trị',trend())+card('Phân rã thay đổi theo quý','Một điểm cơ bản (bp) bằng 0,01 điểm phần trăm.',table(['Thành phần','Đóng góp'],[['Cơ cấu dư nợ',bp(B.mix_bp)+' bp'],['Thay đổi trong từng ngân hàng',bp(B.within_bp)+' bp'],['Tổng biến động',bp(B.delta_bp)+' bp'],['Vào / ra phạm vi báo cáo',B.entries+' / '+B.exits]])+'<br><p>Cơ cấu bao gồm thay đổi tỷ trọng và phạm vi báo cáo. Kết quả mô tả đóng góp số học, chưa xác định tác động nhân quả.</p>')+'</div>'+
+ card('Mười tổ chức đóng góp lớn nhất theo trị tuyệt đối','Theo số chứng nhận FDIC. Dấu — biểu thị không có dư nợ trong phạm vi mẫu kỳ đó.',table(['Ngân hàng','CERT','Tỷ trọng mới','Tỷ lệ cũ','Tỷ lệ mới','Cơ cấu bp','Nội bộ bp','Tổng bp'],B.top.map(r=>[r.name,r.cert,pct(r.share1),pct(r.rate0),pct(r.rate1),bp(r.mix_bp),bp(r.within_bp),bp(r.net_bp)])))}
+function model(){let ds=Object.entries(T.model.drift).sort((a,b)=>b[1].psi-a[1].psi)
+return '<div class="grid">'+card('Dịch chuyển phân bố','PSI so với tập huấn luyện. Ngưỡng theo dõi 0,10 và dừng 0,25.',ds.map(([k,d])=>'<div class="bar"><span>'+fields[k]+'</span><div><b style="background:'+(d.psi>=.25?'#c4513c':d.psi>=.1?'#bd771d':'#0a897a')+';width:'+Math.min(100,d.psi*300)+'%"></b></div>'+fmt(d.psi,3)+'</div>').join(''))+
+card('Đối chiếu mô hình','Logistic dự báo xác suất tỷ lệ 90+ hoặc ngừng lãi đạt 2% vào quý kế tiếp.',table(['Kỳ điểm '+q(A.at(-2).quarter),'Kết quả'],[['AUC Logistic',fmt(M?.auc,4)],['AUC theo tỷ lệ hiện tại',fmt(M?.baseline_auc,4)],['O/E',fmt(M?.oe,3)],['Brier',fmt(M?.brier,4)]])+'<br><p>Chỉ chấm tổ chức có dư nợ thẻ từ 1 triệu USD. Đơn vị đánh giá là ngân hàng. Không sử dụng cho quyết định tín dụng cá nhân.</p>')+'</div>'+
+card('Theo dõi ngoài thời gian','Tỷ lệ thực tế tính trên các ngân hàng ghép được với kỳ sau. Kỳ cuối đang chờ nhãn.',table(['Kỳ điểm','Đủ điều kiện','Ghép nhãn','Nhãn','PSI điểm','Dự báo mẫu ghép','Thực tế','AUC','O/E'],A.map(r=>{let z=r.model,m=z.metrics;return [q(r.quarter),z.eligible,pct(z.coverage),z.state,fmt(z.drift.score.psi,3),pct(m?.expected),pct(m?.actual),fmt(m?.auc,3),fmt(m?.oe,3)]})))}
+function alerts(){return card('Cảnh báo trong kỳ','Ngưỡng nghiên cứu. Đối soát dữ liệu và kiểm định lại trước khi thay đổi mô hình.',D.alerts.map(a=>'<div class="item">'+pill(a.level)+' &nbsp; <b>'+q(a.quarter)+' · '+a.metric+' '+a.driver+' · '+fmt(a.value,4)+'</b><p>'+a.action+'</p><small>REVIEW / HOLD &nbsp; '+a.limits.join(' / ')+'</small></div>').join('')||'<p>Chưa vượt ngưỡng</p>')+'<br>'+card('Nguồn và giới hạn','FDIC BankFind Financials · Số liệu cuối quý, có thể được sửa sau công bố.','<p>Ghi nhận '+D.observed+' UTC. Kỳ đã sửa so với lần trước trong cửa sổ đang xét — '+(D.revisions.map(q).join(', ')||'không có')+'. Dữ liệu lịch sử hiện có chưa tái dựng được toàn bộ phiên bản tại ngày công bố.</p>')}
+function render(i){$('tabs').innerHTML=['Danh mục','Mô hình & drift','Cảnh báo ('+D.alerts.length+')'].map((l,j)=>'<button class="'+(j===i?'on':'')+'" onclick="render('+j+')">'+l+'</button>').join('');$('body').innerHTML=[stock,model,alerts][i]()}
+$('sub').innerHTML=q(T.quarter)+' · '+T.market.banks+' tổ chức có dư nợ thẻ dương · '+T.model.eligible+' tổ chức được chấm điểm'
+$('summary').innerHTML='<div class="kpi">'+[['Dư nợ thẻ',fmt(T.market.book/1e6,1),'Tỷ USD'],['Trễ 30–89 ngày',pct(T.market.early),'Tỷ trọng dư nợ'],['90+ hoặc ngừng lãi',pct(T.market.noncurrent),bp(B.delta_bp)+' bp so quý trước'],['PSI điểm',fmt(T.model.drift.score.psi,3),'Nhãn kỳ này đang chờ']].map(([l,v,n])=>'<article><p>'+l+'</p><div class="value">'+v+'</div><small>'+n+'</small></article>').join('')+'</div><div class="hint '+D.status+'"><b>'+D.status+'</b> · '+D.alerts.length+' cảnh báo. Đóng góp lớn nhất về trị tuyệt đối thuộc '+html(B.top[0].name)+' ('+bp(B.top[0].net_bp)+' bp).</div>'
+$('foot').innerHTML='<a href="https://api.fdic.gov/banks/docs/">FDIC BankFind API</a> · Dữ liệu đã tổng hợp · '+D.event+' · '+D.observed+' UTC'
+render(0)
+</script></html>

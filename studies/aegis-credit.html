@@ -1,0 +1,10 @@
+<!doctype html><html lang="vi"><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="icon" href="../mark.svg"><title>AegisRisk360 · Credit origination</title>
+<link rel="stylesheet" href="../style.css"><header><nav class="wrap"><a class="brand" href="../#library">← Khôi Nguyên</a><b>AegisRisk360</b></nav></header>
+<main class="wrap" style="max-width:900px;padding:55px 0"><div class="eyebrow">CREDIT ORIGINATION &nbsp; / &nbsp; SYNTHETIC DATA</div>
+<h1 style="font-size:clamp(32px,5vw,62px)">Dữ liệu ổn định, <strong>PD đã đủ chính xác?</strong></h1>
+<p>Thử nghiệm trên dữ liệu giả lập, tách tập kiểm định theo thời gian. Trong 1.341 hồ sơ có 73 trường hợp chuyển xấu, tương ứng 5,44%.</p>
+<div class="roles"><div>0,6514 · AUC<small>Mô hình có khả năng phân biệt rủi ro nhưng vẫn còn nhiều trường hợp chồng lấn giữa hai nhóm.</small></div>
+<div>0,0081 · PSI<small>Phân phối điểm ít thay đổi giữa hai mẫu so sánh.</small></div>
+<div>77,3% · Observed / Expected<small>Số trường hợp xấu quan sát được thấp hơn dự báo. PSI nhỏ vẫn có thể đi kèm sai lệch xác suất.</small></div></div>
+<h2 style="margin:32px 0 12px">Khuyến nghị</h2><p>Giữ hồi quy logistic ở phạm vi nghiên cứu. Theo dõi số ca thực tế và dự báo hằng tháng theo phân khúc. Thử hiệu chỉnh hệ số chặn trên tập phát triển, sau đó dùng kỳ mới để kiểm định độc lập. Duy trì phê duyệt bởi chuyên viên.</p>
+<p style="margin-top:24px">The out-of-time sample shows little distribution drift but fewer defaults than predicted. Keep the model in research and check calibration on a new cohort. Results on accepted applications cannot establish how rejected applicants would perform.</p></main></html>
