@@ -24,8 +24,10 @@ const rows=[
 ['sec','research-reports/sec.html','SEC Loan Data Review','research','SEC · Data coverage','Kiểm tra độ phủ dữ liệu khoản vay trong hồ sơ công bố và giới hạn của các kết luận có thể rút ra.','Check loan data coverage in public filings and document the limits of the available evidence.'],
 ['lending','credit-risk-portfolio','Three Lending Decisions','research','Consumer credit · Case studies','Tổng hợp ba quyết định về tổn thất, chiến lược cấp tín dụng và kiểm định thẻ điểm.','A comparative review of three decisions covering loss estimation, credit strategy and scorecard validation.']
 ];
+const protectedProjects=["credit-risk-analytics-ml-scoring", "credit-portfolio-monitoring", "risk-system-rule-implementation", "credit-risk-decision-engine", "ifrs9-ecl-stress-testing", "fraud-operational-risk", "financial-risk-analytics-portfolio", "credit-atlas"];
 const projects=rows.map(([id,path,name,group,tags,vi,en,image])=>{
 if(path.startsWith('studies/'))return {id,name,group,tags,vi,en,site:path,git:'https://github.com/susayold/susayold.github.io/blob/main/'+path}
 const repo=path.split('/')[0],folder=['param','optima','underwriting'].includes(id)?'/tree/main/'+path.split('/')[1]:'';
+if(protectedProjects.includes(repo))return {id,name,group,tags,vi,en,image,site:'showcase/'+repo+'/'+(path.includes('#')?'#bi-study':''),git:'https://github.com/susayold/susayold.github.io/tree/main/showcase/'+repo}
 return {id,name,group,tags,vi,en,image,site:'https://susayold.github.io/'+path+(path.includes('/')?'':'/'),git:'https://github.com/susayold/'+repo+folder}
 })
