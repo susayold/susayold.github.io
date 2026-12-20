@@ -12,11 +12,23 @@ const arr=projects.filter(p=>(filter==='all'||p.group===filter)&&norm([p.name,p.
 $('result').textContent=arr.length?arr.length+t(' dự án và chuyên đề',' projects and studies'):t('Không có kết quả. Thử từ khóa khác hoặc chọn Tất cả.','No matches. Try another search or select All.')
 $('list').innerHTML=arr.map((p,i)=>'<article class="row"><span class="no">'+String(i+1).padStart(2,'0')+'</span>'+heading(p)+'<p>'+p[lang]+'</p>'+actions(p)+'</article>').join('')
 }
+const featured=[
+ ['policy','showcase/risk-system-rule-implementation/powerbi/01.png','#315bd8','#dce9ff','Chọn ngưỡng duyệt nào để kiểm soát tỷ lệ xấu mà vẫn giữ khối lượng hồ sơ trong khả năng xử lý của đội thẩm định?','Which approval cutoff keeps bad rates in check while keeping manual reviews within team capacity?'],
+ ['param','param.png','#7443b8','#ede4fa','Khi mô hình vẫn xếp hạng đúng mức rủi ro, vì sao số ca vỡ nợ dự báo lại lệch so với thực tế?','Why can a mortgage model still rank borrowers well yet misestimate the number of defaults?'],
+ ['monitor','showcase/credit-portfolio-monitoring/powerbi/report-03.png','#0b756d','#d3f0ef','Nhóm khách hàng nào có xu hướng chuyển sang nợ quá hạn nặng hơn và nhóm nào đang trả nợ trở lại?','Which borrowers are falling further behind on payments, and which are getting back on track?'],
+ ['underwriting','underwriting.png','#a45222','#ffead7','Doanh nghiệp có đủ tiền trả nợ từng tuần nếu khách hàng thanh toán chậm 15 ngày?','Can a business meet its weekly debt payments if customer receipts arrive 15 days late?'],
+ ['capital','basel.png','#287447','#daf0df','Nếu dư nợ tăng 15% và giá trị tài sản bảo đảm giảm, ngân hàng còn dư bao nhiêu vốn so với mức tối thiểu?','How much capital remains above the minimum if lending grows by 15% and collateral values fall?']
+]
+function feature([id,img,accent,bg,vi,en]){
+ const p=projects.find(x=>x.id===id)
+ const group=id==='capital'?t('Vốn & dự phòng','Capital & provisions'):t(...labels[p.group])
+ return '<article class="card" style="--accent:'+accent+';--tint:'+bg+'"><div class="kind">'+group+'</div>'+link(p.site,'<img src="'+img+'" alt="'+p.name+' · Power BI">','screen')+'<div class="text"><h3>'+link(p.site,p.name)+'</h3><p>'+t(vi,en)+'</p><span class="tags">'+p.tags+'</span>'+actions(p)+'</div></article>'
+}
 function render(){
 document.documentElement.lang=lang
 document.querySelectorAll('[data-en]').forEach(e=>{e.dataset.vi??=e.textContent;e.textContent=e.dataset[lang]})
 $('q').placeholder=t('Tìm dự án, công cụ...','Search projects or tools...')
-$('cards').innerHTML=projects.slice(0,3).map(p=>'<article class="card">'+link(p.site,'<img src="'+p.image+'.png" alt="'+p.name+' · Power BI">','screen')+'<div class="text"><span class="tags">'+p.tags+'</span><h3>'+link(p.site,p.name)+'</h3><p>'+p[lang]+'</p>'+actions(p)+'</div></article>').join('')
+$('cards').innerHTML=featured.map(feature).join('')
 $('filters').innerHTML=Object.entries(labels).map(([key,v])=>'<button data-group="'+key+'" aria-pressed="'+(key===filter)+'">'+t(...v)+'</button>').join('')
 search()
 }
