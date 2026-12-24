@@ -1,10 +1,11 @@
 const $=id=>document.getElementById(id)
 let lang=new URLSearchParams(location.search).get('lang')==='en'?'en':'vi',filter='all'
-const labels={all:['Tất cả','All'],portfolio:['Danh mục','Portfolio'],strategy:['Chính sách','Policy'],model:['Mô hình','Modeling'],capital:['Vốn & dự phòng','Capital & ECL'],corporate:['Doanh nghiệp','Corporate'],research:['Nghiên cứu','Research']}
+const labels={all:['Tất cả','All'],portfolio:['Danh mục','Portfolio'],strategy:['Chính sách','Policy'],model:['Mô hình','Modeling'],capital:['Vốn & dự phòng','Capital & ECL'],corporate:['Doanh nghiệp','Corporate'],research:['Nghiên cứu','Research'],finance:['Dữ liệu & kiểm soát tài chính','Finance Data & Controls']}
 const t=(a,b)=>lang==='vi'?a:b
 const link=(url,title,cls='')=>'<a class="'+cls+'" target="_blank" rel="noopener" href="'+url+'">'+title+'</a>'
-function actions(p){return '<div class="actions">'+link(p.site,'Website ↗')+link(p.git,'GitHub ↗')+'</div>'}
-function heading(p){return '<div><h3>'+link(p.site,p.name)+'</h3><span class="tags">'+p.tags+'</span></div>'}
+function siteFor(p){return p.id==='finance-controls'&&lang==='en'?p.site+'?lang=en':p.site}
+function actions(p){return '<div class="actions">'+link(siteFor(p),'Website ↗')+link(p.git,'GitHub ↗')+'</div>'}
+function heading(p){return '<div><h3>'+link(siteFor(p),p.name)+'</h3><span class="tags">'+p.tags+'</span></div>'}
 const norm=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replaceAll('đ','d')
 function search(){
 const q=norm($('q').value.trim())
@@ -22,7 +23,7 @@ const featured=[
 function feature([id,img,accent,bg,vi,en]){
  const p=projects.find(x=>x.id===id)
  const group=id==='capital'?t('Vốn & dự phòng','Capital & provisions'):t(...labels[p.group])
- return '<article class="card" style="--accent:'+accent+';--tint:'+bg+'"><div class="kind">'+group+'</div>'+link(p.site,'<img src="'+img+'" alt="'+p.name+' · Power BI">','screen')+'<div class="text"><h3>'+link(p.site,p.name)+'</h3><p>'+t(vi,en)+'</p><span class="tags">'+p.tags+'</span>'+actions(p)+'</div></article>'
+ return '<article class="card" style="--accent:'+accent+';--tint:'+bg+'"><div class="kind">'+group+'</div>'+link(p.site,'<img src="'+img+'" alt="'+p.name+' · Power BI">','screen')+'<div class="text"><h3>'+link(siteFor(p),p.name)+'</h3><p>'+t(vi,en)+'</p><span class="tags">'+p.tags+'</span>'+actions(p)+'</div></article>'
 }
 function render(){
 document.documentElement.lang=lang
