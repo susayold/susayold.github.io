@@ -10,7 +10,7 @@ const norm=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').re
 function search(){
 const q=norm($('q').value.trim())
 const arr=projects.filter(p=>(filter==='all'||p.group===filter)&&norm([p.name,p.tags,p.vi,p.en,...labels[p.group]].join(' ')).includes(q))
-$('result').textContent=arr.length?arr.length+t(' dự án và chuyên đề',' projects and studies'):t('Không có kết quả. Thử từ khóa khác hoặc chọn Tất cả.','No matches. Try another search or select All.')
+$('result').textContent=arr.length?arr.length+t(' dự án và chuyên đề',arr.length===1?' result':' results'):t('Không có kết quả. Thử từ khóa khác hoặc chọn Tất cả.','No matches. Try another search or select All.')
 $('list').innerHTML=arr.map((p,i)=>'<article class="row"><span class="no">'+String(i+1).padStart(2,'0')+'</span>'+heading(p)+'<p>'+p[lang]+'</p>'+actions(p)+'</article>').join('')
 }
 const featured=[
