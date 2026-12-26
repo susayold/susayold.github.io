@@ -44,3 +44,13 @@ assert np.all(np.diff(pd.read_csv(R/'simulation.csv').below_target)>=0)
 assert pd.read_csv(R/'monthly.csv').shape[0]==60
 assert pd.read_csv(R/'grid.csv').shape[0]==338
 print('PASS')
+
+# Independent projection from public case anchors vs full FY25 engine.
+import finance
+for name,args in cases.items():
+ for line in (0,250,490,500):
+  for old,new in zip(project(name,args,line),finance.statements(finance.CASES[name],line)):
+   for key in ('sales','ebit','interest','tax','profit','dwc','cfo','cfi','cff','cash',
+               'debt','assets','liabilities','equity','cfads','dscr','service'):
+    require(abs(old[key]-new[key])<1e-6, (name,line,key))
+print('PASS 60 linked statements x 17 fields')

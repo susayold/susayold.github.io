@@ -1,5 +1,9 @@
 # Corporate Credit & Cash Flow Intelligence
 
+**V2.0 · Phase 2 | Module 04–07** · [Phương pháp, kết quả và kiểm thử](PHASE2.md) · [Mô hình công khai](finance.py) · [Thử lịch 13 tuần](https://susayold.github.io/corporate-credit/?v=phase2#m5)
+
+Chạy độc lập bằng Python 3.11+ với `python finance.py` và `python -m unittest test_finance`. Xem [ba báo cáo](projections.csv), [lịch tuần](weekly.csv), [trần kỹ thuật](capacity.csv), [kiểm tra ngược](reverse.csv). Các mô tả thư mục results bên dưới dành cho bản đối chứng nội bộ.
+
 **V2.0 · Phase 1 | Module 01–03** · [Đọc kết quả và đính chính](PHASE1.md) · [Thử sáu cấu hình](https://susayold.github.io/corporate-credit/#evidence)
 
 23/34 mã có đủ bốn nhãn tháng 12. Cả sáu khoảng bootstrap đều chứa 0. Kiểm tra công khai với `python test_phase1.py` và `node test_ui.cjs`. PDF và Power BI bên dưới thuộc phiên bản 1.
