@@ -1,6 +1,6 @@
 # Credit risk decision studies
 
-The four studies below extend the existing portfolio. Every browser selection uses precomputed data. The pages accept no customer files. From the repository root, run Python 3.12 without the optimization flag so that the reconciliation assertions remain enabled.
+The six studies below extend the existing portfolio. Every browser selection uses precomputed data. The pages accept no customer files. From the repository root, run Python 3.12 without the optimization flag so that the reconciliation assertions remain enabled.
 
 ## [Merchant cash flows](https://susayold.github.io/labs/merchant/)
 
@@ -34,4 +34,22 @@ The model holds volume and borrower mix fixed, with 1% overhead, 10% allocated c
 Run `python labs/checks/verify.py`. The keys in [inputs.json](checks/inputs.json) correspond to the filenames under [studies](../studies). The verifier checks selected page markers and recomputes a specific quantity for each exhibit from aggregate figures. It cannot authenticate underlying financial statements or reproduce training from those totals. CreditScope uses a separate unit fixture. The 2012 strategy results compare overlapping windows and cannot establish performance across origination years.
 
 To preview, run `python -m http.server 8000` from the site root and open /labs/merchant/ or another case. Each page supports ?lang=en.
-Run `node labs/test.cjs` to check the project index, eleven study mappings and 616 bilingual selector combinations.
+Run `node labs/test.cjs` to check the project index, eleven study mappings and 808 bilingual selector combinations.
+
+## [CRD.PI release rehearsal](https://susayold.github.io/labs/mlops/?lang=en)
+
+[Aggregate snapshot](mlops/report.json) · [Synthetic replay](mlops/replay.py)
+
+Block E historical quarterly performance gives counts, observed events, mean predicted probabilities and AUC. Subtract the mean forecast from events divided by accounts. Validation covers 2016, out-of-time evaluation covers 2017. The feature PSI table has 9 numeric values across 79 rows. Missing values are unknown. The patched governance decision allows historical portfolio use only.
+
+In the independent simulation, two CatBoost versions pass review. A third stress batch shifts utilization. Training-score deciles with half-count smoothing yield score PSI. AUC and Brier are measured on a separate labeled holdout. Example gates require AUC ≥ 0.65 and PSI < 0.20. Relative limits permit an AUC decline of 0.01 and Brier increase of 0.002. The [MLflow registry](https://mlflow.org/docs/latest/registry/) tracks versions locally and restores the first alias. No live scoring endpoint is exposed by this website.
+
+## [Home Credit validation](https://susayold.github.io/labs/advanced/?lang=en)
+
+[Aggregate snapshot](advanced/report.json) · [Synthetic replay](advanced/replay.py)
+
+Historical sources are the final decision bands, model comparison, score PSI and the 22 features common to SHAP and PSI summaries. Three-band weighted gap equals the sum of absolute differences between observed and predicted counts divided by total applications. Wilson bounds use z = 1.96. Hypothetical value = defaults × benefit − applications × review cost. The exercise assumes perfect detection and no capacity constraint. The fixed validation sample differs in event rate from training. These results cannot establish portfolio savings.
+
+The separate simulation generates 8,000 applications with an external-score effect by design. Derive features after removing external inputs in the reduced arm. Fit, [calibration](https://scikit-learn.org/stable/modules/calibration.html) and validation use 4,800, 1,600 and 1,600 disjoint rows. Check [LightGBM contributions](https://lightgbm.readthedocs.io/en/latest/Features.html) against raw logits. Resample validation cases within outcome classes 500 times using paired indices. The interval excludes refit uncertainty. The subgroup comparison uses the top 20% reviewed, with at least 20 positives and negatives per displayed group.
+
+To reproduce either simulation, enter its folder in a fresh Python 3.12 environment, run `python -m pip install -r requirements.txt`, then `python replay.py`. The scripts compare the synthetic results to the corresponding JSON. They cannot recreate historical training from aggregates.

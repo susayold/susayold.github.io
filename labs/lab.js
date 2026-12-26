@@ -117,7 +117,7 @@ function checks(data){
 async function main(){
  const response=await fetch(file+'.json')
  if(!response.ok)throw Error(response.status)
- const redraw=({merchant,capital,policy,checks})[lab](await response.json())
+ const redraw=({merchant,capital,policy,checks,mlops,advanced})[lab](await response.json())
  function update(){el('result').innerHTML=redraw()}
  el('controls').onchange=update
  update()
@@ -125,3 +125,46 @@ async function main(){
  el('foot').innerHTML+='<a href="'+source+repo+'">GitHub ↗</a><a href="'+source+'susayold.github.io/blob/main/labs/README.md">'+t('Phương pháp và nguồn','Methods & sources')+' ↗</a><a href="../../'+q+'#library">← '+t('Thư viện dự án','Project library')+'</a>'
 }
 main().catch(e=>{el('result').textContent=t('Không tải được dữ liệu. Xem JSON bên dưới.','Could not load data. Open JSON below.');console.error(e)})
+
+function mlops({history:d,simulation:s}){
+ heading(t('Khi nào cần xem lại mô hình?','When should a model be reviewed?'),t('CRD.PI · Đối chiếu tỷ lệ vỡ nợ thực tế và xác suất dự báo theo quý. Năm 2016 là tập kiểm định, năm 2017 là tập ngoài thời gian.','CRD.PI · Compare observed defaults with predicted probabilities by quarter. 2016 is validation and 2017 is out of time.'))
+ const quarter=select(t('Kỳ quan sát','Period'),d.quarters.map(r=>r.window),'2017Q4')
+ const scenario=select(t('Mô phỏng MLflow','MLflow simulation'),['initial','challenger','stress'],'stress',k=>({initial:t('Bản đầu','Initial'),challenger:t('Bản thử','Challenger'),stress:t('Biến động mạnh','Stress')})[k])
+ return ()=>{
+  const r=d.quarters.find(x=>x.window===quarter()),m=s[scenario()],gap=r.events/r.n-r.score
+  const measured=Object.entries(d.psi).sort((a,b)=>b[1]-a[1])
+  return note(fmt(100*gap)+t(' điểm %',' pp'),r.window+' · '+t('Thực tế trừ dự báo trên ','Observed minus predicted across ')+fmt(r.n,0)+t(' khoản vay.',' loans.'))+
+  table([t('Kỳ','Period'),t('Vỡ nợ','Defaults'),t('Thực tế','Observed'),t('Dự báo','Predicted'),'AUC'],d.quarters.map(x=>[x.window,fmt(x.events,0),pc(x.events/x.n),pc(x.score),fmt(x.auc,4)]))+
+  h(t('Độ phủ giám sát năm 2017','Monitoring coverage in 2017'))+
+  para(measured.length+'/'+d.features+t(' biến có PSI đo được. Các ô trống không được tính là 0. Cả bốn quý 2017 đều có tỷ lệ vỡ nợ thấp hơn dự báo. Cần xem lại hiệu chỉnh xác suất trước khi cân nhắc thay mô hình.',' features have measured PSI. Missing values remain unknown. Observed defaults were below forecasts in every 2017 quarter. Review calibration before considering replacement.'))+
+  detail(t('Xem PSI từng biến','Inspect feature PSI'),table([t('Biến','Feature'),'PSI'],measured.map(([k,v])=>[k,fmt(v,4)])))+
+  h(t('Thử quy trình phát hành · dữ liệu mô phỏng','Release rehearsal · synthetic data'))+
+  note(m.psi>=.2?t('Chặn phát hành','Release blocked'):t('Đạt ngưỡng thử nghiệm','Within demo limits'),'PSI '+fmt(m.psi,4)+' · AUC '+fmt(m.auc,4)+' · Brier '+fmt(m.brier,4))+
+  para(t('Thử nghiệm CatBoost riêng dùng MLflow và FastAPI. PSI từ 0,20 chặn phát hành. AUC và Brier đo trên mẫu có nhãn riêng, PSI đo trên lô mới. Đổi lựa chọn chỉ phát lại kết quả đã lưu.','An isolated CatBoost rehearsal uses MLflow and FastAPI. PSI ≥ 0.20 blocks release. AUC and Brier use a labeled holdout, PSI uses a separate batch. Changing selections only replays stored results.'))+
+  (s.restored?para(t('Đã kiểm tra khôi phục phiên bản ban đầu. Mô hình lịch sử vẫn được giữ nguyên.','Rollback to the first version verified. The historical model remains frozen.')):'')
+ }
+}
+function advanced({history:d,experiment:e,population}){
+ if(population!=='synthetic')throw Error('Unexpected population')
+ heading(t('Thẩm định nhóm nào trước?','Which group deserves review first?'),t('Home Credit · 61.504 hồ sơ kiểm định, 5.763 ca vỡ nợ. So sánh ba nhóm theo điểm rủi ro. Mẫu này không tách theo thời gian.','Home Credit · 61,504 validation applications and 5,763 defaults. Compare three score bands. This holdout is not out of time.'))
+ const names=[t('Thấp','Low'),t('Trung bình','Medium'),t('Cao','High')]
+ const cost=select(t('Chi phí mỗi hồ sơ (đơn vị)','Cost per review (units)'),[1,2,5,10,15,20],5)
+ const benefit=select(t('Lợi ích giả định mỗi ca vỡ nợ phát hiện','Assumed benefit per detected default'),[10,20,30,40,50,100],20)
+ const model=select(t('Mô phỏng LightGBM','LightGBM simulation'),['with_ext','without_ext'],'with_ext',k=>k==='with_ext'?t('Có EXT_SOURCE','With EXT_SOURCE'):t('Bỏ EXT_SOURCE','Without EXT_SOURCE'))
+ return ()=>{
+  const m=e[model()],net=d.bands.map(b=>b.events*benefit()-b.n*cost())
+  return note(pc(cost()/benefit()),t('Tỷ lệ vỡ nợ hòa vốn nếu phát hiện toàn bộ ca trong nhóm được rà soát.','Break-even default rate assuming all defaults in reviewed groups are detected.'))+
+  table([t('Ưu tiên','Priority'),t('Hồ sơ','Cases'),t('Thực tế','Observed'),'95% Wilson',t('Dự báo','Score'),t('Giá trị ròng','Net units')],d.bands.map((b,i)=>[names[i],fmt(b.n,0),pc(b.rate),pc(b.lower)+' – '+pc(b.upper),pc(b.score),fmt(net[i],0)]))+
+  para(t('Giá trị ròng bằng số ca vỡ nợ nhân lợi ích giả định trừ chi phí rà soát cả nhóm. Đây là kịch bản minh họa. Khoảng tin cậy chỉ áp dụng cho tỷ lệ vỡ nợ.','Net units equal defaults times assumed benefit less review costs for the whole band. This is illustrative. Intervals apply only to observed rates.'))+
+  h(t('Độ chính xác xác suất','Probability accuracy'))+
+  para(t('Sai lệch tuyệt đối bình quân gia quyền của ba nhóm là ','The weighted absolute gap across three bands is ')+fmt(100*d.weighted_abs_gap,3)+t(' điểm %. LightGBM v3 có Brier và log loss thấp nhất trong bốn phương án.',' pp. LightGBM v3 has the lowest Brier and log loss among these four options.'))+
+  table([t('Mô hình','Model'),'AUC','Brier','Log loss'],d.models.map(x=>[x.model_name,fmt(x.roc_auc,6),fmt(x.brier_score,6),fmt(x.log_loss,6)]))+
+  h(t('Biến nào cần kiểm tra?','Which features need investigation?'))+
+  para(t('PSI điểm số giữa tập huấn luyện kèm hiệu chỉnh và tập kiểm định là ','Score PSI from fit plus calibration to validation is ')+fmt(d.scores[0],4)+t('. Ưu tiên kiểm tra cách mã hóa nghề nghiệp và khác biệt giữa các tập trước khi kết luận hành vi khách hàng thay đổi.','. Check occupation encoding and split construction before attributing this to changing customer behavior.'))+
+  detail(t('22 biến có cả SHAP và PSI','22 features with SHAP and PSI'),table([t('Biến','Feature'),'Mean |SHAP|','PSI · validation','PSI · test'],d.overlap.map(x=>[x.feature,fmt(x.mean_abs_shap,4),fmt(x.psi_fit_vs_validation,4),fmt(x.psi_fit_vs_test,4)])))+
+  h(t('Loại nhóm EXT_SOURCE · dữ liệu mô phỏng','Removing EXT_SOURCE · synthetic data'))+
+  para(t('8.000 hồ sơ giả lập có rủi ro phụ thuộc vào điểm bên ngoài theo thiết kế. Khoảng 95% cho chênh lệch AUC có trừ không có EXT_SOURCE qua 500 lần lấy mẫu cặp là ','8,000 simulated cases depend on external scores by design. The 95% interval for AUC with minus without EXT_SOURCE over 500 paired bootstrap draws is ')+e.paired_auc_delta_95.map(v=>fmt(v,4)).join(' – ')+'.')+
+  table([t('Hiệu chỉnh','Calibration'),'AUC','AP','Brier','Log loss'],['raw','platt'].map(k=>[k,...['auc','ap','brier','logloss'].map(v=>fmt(m[k][v],4))]))+
+  detail(t('Kiểm tra theo nhóm · có EXT_SOURCE, ưu tiên 20%','Subgroups · with EXT_SOURCE, 20% review capacity'),table([t('Nhóm','Group'),'N',t('Rà soát','Review'),'TPR','FPR'],Object.entries(e.groups).map(([k,v])=>[k,v.n,pc(v.review),pc(v.tpr),pc(v.fpr)]))+para(t('Chỉ là kiểm thử trên dữ liệu giả lập, chưa thể kết luận về tính công bằng trên dữ liệu thực.','Synthetic diagnostics cannot establish fairness on real applications.')))
+ }
+}

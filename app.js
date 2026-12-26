@@ -12,6 +12,8 @@ capital:['Kế hoạch vốn','Capital plan','https://github.com/susayold/basel-
 policy:['Thử nghiệm chính sách','Policy experiments','showcase/risk-system-rule-implementation/#bi-study']}
 function extension(p){
  const query=lang==='en'?'?lang=en':''
+ if(p.id==='crdpi')return link('labs/mlops/'+query,t('Kiểm soát mô hình','Model controls')+' ↗','evidence')
+ if(p.id==='ml')return link('labs/advanced/'+query,t('Kiểm định ML','ML validation')+' ↗','evidence')
  if(p.id==='capital')return link('labs/capital/'+query,t('Kiểm tra ngược sức chịu đựng','Reverse stress test')+' ↗','evidence')
  if(p.id==='policy')return link('labs/policy/'+query,t('Lợi nhuận sau chi phí vốn','Risk-adjusted profit')+' ↗','evidence')
  if(p.site.startsWith('studies/'))return link('labs/checks/'+query+'#'+p.site.split('/')[1].split('.')[0],t('Đối chiếu số liệu','Check figures')+' ↗','evidence')
