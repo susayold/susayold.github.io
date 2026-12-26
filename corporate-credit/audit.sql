@@ -1,7 +1,7 @@
 -- Run against the in-memory SQLite database created by validate.py
 WITH annual AS (
  SELECT symbol,year,cfo_margin,net_margin,fcf_margin,
- LEAD(cfo_margin*sales_index) OVER (PARTITION BY symbol ORDER BY year)/sales_index AS target
+ CASE WHEN LEAD(year) OVER (PARTITION BY symbol ORDER BY year)=year+1 THEN LEAD(cfo_margin*sales_index) OVER (PARTITION BY symbol ORDER BY year)/sales_index END AS target
  FROM panel
 )
 SELECT year,COUNT(*) AS firms,COUNT(target) AS forecasts,

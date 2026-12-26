@@ -1,4 +1,11 @@
 from engine import *
+from prepare import compare, require
+registry = pd.read_csv(D.parent/"periods.csv")
+inputs = pd.read_csv(D/"panel.csv")
+require(registry.symbol.is_unique and len(registry)==37, "registry")
+require(set(inputs.symbol)==set(registry.loc[registry.status.isin(["dec","review_jan"]), "symbol"]), "sample")
+require(inputs.ni_scope_flag.sum()==88, "scope flags changed")
+pd.testing.assert_frame_equal(compare(inputs, registry), pd.read_csv(D.parent/"sensitivity.csv"), atol=1e-6, rtol=0)
 run()
 with sqlite3.connect(':memory:') as c:
  panel=pd.read_csv(D/'panel.csv')

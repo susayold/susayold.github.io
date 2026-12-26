@@ -1,5 +1,9 @@
 # Corporate Credit & Cash Flow Intelligence
 
+**V2.0 · Phase 1 | Module 01–03** · [Đọc kết quả và đính chính](PHASE1.md) · [Thử sáu cấu hình](https://susayold.github.io/corporate-credit/#evidence)
+
+23/34 mã có đủ bốn nhãn tháng 12. Cả sáu khoảng bootstrap đều chứa 0. Kiểm tra công khai với `python test_phase1.py` và `node test_ui.cjs`. PDF và Power BI bên dưới thuộc phiên bản 1.
+
 [Hồ sơ tương tác](https://susayold.github.io/corporate-credit/) · [Báo cáo 12 trang](Committee.pdf) · [Power BI](Credit-PowerBI.zip)
 
 **Tình huống giả định, ngày 26/12/2026.** Hoãn đề nghị 500 tỷ đồng trong 12 tháng. Khoản 490 tỷ là trần kỹ thuật dưới giả định cơ sở, không phải quyết định cấp tín dụng của bất kỳ bên nào. Dữ liệu hợp nhất và giả định mô hình không chứng minh tiền có thể chuyển đến pháp nhân vay.
