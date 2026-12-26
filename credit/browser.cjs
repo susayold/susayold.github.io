@@ -9,7 +9,13 @@ async function run(){
  try{
   const page=await browser.newPage()
   for(const route of ['showcase/'+project+'/', 'showcase/'+project+'/'+(isCR?'monitoring/':'dashboard.html'), 'labs/'+lab+'/', 'labs/'+lab+'/?lang=en']){
-   const res=await page.goto(root+route,{waitUntil:'domcontentloaded',timeout:45000})
+   let res
+   for (const delay of [0,3000,8000,16000]) {
+    if (delay) await new Promise(resolve=>setTimeout(resolve,delay))
+    res=await page.goto(root+route,{waitUntil:'domcontentloaded',timeout:45000})
+    if (![502,503,504].includes(res.status())) break
+    console.warn(route, res.status(), 'temporary error from Pages')
+   }
    assert(res.ok(),route+' '+res.status())
    if(route.startsWith('labs/')){
     const first=page.locator('select').first()
