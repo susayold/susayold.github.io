@@ -3,6 +3,14 @@ let lang=new URLSearchParams(location.search).get('lang')==='en'?'en':'vi',filte
 const labels={all:['Tất cả','All'],portfolio:['Danh mục','Portfolio'],strategy:['Chính sách','Policy'],model:['Mô hình','Modeling'],capital:['Vốn & dự phòng','Capital & ECL'],corporate:['Doanh nghiệp','Corporate'],research:['Nghiên cứu','Research']}
 const t=(a,b)=>lang==='vi'?a:b
 const link=(url,title,cls='')=>'<a class="'+cls+'" target="_blank" rel="noopener" href="'+url+'">'+title+'</a>'
+const evidence={
+ml:['Power BI','Power BI','showcase/credit-risk-analytics-ml-scoring/dashboard.html'],
+param:['Tổn thất vòng đời','Lifetime loss','https://github.com/susayold/credit-risk-portfolio/blob/main/loss/report.md'],
+crdpi:['Giám sát','Monitoring','showcase/financial-risk-analytics-portfolio/monitoring/'],
+assurance:['Kiểm định thẻ điểm','Scorecard test','https://github.com/susayold/credit-model-assurance-lab/blob/main/lc_review.md'],
+capital:['Kế hoạch vốn','Capital plan','https://github.com/susayold/basel-iii/blob/main/docs/ke-hoach-von-ba-nam.md'],
+policy:['Thử nghiệm chính sách','Policy experiments','showcase/risk-system-rule-implementation/#bi-study']}
+function detail(p){const e=evidence[p.id];return p[lang]+(e?' <br>'+link(e[2],t(e[0],e[1])+' ↗','evidence'):'')}
 function actions(p){return '<div class="actions">'+link(p.site,'Website ↗')+link(p.git,'GitHub ↗')+'</div>'}
 function heading(p){return '<div><h3>'+link(p.site,p.name)+'</h3><span class="tags">'+p.tags+'</span></div>'}
 const norm=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replaceAll('đ','d')
@@ -10,7 +18,7 @@ function search(){
 const q=norm($('q').value.trim())
 const arr=projects.filter(p=>(filter==='all'||p.group===filter)&&norm([p.name,p.tags,p.vi,p.en,...labels[p.group]].join(' ')).includes(q))
 $('result').textContent=arr.length?arr.length+t(' dự án và chuyên đề',' projects and studies'):t('Không có kết quả. Thử từ khóa khác hoặc chọn Tất cả.','No matches. Try another search or select All.')
-$('list').innerHTML=arr.map((p,i)=>'<article class="row"><span class="no">'+String(i+1).padStart(2,'0')+'</span>'+heading(p)+'<p>'+p[lang]+'</p>'+actions(p)+'</article>').join('')
+$('list').innerHTML=arr.map((p,i)=>'<article class="row"><span class="no">'+String(i+1).padStart(2,'0')+'</span>'+heading(p)+'<p>'+detail(p)+'</p>'+actions(p)+'</article>').join('')
 }
 const featured=[
  ['policy','showcase/risk-system-rule-implementation/powerbi/01.png','#315bd8','#dce9ff','Chọn ngưỡng duyệt nào để kiểm soát tỷ lệ xấu mà vẫn giữ khối lượng hồ sơ trong khả năng xử lý của đội thẩm định?','Which approval cutoff keeps bad rates in check while keeping manual reviews within team capacity?'],
@@ -25,6 +33,7 @@ function feature([id,img,accent,bg,vi,en]){
  return '<article class="card" style="--accent:'+accent+';--tint:'+bg+'"><div class="kind">'+group+'</div>'+link(p.site,'<img src="'+img+'" alt="'+p.name+' · Power BI">','screen')+'<div class="text"><h3>'+link(p.site,p.name)+'</h3><p>'+t(vi,en)+'</p><span class="tags">'+p.tags+'</span>'+actions(p)+'</div></article>'
 }
 function render(){
+for(const p of projects)if(p.site.startsWith('studies/'))p.site=p.site.split('?')[0]+(lang==='en'?'?lang=en':'')
 document.documentElement.lang=lang
 document.querySelectorAll('[data-en]').forEach(e=>{e.dataset.vi??=e.textContent;e.textContent=e.dataset[lang]})
 $('q').placeholder=t('Tìm dự án, công cụ...','Search projects or tools...')
