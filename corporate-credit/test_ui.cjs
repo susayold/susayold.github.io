@@ -53,3 +53,28 @@ for(const [name,args] of Object.entries({Base:[95,0,0,0,100],Supplier:[95,0,3.35
  assert.ok(Math.abs(x.ratio-cases[name].coverage)<1e-7)
 }
 console.log('PASS 360 windows and 5 Python/JS scenarios')
+const picks=['gradeChoice','shockChoice','limitChoice','useChoice','ccfChoice','pdChoice','poolChoice','alertChoice']
+picks.forEach((key,i)=>elements[key].value=[3,2,1,2,1,1,0,0][i])
+for(const script of ['risk-data.js','risk-ui.js'])vm.runInNewContext(fs.readFileSync(__dirname+'/'+script,'utf8'),context)
+assert.match(elements.gradeResult.innerHTML,/Thông thường → Rà soát sâu/)
+assert.match(elements.stressReading.textContent,/70 đường/)
+assert.match(elements.quote.innerHTML,/9,900%/)
+assert.match(elements.alertSummary.textContent,/1 điều kiện dừng/)
+function choose(key,x){elements[key].value=x;elements[key].onchange()}
+for(let i=0;i<216;i++){
+ let n=i
+ for(const [k,b] of [['poolChoice',4],['pdChoice',3],['ccfChoice',3],['useChoice',3],['limitChoice',2]]){
+  elements[k].value=n%b;n=Math.floor(n/b)
+ }
+ elements.poolChoice.onchange()
+ assert.doesNotMatch(elements.quote.innerHTML,/NaN|undefined/)
+ const row=fs.readFileSync(__dirname+'/pricing.csv','utf8').split('\n')[i+1].split(',')
+ assert.ok(elements.quote.innerHTML.includes((+row[18]*100).toLocaleString('vi-VN',{minimumFractionDigits:3,maximumFractionDigits:3})))
+}
+for(let i=0;i<9;i++){
+ choose('alertChoice',i)
+ assert.equal(elements.alertRows.innerHTML.match(/class="signal/g).length,7)
+}
+for(let i=0;i<6;i++)choose('gradeChoice',i)
+for(let i=0;i<4;i++)choose('shockChoice',i)
+console.log('PASS Phase 3 menus and 216 prices')

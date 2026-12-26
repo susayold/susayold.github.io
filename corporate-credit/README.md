@@ -1,5 +1,9 @@
 # Corporate Credit & Cash Flow Intelligence
 
+**V2.0 · Phase 3 | Module 08–11** · [Phương pháp](PHASE3.md) · [Mô hình](risk.py) · [Thử RAROC và giá](https://susayold.github.io/corporate-credit/?v=phase3#m10)
+
+Chạy `python risk.py`, `python render_risk.py`, `python -m unittest test_risk` và `node test_ui.cjs`. Xem [điểm](grades.csv), [mô phỏng 52 tuần](stress.csv), [216 cấu hình giá](pricing.csv) và [cảnh báo](watch.csv). Đây là phần mở rộng độc lập, giữ các kết quả gốc bên dưới làm đối chứng.
+
 **V2.0 · Phase 2 | Module 04–07** · [Phương pháp, kết quả và kiểm thử](PHASE2.md) · [Mô hình công khai](finance.py) · [Thử lịch 13 tuần](https://susayold.github.io/corporate-credit/?v=phase2#m5)
 
 Chạy độc lập bằng Python 3.11+ với `python finance.py` và `python -m unittest test_finance`. Xem [ba báo cáo](projections.csv), [lịch tuần](weekly.csv), [trần kỹ thuật](capacity.csv), [kiểm tra ngược](reverse.csv). Các mô tả thư mục results bên dưới dành cho bản đối chứng nội bộ.

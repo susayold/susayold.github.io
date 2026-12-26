@@ -1,0 +1,11 @@
+period,leverage,cover,conversion,fcf_pct,debt_pts,interest_pts,cash_pts,fcf_pts,score,raw,band,reason
+2022,1.8078444,5.0244045,1.9455512,2.631794,0,0,0,0,0,Routine,Routine,score
+2023,6.7276709,0.3038527,20.4917248,2.4623345,2,2,0,0,4,Review,Review,coverage/loss
+2024,3.9016941,3.5773336,2.2884565,6.1139754,1,1,0,0,2,Watch,Watch,score
+2025,3.3383531,5.0663098,0.8667009,3.3397941,1,0,1,0,2,Watch,Watch,score
+2026F Base,2.9831172,4.9486124,1.0488731,2.1378737,0,0,0,0,0,Routine,Routine,score
+2026F Supplier,2.9831172,4.9486124,0.7949896,1.4025455,0,0,2,1,3,Watch,Watch,score
+2026F Retail,3.6291946,3.8496385,0.6190299,0.4700211,1,1,2,1,5,Review,Review,debt service/liquidity
+2026F Rollover,2.5120987,4.9486124,1.0488731,2.1378737,0,0,0,0,0,Routine,Review,debt service/liquidity
+2026F Combined,3.4509836,2.3557794,0.0701842,-0.7921607,1,1,2,2,6,Review,Review,debt service/liquidity
+2026F Receivables,2.9831172,4.9486124,0.7556338,1.2885586,0,0,2,1,3,Watch,Review,debt service/liquidity

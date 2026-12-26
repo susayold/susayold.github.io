@@ -54,3 +54,16 @@ for name,args in cases.items():
                'debt','assets','liabilities','equity','cfads','dscr','service'):
     require(abs(old[key]-new[key])<1e-6, (name,line,key))
 print('PASS 60 linked statements x 17 fields')
+
+# Phase 3 benchmark against the original engine and private TTM extract.
+import risk
+for record in pd.read_csv(R/'rating.csv').itertuples():
+ current=risk.HISTORY[record.year]
+ require(np.allclose(current,[record.leverage,record.cover,record.conversion,record.fcf_margin],atol=1e-6,rtol=0),'historical ratios')
+ require(risk.grade(*current)['score']==record.points,'historical points')
+old=pd.read_csv(R/'simulation.csv')
+new=pd.read_csv(D.parent/'stress.csv').query("mode=='legacy'")
+for old_key,new_key in [('line','line'),('p05','p05'),('p50','median'),('below_target','below_target'),('below_one','below_one'),('gap_freq','year_gap')]:
+ require(np.allclose(old[old_key],new[new_key],rtol=0,atol=1e-6),old_key)
+require(np.allclose([r['value'] for r in risk.alerts()[:3]],[u.cfo/u.net,u.cfo/u.sales,u.inventory/b.inventory-1]),'TTM signals')
+print('PASS legacy Monte Carlo, ratings, TTM')

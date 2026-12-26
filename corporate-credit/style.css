@@ -14,3 +14,12 @@
 tbody th{font-weight:550;background:inherit;color:inherit;text-align:left}
 #annualTable tr:nth-child(9),#annualTable tr:last-child,#limitTable tr:first-child{background:#d8f1e9}
 #controls{scroll-margin:20px}
+.riskInputs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 12px}
+.riskInputs label:last-child{grid-column:1/-1}
+#stressBars .auditRow{grid-template-columns:4em 1fr 4.6em}
+.signal{padding:12px 15px;margin:10px 0;border-left:4px solid #08786b;background:#edf6f4;font-size:15px}
+.signal p{margin:5px 0}
+.signal.Stop{border-color:#a43a29;background:#fcf0ed}
+.signal.Review{border-color:#c08423;background:#fff7e7}
+#m8 details{margin-bottom:16px}summary{cursor:pointer;font-weight:650}
+@media(max-width:520px){.riskInputs{display:block}#stressBars .auditRow{font-size:13px}}

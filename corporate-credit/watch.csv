@@ -1,0 +1,64 @@
+scenario,source,metric,value,op,threshold,status,owner,days,action,close
+Base,TTM_2026_09,conversion,0.2175042,lt,0.8,Review,Credit,2,Đối chiếu lợi nhuận và thu tiền,Giải trình và cập nhật dòng tiền
+Base,TTM_2026_09,cfo_margin,0.0127885,lt,0.02,Review,FP&A,3,Cập nhật dự báo 13 tuần,Đối chiếu sao kê và dự báo
+Base,TTM_2026_09,inventory_growth,0.2855831,gt,0.2,Review,Collateral,5,Kiểm kê và đối chiếu tuổi hàng,Xác nhận giá trị đủ chuẩn
+Base,case,dscr,1.5941611,lt,1.2,Clear,Credit,0,Dừng và tính lại trần,Thẩm định lại lịch nợ
+Base,case,low,4999.926,lt,2000,Clear,Treasury,0,Xác nhận nguồn bù,Kiểm tra số dư sau bù
+Base,case,roll,0.95,lt,0.95,Clear,RM,1,Rà cam kết tái cấp,Xác nhận ngày nhận tiền
+Base,case,documents,0,lt,1,Stop,Legal,0,Giữ lệnh dừng rút,Kiểm tra đủ bốn chứng từ
+Supplier,TTM_2026_09,conversion,0.2175042,lt,0.8,Review,Credit,2,Đối chiếu lợi nhuận và thu tiền,Giải trình và cập nhật dòng tiền
+Supplier,TTM_2026_09,cfo_margin,0.0127885,lt,0.02,Review,FP&A,3,Cập nhật dự báo 13 tuần,Đối chiếu sao kê và dự báo
+Supplier,TTM_2026_09,inventory_growth,0.2855831,gt,0.2,Review,Collateral,5,Kiểm kê và đối chiếu tuổi hàng,Xác nhận giá trị đủ chuẩn
+Supplier,case,dscr,1.2444147,lt,1.2,Clear,Credit,0,Dừng và tính lại trần,Thẩm định lại lịch nợ
+Supplier,case,low,4746.3662302,lt,2000,Clear,Treasury,0,Xác nhận nguồn bù,Kiểm tra số dư sau bù
+Supplier,case,roll,0.95,lt,0.95,Clear,RM,1,Rà cam kết tái cấp,Xác nhận ngày nhận tiền
+Supplier,case,documents,0,lt,1,Stop,Legal,0,Giữ lệnh dừng rút,Kiểm tra đủ bốn chứng từ
+Retail,TTM_2026_09,conversion,0.2175042,lt,0.8,Review,Credit,2,Đối chiếu lợi nhuận và thu tiền,Giải trình và cập nhật dòng tiền
+Retail,TTM_2026_09,cfo_margin,0.0127885,lt,0.02,Review,FP&A,3,Cập nhật dự báo 13 tuần,Đối chiếu sao kê và dự báo
+Retail,TTM_2026_09,inventory_growth,0.2855831,gt,0.2,Review,Collateral,5,Kiểm kê và đối chiếu tuổi hàng,Xác nhận giá trị đủ chuẩn
+Retail,case,dscr,0.7884553,lt,1.2,Stop,Credit,0,Dừng và tính lại trần,Thẩm định lại lịch nợ
+Retail,case,low,3535.5908601,lt,2000,Clear,Treasury,0,Xác nhận nguồn bù,Kiểm tra số dư sau bù
+Retail,case,roll,0.95,lt,0.95,Clear,RM,1,Rà cam kết tái cấp,Xác nhận ngày nhận tiền
+Retail,case,documents,0,lt,1,Stop,Legal,0,Giữ lệnh dừng rút,Kiểm tra đủ bốn chứng từ
+Rollover,TTM_2026_09,conversion,0.2175042,lt,0.8,Review,Credit,2,Đối chiếu lợi nhuận và thu tiền,Giải trình và cập nhật dòng tiền
+Rollover,TTM_2026_09,cfo_margin,0.0127885,lt,0.02,Review,FP&A,3,Cập nhật dự báo 13 tuần,Đối chiếu sao kê và dự báo
+Rollover,TTM_2026_09,inventory_growth,0.2855831,gt,0.2,Review,Collateral,5,Kiểm kê và đối chiếu tuổi hàng,Xác nhận giá trị đủ chuẩn
+Rollover,case,dscr,0.7028782,lt,1.2,Stop,Credit,0,Dừng và tính lại trần,Thẩm định lại lịch nợ
+Rollover,case,low,2613.9679569,lt,2000,Clear,Treasury,0,Xác nhận nguồn bù,Kiểm tra số dư sau bù
+Rollover,case,roll,0.8,lt,0.95,Review,RM,1,Rà cam kết tái cấp,Xác nhận ngày nhận tiền
+Rollover,case,documents,0,lt,1,Stop,Legal,0,Giữ lệnh dừng rút,Kiểm tra đủ bốn chứng từ
+Combined,TTM_2026_09,conversion,0.2175042,lt,0.8,Review,Credit,2,Đối chiếu lợi nhuận và thu tiền,Giải trình và cập nhật dòng tiền
+Combined,TTM_2026_09,cfo_margin,0.0127885,lt,0.02,Review,FP&A,3,Cập nhật dự báo 13 tuần,Đối chiếu sao kê và dự báo
+Combined,TTM_2026_09,inventory_growth,0.2855831,gt,0.2,Review,Collateral,5,Kiểm kê và đối chiếu tuổi hàng,Xác nhận giá trị đủ chuẩn
+Combined,case,dscr,0.1674058,lt,1.2,Stop,Credit,0,Dừng và tính lại trần,Thẩm định lại lịch nợ
+Combined,case,low,-2184.4081221,lt,2000,Stop,Treasury,0,Xác nhận nguồn bù,Kiểm tra số dư sau bù
+Combined,case,roll,0.8,lt,0.95,Review,RM,1,Rà cam kết tái cấp,Xác nhận ngày nhận tiền
+Combined,case,documents,0,lt,1,Stop,Legal,0,Giữ lệnh dừng rút,Kiểm tra đủ bốn chứng từ
+Restricted,TTM_2026_09,conversion,0.2175042,lt,0.8,Review,Credit,2,Đối chiếu lợi nhuận và thu tiền,Giải trình và cập nhật dòng tiền
+Restricted,TTM_2026_09,cfo_margin,0.0127885,lt,0.02,Review,FP&A,3,Cập nhật dự báo 13 tuần,Đối chiếu sao kê và dự báo
+Restricted,TTM_2026_09,inventory_growth,0.2855831,gt,0.2,Review,Collateral,5,Kiểm kê và đối chiếu tuổi hàng,Xác nhận giá trị đủ chuẩn
+Restricted,case,dscr,1.5941611,lt,1.2,Clear,Credit,0,Dừng và tính lại trần,Thẩm định lại lịch nợ
+Restricted,case,low,1249.9815,lt,2000,Stop,Treasury,0,Xác nhận nguồn bù,Kiểm tra số dư sau bù
+Restricted,case,roll,0.95,lt,0.95,Clear,RM,1,Rà cam kết tái cấp,Xác nhận ngày nhận tiền
+Restricted,case,documents,0,lt,1,Stop,Legal,0,Giữ lệnh dừng rút,Kiểm tra đủ bốn chứng từ
+Collections,TTM_2026_09,conversion,0.2175042,lt,0.8,Review,Credit,2,Đối chiếu lợi nhuận và thu tiền,Giải trình và cập nhật dòng tiền
+Collections,TTM_2026_09,cfo_margin,0.0127885,lt,0.02,Review,FP&A,3,Cập nhật dự báo 13 tuần,Đối chiếu sao kê và dự báo
+Collections,TTM_2026_09,inventory_growth,0.2855831,gt,0.2,Review,Collateral,5,Kiểm kê và đối chiếu tuổi hàng,Xác nhận giá trị đủ chuẩn
+Collections,case,dscr,1.5941611,lt,1.2,Clear,Credit,0,Dừng và tính lại trần,Thẩm định lại lịch nợ
+Collections,case,low,2622.6581642,lt,2000,Clear,Treasury,0,Xác nhận nguồn bù,Kiểm tra số dư sau bù
+Collections,case,roll,0.95,lt,0.95,Clear,RM,1,Rà cam kết tái cấp,Xác nhận ngày nhận tiền
+Collections,case,documents,0,lt,1,Stop,Legal,0,Giữ lệnh dừng rút,Kiểm tra đủ bốn chứng từ
+Late,TTM_2026_09,conversion,0.2175042,lt,0.8,Review,Credit,2,Đối chiếu lợi nhuận và thu tiền,Giải trình và cập nhật dòng tiền
+Late,TTM_2026_09,cfo_margin,0.0127885,lt,0.02,Review,FP&A,3,Cập nhật dự báo 13 tuần,Đối chiếu sao kê và dự báo
+Late,TTM_2026_09,inventory_growth,0.2855831,gt,0.2,Review,Collateral,5,Kiểm kê và đối chiếu tuổi hàng,Xác nhận giá trị đủ chuẩn
+Late,case,dscr,0.1765216,lt,1.2,Stop,Credit,0,Dừng và tính lại trần,Thẩm định lại lịch nợ
+Late,case,low,-21330.7864431,lt,2000,Stop,Treasury,0,Xác nhận nguồn bù,Kiểm tra số dư sau bù
+Late,case,roll,0,lt,0.95,Review,RM,1,Rà cam kết tái cấp,Xác nhận ngày nhận tiền
+Late,case,documents,0,lt,1,Stop,Legal,0,Giữ lệnh dừng rút,Kiểm tra đủ bốn chứng từ
+Receivables,TTM_2026_09,conversion,0.2175042,lt,0.8,Review,Credit,2,Đối chiếu lợi nhuận và thu tiền,Giải trình và cập nhật dòng tiền
+Receivables,TTM_2026_09,cfo_margin,0.0127885,lt,0.02,Review,FP&A,3,Cập nhật dự báo 13 tuần,Đối chiếu sao kê và dự báo
+Receivables,TTM_2026_09,inventory_growth,0.2855831,gt,0.2,Review,Collateral,5,Kiểm kê và đối chiếu tuổi hàng,Xác nhận giá trị đủ chuẩn
+Receivables,case,dscr,1.1901987,lt,1.2,Stop,Credit,0,Dừng và tính lại trần,Thẩm định lại lịch nợ
+Receivables,case,low,4602.3987133,lt,2000,Clear,Treasury,0,Xác nhận nguồn bù,Kiểm tra số dư sau bù
+Receivables,case,roll,0.95,lt,0.95,Clear,RM,1,Rà cam kết tái cấp,Xác nhận ngày nhận tiền
+Receivables,case,documents,0,lt,1,Stop,Legal,0,Giữ lệnh dừng rút,Kiểm tra đủ bốn chứng từ
