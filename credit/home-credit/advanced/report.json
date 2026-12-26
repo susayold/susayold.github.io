@@ -1,0 +1,312 @@
+{
+  "history": {
+    "bands": [
+      {
+        "band": "LOW_PRIORITY_REVIEW",
+        "n": 43324,
+        "events": 1810,
+        "rate": 0.041778229157049214,
+        "score": 0.036884,
+        "lower": 0.0399344201215106,
+        "upper": 0.04370329332507845
+      },
+      {
+        "band": "MANUAL_REVIEW",
+        "n": 12024,
+        "events": 1852,
+        "rate": 0.15402528276779773,
+        "score": 0.149258,
+        "lower": 0.1476836913659987,
+        "upper": 0.16058787749137635
+      },
+      {
+        "band": "ENHANCED_REVIEW",
+        "n": 6156,
+        "events": 2101,
+        "rate": 0.34129304743339833,
+        "score": 0.356415,
+        "lower": 0.32955080906384826,
+        "upper": 0.3532332417468089
+      }
+    ],
+    "weighted_abs_gap": 0.005893114789281997,
+    "overlap": [
+      {
+        "feature": "V3_TE_OCCUPATION_TYPE",
+        "mean_abs_shap": 0.03211,
+        "psi_fit_vs_validation": 4.148255,
+        "psi_fit_vs_test": 4.243827
+      },
+      {
+        "feature": "APP_AGE_YEARS",
+        "mean_abs_shap": 0.025141,
+        "psi_fit_vs_validation": 0.124962,
+        "psi_fit_vs_test": 0.005199
+      },
+      {
+        "feature": "ORGANIZATION_TYPE",
+        "mean_abs_shap": 0.076106,
+        "psi_fit_vs_validation": 0.04663,
+        "psi_fit_vs_test": 0.007317
+      },
+      {
+        "feature": "V3_EXT_SOURCE_1_x_EXT_SOURCE_3",
+        "mean_abs_shap": 0.029545,
+        "psi_fit_vs_validation": 0.045272,
+        "psi_fit_vs_test": 0.012359
+      },
+      {
+        "feature": "EXT_SOURCE_1",
+        "mean_abs_shap": 0.037175,
+        "psi_fit_vs_validation": 0.035428,
+        "psi_fit_vs_test": 0.008812
+      },
+      {
+        "feature": "V3_EXT_SOURCE_MEAN",
+        "mean_abs_shap": 0.128992,
+        "psi_fit_vs_validation": 0.030553,
+        "psi_fit_vs_test": 0.014776
+      },
+      {
+        "feature": "V3_EXT_SOURCE_1_x_EXT_SOURCE_2",
+        "mean_abs_shap": 0.046739,
+        "psi_fit_vs_validation": 0.028195,
+        "psi_fit_vs_test": 0.00734
+      },
+      {
+        "feature": "V3_EXT_SOURCE_MIN",
+        "mean_abs_shap": 0.058191,
+        "psi_fit_vs_validation": 0.026896,
+        "psi_fit_vs_test": 0.020841
+      },
+      {
+        "feature": "EXT_SOURCE_3",
+        "mean_abs_shap": 0.056979,
+        "psi_fit_vs_validation": 0.02521,
+        "psi_fit_vs_test": 0.011229
+      },
+      {
+        "feature": "OCCUPATION_TYPE",
+        "mean_abs_shap": 0.024367,
+        "psi_fit_vs_validation": 0.02241,
+        "psi_fit_vs_test": 0.003083
+      },
+      {
+        "feature": "V3_EXT_SOURCE_2_x_EXT_SOURCE_3",
+        "mean_abs_shap": 0.075989,
+        "psi_fit_vs_validation": 0.021373,
+        "psi_fit_vs_test": 0.01019
+      },
+      {
+        "feature": "V3_EXT_SOURCE_MAX",
+        "mean_abs_shap": 0.073533,
+        "psi_fit_vs_validation": 0.020087,
+        "psi_fit_vs_test": 0.004292
+      },
+      {
+        "feature": "BUREAU_DEBT_CREDIT_RATIO_MAX",
+        "mean_abs_shap": 0.02502,
+        "psi_fit_vs_validation": 0.012482,
+        "psi_fit_vs_test": 0.005044
+      },
+      {
+        "feature": "V3_BUR_ALL_BUR_DEBT_CREDIT_RATIO_max",
+        "mean_abs_shap": 0.02956,
+        "psi_fit_vs_validation": 0.012482,
+        "psi_fit_vs_test": 0.005044
+      },
+      {
+        "feature": "V3_BUR_RECENT3_BUR_DEBT_CREDIT_RATIO_max",
+        "mean_abs_shap": 0.034704,
+        "psi_fit_vs_validation": 0.010392,
+        "psi_fit_vs_test": 0.008116
+      },
+      {
+        "feature": "V3_ANNUITY_CREDIT_RATIO",
+        "mean_abs_shap": 0.086301,
+        "psi_fit_vs_validation": 0.009562,
+        "psi_fit_vs_test": 1.454092
+      },
+      {
+        "feature": "EXT_SOURCE_2",
+        "mean_abs_shap": 0.06853,
+        "psi_fit_vs_validation": 0.007705,
+        "psi_fit_vs_test": 0.010492
+      },
+      {
+        "feature": "AMT_ANNUITY",
+        "mean_abs_shap": 0.057978,
+        "psi_fit_vs_validation": 0.005603,
+        "psi_fit_vs_test": 0.036643
+      },
+      {
+        "feature": "AMT_GOODS_PRICE",
+        "mean_abs_shap": 0.028429,
+        "psi_fit_vs_validation": 0.003665,
+        "psi_fit_vs_test": 0.077066
+      },
+      {
+        "feature": "V3_GOODS_CREDIT_RATIO",
+        "mean_abs_shap": 0.042309,
+        "psi_fit_vs_validation": 0.00232,
+        "psi_fit_vs_test": 0.080096
+      },
+      {
+        "feature": "APP_GOODS_CREDIT_RATIO",
+        "mean_abs_shap": 0.046129,
+        "psi_fit_vs_validation": 0.00232,
+        "psi_fit_vs_test": 0.080096
+      },
+      {
+        "feature": "V3_INST_LATE_RECENCY_WEIGHTED",
+        "mean_abs_shap": 0.028525,
+        "psi_fit_vs_validation": 0.000927,
+        "psi_fit_vs_test": 0.004206
+      }
+    ],
+    "scores": [
+      0.455659,
+      0.03413
+    ],
+    "models": [
+      {
+        "model_name": "Weighted ensemble Platt calibrated",
+        "roc_auc": 0.7907,
+        "brier_score": 0.075276,
+        "log_loss": 0.264992
+      },
+      {
+        "model_name": "Weighted ensemble raw",
+        "roc_auc": 0.7907,
+        "brier_score": 0.07624,
+        "log_loss": 0.269783
+      },
+      {
+        "model_name": "LightGBM v3",
+        "roc_auc": 0.790659,
+        "brier_score": 0.074275,
+        "log_loss": 0.260499
+      },
+      {
+        "model_name": "Weighted ensemble Isotonic calibrated",
+        "roc_auc": 0.789695,
+        "brier_score": 0.074414,
+        "log_loss": 0.261864
+      }
+    ]
+  },
+  "experiment": {
+    "with_ext": {
+      "raw": {
+        "auc": 0.7983074788186608,
+        "ap": 0.49433683175694887,
+        "brier": 0.12734623636863096,
+        "logloss": 0.3993774679067694
+      },
+      "platt": {
+        "auc": 0.7983074788186608,
+        "ap": 0.49433683175694887,
+        "brier": 0.12723745788712162,
+        "logloss": 0.39924106788454183
+      },
+      "psi": {
+        "AMT_CREDIT": 0.005641437368562668,
+        "AMT_INCOME_TOTAL": 0.00657412519071243,
+        "AMT_ANNUITY": 0.005641437368562668,
+        "AMT_GOODS_PRICE": 0.005641437368562668,
+        "DAYS_BIRTH": 0.006288215084441495,
+        "DAYS_EMPLOYED": 0.011775260855653932,
+        "CNT_CHILDREN": 0.0011922149781682264,
+        "EXT_SOURCE_1": 0.011467901173006882,
+        "EXT_SOURCE_2": 0.004967592211309511,
+        "EXT_SOURCE_3": 0.009982971871992312,
+        "V3_EXT_SOURCE_MEAN": 0.007168029872522807,
+        "V3_EXT_SOURCE_MIN": 0.00830380289662364,
+        "V3_EXT_SOURCE_MAX": 0.005317937600013258,
+        "V3_EXT_SOURCE_2_x_EXT_SOURCE_3": 0.00904161663579573,
+        "V3_ANNUITY_CREDIT_RATIO": 0.0008761575909824432,
+        "V3_GOODS_CREDIT_RATIO": 0.002922556312311193,
+        "V3_CREDIT_INCOME_RATIO": 0.01626006605085281,
+        "V3_EXT_MEAN_X_CREDIT_BURDEN": 0.007168029872522807
+      },
+      "mean_abs_shap": {
+        "AMT_CREDIT": 0.058197653715643546,
+        "AMT_INCOME_TOTAL": 0.0902859730068586,
+        "AMT_ANNUITY": 0.0,
+        "AMT_GOODS_PRICE": 0.0,
+        "DAYS_BIRTH": 0.03895272404935173,
+        "DAYS_EMPLOYED": 0.043046430715285224,
+        "CNT_CHILDREN": 0.015020566691131049,
+        "EXT_SOURCE_1": 0.05799404182787089,
+        "EXT_SOURCE_2": 1.023438612862394,
+        "EXT_SOURCE_3": 0.03725985751294058,
+        "V3_EXT_SOURCE_MEAN": 0.0670291045329516,
+        "V3_EXT_SOURCE_MIN": 0.06268282160904012,
+        "V3_EXT_SOURCE_MAX": 0.06930023706071248,
+        "V3_EXT_SOURCE_2_x_EXT_SOURCE_3": 0.05407159411836608,
+        "V3_ANNUITY_CREDIT_RATIO": 0.0,
+        "V3_GOODS_CREDIT_RATIO": 0.0,
+        "V3_CREDIT_INCOME_RATIO": 0.13899817876346074,
+        "V3_EXT_MEAN_X_CREDIT_BURDEN": 0.0
+      }
+    },
+    "without_ext": {
+      "raw": {
+        "auc": 0.5340515005051747,
+        "ap": 0.2544583481705953,
+        "brier": 0.15764748738210724,
+        "logloss": 0.49778696425060387
+      },
+      "platt": {
+        "auc": 0.5340515005051747,
+        "ap": 0.2544583481705953,
+        "brier": 0.15629634927047495,
+        "logloss": 0.4920320014757156
+      },
+      "psi": {
+        "AMT_CREDIT": 0.005641437368562668,
+        "AMT_INCOME_TOTAL": 0.00657412519071243,
+        "AMT_ANNUITY": 0.005641437368562668,
+        "AMT_GOODS_PRICE": 0.005641437368562668,
+        "DAYS_BIRTH": 0.006288215084441495,
+        "DAYS_EMPLOYED": 0.011775260855653932,
+        "CNT_CHILDREN": 0.0011922149781682264,
+        "V3_ANNUITY_CREDIT_RATIO": 0.0008761575909824432,
+        "V3_GOODS_CREDIT_RATIO": 0.002922556312311193,
+        "V3_CREDIT_INCOME_RATIO": 0.01626006605085281
+      },
+      "mean_abs_shap": {
+        "AMT_CREDIT": 0.07884521238023555,
+        "AMT_INCOME_TOTAL": 0.09866060927916663,
+        "AMT_ANNUITY": 0.0,
+        "AMT_GOODS_PRICE": 0.0,
+        "DAYS_BIRTH": 0.06999566218861887,
+        "DAYS_EMPLOYED": 0.07167620226411782,
+        "CNT_CHILDREN": 0.06631241842019872,
+        "V3_ANNUITY_CREDIT_RATIO": 0.0,
+        "V3_GOODS_CREDIT_RATIO": 0.0,
+        "V3_CREDIT_INCOME_RATIO": 0.16464111065269968
+      }
+    },
+    "paired_auc_delta_95": [
+      0.2246251219494031,
+      0.3028113526516083
+    ],
+    "replicates": 500,
+    "groups": {
+      "F": {
+        "n": 783,
+        "review": 0.20306513409961685,
+        "tpr": 0.4868421052631579,
+        "fpr": 0.1347068145800317
+      },
+      "M": {
+        "n": 817,
+        "review": 0.19706242350061198,
+        "tpr": 0.4968944099378882,
+        "fpr": 0.12347560975609756
+      }
+    }
+  },
+  "population": "synthetic"
+}

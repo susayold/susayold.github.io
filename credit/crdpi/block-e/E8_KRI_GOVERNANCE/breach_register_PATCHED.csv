@@ -1,0 +1,4 @@
+breach_id,kri_id,alert_id,window_id,frequency,breach_type,severity,trigger_rule,first_observed_date,persistence_count,investigation_id,action_id,status,closed_date
+BR-001,E5-CALIBRATION_GAP-2017-12,E8A-008,2017-12,monthly,PERSISTENT_AMBER,AMBER,RED/CRITICAL or deterministic persistence escalation,2026-09-04,3,INV-008,ACT-008,OPEN,
+BR-002,E5-CALIBRATION_SLOPE-2017-08,E8A-014,2017-08,monthly,PERSISTENT_AMBER,AMBER,RED/CRITICAL or deterministic persistence escalation,2026-09-04,3,INV-014,ACT-014,OPEN,
+BR-003,E5-CALIBRATION_SLOPE-2017-10,E8A-016,2017-10,monthly,SINGLE_RED,RED,RED/CRITICAL or deterministic persistence escalation,2026-09-04,1,INV-016,ACT-016,OPEN,
