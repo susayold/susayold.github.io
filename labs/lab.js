@@ -121,7 +121,7 @@ async function main(){
  function update(){el('result').innerHTML=redraw()}
  el('controls').onchange=update
  update()
- const repo=lab==='capital'?'basel-iii/blob/main/reverse_plan.py':'susayold.github.io/tree/main/labs/'+lab
+ const repo=lab==='mlops'?'susayold.github.io/tree/main/credit/crdpi':lab==='advanced'?'susayold.github.io/tree/main/credit/home-credit':lab==='capital'?'basel-iii/blob/main/reverse_plan.py':'susayold.github.io/tree/main/labs/'+lab
  el('foot').innerHTML+='<a href="'+source+repo+'">GitHub ↗</a><a href="'+source+'susayold.github.io/blob/main/labs/README.md">'+t('Phương pháp và nguồn','Methods & sources')+' ↗</a><a href="../../'+q+'#library">← '+t('Thư viện dự án','Project library')+'</a>'
 }
 main().catch(e=>{el('result').textContent=t('Không tải được dữ liệu. Xem JSON bên dưới.','Could not load data. Open JSON below.');console.error(e)})

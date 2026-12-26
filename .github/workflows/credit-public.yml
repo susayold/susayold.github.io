@@ -15,7 +15,7 @@ jobs:
         with:
           persist-credentials: false
       - run: python3 credit/check.py crdpi
-      - run: node labs/test.cjs
+      - run: node labs/test.cjs && node credit/links.cjs
   evidence-contract:
     runs-on: ubuntu-latest
     timeout-minutes: 6
@@ -77,7 +77,7 @@ jobs:
       - if: matrix.lab == 'mlops'
         run: |
           docker compose up --build -d
-          trap 'docker compose down -v' EXIT
+          trap 'docker compose logs --tail=65 api; docker compose down -v' EXIT
           curl --retry 15 --retry-all-errors --retry-delay 2 -fsS http://127.0.0.1:8000/health
           docker compose exec -T api python lab.py train --seed 41
           docker compose exec -T api python lab.py approve --version 1 --reviewer ci

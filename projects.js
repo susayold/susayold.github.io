@@ -34,6 +34,7 @@ const rows=[
 ];
 const protectedProjects=["credit-risk-analytics-ml-scoring", "credit-portfolio-monitoring", "risk-system-rule-implementation", "credit-risk-decision-engine", "ifrs9-ecl-stress-testing", "fraud-operational-risk", "financial-risk-analytics-portfolio", "credit-atlas"];
 const projects=rows.map(([id,path,name,group,tags,vi,en,image])=>{
+if(id==='crdpi'||id==='ml')return {id,name,group,tags,vi,en,image,site:'showcase/'+path+'/'+(id==='crdpi'?'?v=public1#overview':''),git:'https://github.com/susayold/susayold.github.io/tree/main/credit/'+(id==='ml'?'home-credit':'crdpi')}
 if(id==='merchant')return {id,name,group,tags,vi,en,site:path,git:'https://github.com/susayold/susayold.github.io/tree/main/labs/merchant'}
 if(path.startsWith('studies/'))return {id,name,group,tags,vi,en,site:path,git:'https://github.com/susayold/susayold.github.io/blob/main/'+path}
 const repo=path.split('/')[0],folder=['param','optima','underwriting'].includes(id)?'/tree/main/'+path.split('/')[1]:'';
