@@ -1,4 +1,5 @@
 const rows=[
+["ccci","corporate-credit/","Corporate Credit & Cash Flow Intelligence","corporate","MWG · Python · SQL · Power BI · DSCR","Thẩm định khoản vay giả định 500 tỷ đồng từ ba báo cáo tài chính, 34 doanh nghiệp và 20.000 kịch bản. Xem tác động khi tỷ lệ gia hạn nợ giảm.","Test a hypothetical VND 500bn inventory line using linked statements, a 34-company panel and 20,000 paths. Explore rollover risk."],
 ["monitor","credit-portfolio-monitoring","Credit Portfolio Monitoring","portfolio","Power BI · SQL · Python","Theo dõi nợ quá hạn, dịch chuyển nhóm nợ và cảnh báo sớm trên 1,35 triệu hồ sơ. Phân tích nguyên nhân vượt ngưỡng theo hạng tín dụng.","Track arrears, delinquency migration and early warnings across 1.35 million accounts. Separate changes in risk mix from deterioration within grades.","portfolio"],
 ["policy","risk-system-rule-implementation","Credit Policy Lab","strategy","SQL · Power BI · UAT / SIT","Hạ ngưỡng PD từ 25% xuống 20% làm giảm 49,96% tổn thất kỳ vọng ở luồng tự duyệt nhưng tăng 150,02% khối lượng thẩm định thủ công trong mô phỏng.","Lowering the PD cutoff from 25% to 20% cut simulated expected loss in auto-approvals by 49.96% while raising manual reviews by 150.02%.","policy"],
 ["capital","basel-iii","Basel III & Capital Planning","capital","RWA · CAR · Power BI","Trong kịch bản bất lợi, tăng dư nợ 15% mỗi năm khiến CAR năm hai còn 11,12%. So sánh phương án tăng vốn với giảm tăng trưởng.","At 15% annual loan growth, simulated year-two CAR falls to 11.12% under stress. Compare raising capital with slowing growth.","capital"],
@@ -35,6 +36,7 @@ const rows=[
 const protectedProjects=["credit-risk-analytics-ml-scoring", "credit-portfolio-monitoring", "risk-system-rule-implementation", "credit-risk-decision-engine", "ifrs9-ecl-stress-testing", "fraud-operational-risk", "financial-risk-analytics-portfolio", "credit-atlas"];
 const projects=rows.map(([id,path,name,group,tags,vi,en,image])=>{
 if(id==='crdpi'||id==='ml')return {id,name,group,tags,vi,en,image,site:'showcase/'+path+'/'+(id==='crdpi'?'?v=public1#overview':''),git:'https://github.com/susayold/susayold.github.io/tree/main/credit/'+(id==='ml'?'home-credit':'crdpi')}
+if(id==='ccci')return {id,name,group,tags,vi,en,site:path,git:'https://github.com/susayold/susayold.github.io/tree/main/corporate-credit'}
 if(id==='merchant')return {id,name,group,tags,vi,en,site:path,git:'https://github.com/susayold/susayold.github.io/tree/main/labs/merchant'}
 if(path.startsWith('studies/'))return {id,name,group,tags,vi,en,site:path,git:'https://github.com/susayold/susayold.github.io/blob/main/'+path}
 const repo=path.split('/')[0],folder=['param','optima','underwriting'].includes(id)?'/tree/main/'+path.split('/')[1]:'';

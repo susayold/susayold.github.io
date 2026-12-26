@@ -1,0 +1,58 @@
+# Corporate Credit & Cash Flow Intelligence
+
+[Hồ sơ tương tác](https://susayold.github.io/corporate-credit/) · [Báo cáo 12 trang](Committee.pdf) · [Power BI](Credit-PowerBI.zip)
+
+**Tình huống giả định, ngày 26/12/2026.** Hoãn đề nghị 500 tỷ đồng trong 12 tháng. Khoản 490 tỷ là trần kỹ thuật dưới giả định cơ sở, không phải quyết định cấp tín dụng của bất kỳ bên nào. Dữ liệu hợp nhất và giả định mô hình không chứng minh tiền có thể chuyển đến pháp nhân vay.
+
+## Phạm vi bản công khai
+ 
+Thử ngay với Python 3, không cần tệp đầu vào. Chạy `python demo.py --loan 500 --roll 80 --days 0 --early 0` để kiểm tra mức gia hạn 80%. Đổi roll thành 95 để về cơ sở. days là số ngày tồn kho tăng thêm, early là số ngày phải trả sớm.
+
+Bản công khai gồm báo cáo, công cụ tương tác, mã tính toán, thử nghiệm, liên kết nguồn và báo cáo Power BI tổng hợp. Không phân phối bộ đầu vào theo từng công ty. Xem [danh mục đường dẫn](sources.csv). Bảng điều khiển chạy độc lập với dữ liệu đầu vào. Các lệnh bên dưới chỉ dành cho người có bộ phân tích đầy đủ.
+
+## Chạy lại từ dữ liệu phân tích
+
+Dùng Python 3.11+ trong thư mục giải nén.
+
+```sh
+python -m pip install -r requirements.txt
+python validate.py
+python extensions.py
+python site.py
+python pdf.py
+python powerbi.py
+```
+
+Mô hình và kiểm thử cần NumPy và pandas. PDF cần ReportLab cùng DejaVu Sans ở đường dẫn Linux trong pdf.py. Trong gói nội bộ, mở index.html trực tiếp hoặc qua máy chủ tĩnh. Mở Finance.pbip sau khi giải nén toàn bộ Credit-PowerBI.zip trong Power BI Desktop hỗ trợ PBIP/PBIR rồi chọn Refresh. Dữ liệu Power BI nhúng trực tiếp, bảng độc lập. Bản công khai có 5 trang, trang 04 là tổng hợp theo năm. Biểu đồ dùng trung bình theo nhóm, số chi tiết ở bảng bên dưới. Kiểm thử cấu trúc và JSON, chưa mở được trong Desktop. Khi thay đổi đầu vào cần dựng lại các tệp và biên tập lại số trong văn bản, thẻ PDF và tham số giao diện.
+
+## 12 module
+
+| # | Phân tích | Tệp |
+|---|---|---|
+|01|37 mã khảo sát, 34 mã đủ bốn năm|Danh mục nguồn (data/sources.csv), loại mẫu (data/holds.csv)|
+|02|Chuẩn hóa, đối chiếu tài sản và FCF|[Chuẩn hóa](prepare.py), [SQL](audit.sql)|
+|03|102 cặp năm, kiểm tra FinSight riêng biệt|Dữ liệu chuẩn hóa (data/panel.csv), sai số (results/annual.csv)|
+|04|KQKD, dòng tiền và cân đối 2026F–2028F|15 bộ báo cáo rút gọn (results/statements.csv)|
+|05|Tiền từng tháng và phần khả dụng|Lịch tiền (results/monthly.csv), quyền tiếp cận (results/access.csv)|
+|06|DIO, DPO, DSO và đảo ngược mức chịu đựng|338 tổ hợp (results/grid.csv)|
+|07|CFADS, DSCR, giải trần vay theo dòng tiền|Kết quả (results/limits.csv)|
+|08|Điểm theo dõi, không chuyển thành PD|Lịch sử (results/rating.csv)|
+|09|5 kịch bản, 20.000 đường chung mỗi quy mô|Mô phỏng (results/simulation.csv)|
+|10|Cơ sở vay, cơ chế chặn rút và giá tối thiểu|24 tổ hợp (results/collateral.csv), 9 mức rủi ro (results/pricing.csv)|
+|11|Ngưỡng cảnh báo, đầu mối, hành động|Kịch bản (results/alerts.csv), rà soát mới (results/review.csv)|
+|12|Hồ sơ trình, biên bản và giám sát|[PDF](Committee.pdf), [PBIP](Credit-PowerBI.zip)|
+
+## Dữ liệu và khả năng đối chiếu
+
+- Stock Analysis, bảng chuẩn hóa do S&P Global Market Intelligence cung cấp. Xem từng URL trong data/sources.csv. Dùng cột FY, không dùng TTM trong bảng so sánh. Riêng MWG dùng thêm [cân đối](https://stockanalysis.com/quote/hose/MWG/financials/balance-sheet/) và [bảng tiền](https://stockanalysis.com/quote/hose/MWG/financials/cash-flow-statement/). Đối chiếu công bố tại [MWG](https://mwg.vn/bao-cao). Không xác nhận độc lập từng dòng của 34 báo cáo gốc. Bảng hiện hành có thể đã cập nhật hoặc hồi tố.
+- data/panel.csv là chỉ số doanh thu gốc 2022 = 100 và các tỷ lệ %. Không phân phối lại toàn bộ bảng nguồn. prepare.py là tài liệu chuyển đổi tùy chọn, cần bản trích hàng nguồn ngoài gói, định dạng mô tả trong đầu tệp. CFO và lợi nhuận dùng bảng lưu chuyển, doanh thu từ tổng quan. 88 cờ chênh lợi nhuận giữ nguyên trong mẫu, không tự gán nguyên nhân. Giới hạn chung gồm lựa chọn chủ đích, sống sót, khác ngành và chỉ ba chuyển tiếp năm.
+- data/mwg.csv và data/update.csv dùng tỷ VND. 12 tháng đến 09/2026 dùng cho rà soát, tách khỏi kịch bản gốc. Chỉ số tồn kho và nợ là số cuối kỳ. Không công bố dữ liệu cá nhân, hồ sơ ngân hàng hoặc workbook riêng.
+- [Credit gốc](https://susayold.github.io/credit-risk-portfolio/corporate-underwriting/) cung cấp câu hỏi, trần, mốc chu kỳ tiền, đòn bẩy, giá và các giả định tổn thất. Không có đầy đủ lịch gốc giải thích 1,45× so với 1,59×. Số dư, cash interest và CFADS có định nghĩa riêng. Chỉ số bao phủ lãi 5,07× dùng EBIT chia lãi tiền mặt. Không dùng mô hình PD bán lẻ cho công ty niêm yết.
+- [FinSight](https://susayold.github.io/finance-research/finsight/ratios.csv) cung cấp cặp C, N, Y để tái kiểm tra riêng. Kế thừa phương pháp giải ngược DSCR của VietGreen, ràng buộc thanh khoản của VietNova, kiểm tra nguồn rút của Harbour, so sánh dự báo theo thời gian của Delta và kiểm soát điều kiện của Credit Policy Lab. Đây là mô hình mới, không chuyển trực tiếp hệ số của doanh nghiệp khác.
+
+## Giả định và cách đọc
+
+- Xem data/policy.json và engine.py. Giữ tiền gửi ngắn hạn ở giá sổ sách, không cấn trừ nghĩa vụ, không tính thu nhập đầu tư. Mọi năm trả lãi trên dư đầu kỳ và trả gốc cuối năm. Lô mua thêm 500 tỷ nằm riêng ngoài biến động vốn lưu động thường xuyên, giải ngân và mua hàng bù nhau. Phần thuế chỉ minh họa. Chênh lệch cân đối kế thừa do làm tròn. Số dư âm biểu thị thiếu nguồn trước can thiệp. Năm sau khi thiếu vốn chỉ là phép kéo dài cơ học.
+- Dòng tiền sẵn trả nợ trừ vốn lưu động thông thường và toàn bộ CapEx. Sàn DSCR 1,20×. Trần dòng tiền bằng khoản vay tối đa khi tính lại thuế và lãi, sau đó chặn theo tài sản và đề nghị, làm tròn xuống 10 tỷ. Bốn xác nhận hồ sơ đều đang thiếu. Cột release chỉ mô tả cổng chứng từ mỗi kịch bản, không tự phê duyệt. Trang web điều chỉnh khoản đề nghị, vòng quay và tỷ lệ gia hạn, giữ nguyên các biến cơ sở khác.
+- Mô phỏng dùng seed 26122026, một biến chuẩn chung và sáu nhiễu chuẩn riêng. Xem stress() cho hệ số, chặn biên, không ước lượng từ mẫu 34 mã. Mức gap_freq đo thiếu sàn cuối năm, không đo thiếu tiền trong tháng. Tần suất vi phạm không phải xác suất vỡ nợ. Giá nền 8,70% dùng để tái lập mốc 8,82% tại PD giả định 1,20%, LGD 10%.
+- Phương pháp tham khảo [BCBS 2025](https://www.bis.org/publications/202504-guidelines-principles-management-credit-risk), [EBA](https://eba.europa.eu/sites/default/files/document_library/Publications/Guidelines/2020/Guidelines%20on%20loan%20origination%20and%20monitoring/884283/EBA%20GL%202020%2006%20Final%20Report%20on%20GL%20on%20loan%20origination%20and%20monitoring.pdf#page=44), [OCC](https://www.occ.gov/publications-and-resources/publications/comptrollers-handbook/files/asset-based-lending/pub-ch-asset-based-lending.pdf#page=17). Không phải hướng dẫn tuân thủ pháp luật Việt Nam.

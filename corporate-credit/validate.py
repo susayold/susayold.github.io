@@ -1,0 +1,39 @@
+from engine import *
+run()
+with sqlite3.connect(':memory:') as c:
+ panel=pd.read_csv(D/'panel.csv')
+ panel.to_sql('panel',c,index=False)
+ agg=pd.read_sql((D.parent/'audit.sql').read_text(),c)
+ print(agg);emit('annual',agg)
+ assert sum(agg.forecasts)==102 and agg.firms.min()==34
+ for col,l in [('mae_cash','cfo_margin'),('mae_profit','net_margin')]:
+  assert np.allclose(agg[col][:3],pd.read_csv(R/'peers.csv').groupby('year')['error_'+l].mean()[:3])
+# Replay the original FinSight sample separately. Do not combine currencies.
+a=pd.read_csv(D/'finsight.csv').query('year in [2024,2025]')
+print('FinSight',len(a),(a.Y-a.C).abs().mean(),(a.Y-a.N).abs().mean())
+assert len(a)==83 and abs((a.Y-a.C).abs().mean()-3.56)<.01
+cycle=365*(m.ar.rolling(2).mean()/m.sales+(m.inventory-m.ap).rolling(2).mean()/(m.sales-m.gross))
+assert np.allclose(cycle.tail(2),[46.80,40.34],atol=.005)
+assert abs(b.debt/(b.ebit+b.da)-3.34)<.005 and round(b.cfo)==6096
+u=pd.read_csv(D/'update.csv').iloc[0]
+assert u.cfo/u.net<b.cfo/b.profit
+perf=pd.read_csv(R/'statements.csv')
+assert len(perf)==15 and perf.gap.abs().max()<.002
+for k,v in perf.groupby('scenario'):
+ assert np.allclose(v.cash,b.cash+(v.cfo+v.cfi+v.cff).cumsum())
+ assert np.allclose(v.cfads-v.service,v.cfo+v.cfi+v.cff)
+ assert np.allclose(v.debt,b.debt+v.cff.cumsum())
+for name,args in cases.items():
+ limit=capacity(args)
+ assert 0<=limit<50000
+ assert first(*args,limit+.01)['dscr']<P['coverage']
+ if limit:assert abs(first(*args,limit)['dscr']-P['coverage'])<1e-7
+ assert waterfall(args,P['evidence'])[-1]==0
+proof=dict.fromkeys(P['evidence'],True)
+assert waterfall(base,proof)[-1]==490 and waterfall(cases['Rollover'],proof)[-1]==0
+for key in proof:
+ assert waterfall(base,{**proof,key:False})[-1]==0
+assert np.all(np.diff(pd.read_csv(R/'simulation.csv').below_target)>=0)
+assert pd.read_csv(R/'monthly.csv').shape[0]==60
+assert pd.read_csv(R/'grid.csv').shape[0]==338
+print('PASS')
