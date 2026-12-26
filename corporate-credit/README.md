@@ -1,5 +1,9 @@
 # Corporate Credit & Cash Flow Intelligence
 
+**V2.0 · Phase 4 | Module 12** · [Hội đồng mô phỏng](https://susayold.github.io/corporate-credit/?v=4#m12) · [Tờ trình 3 trang](Credit-Approval-Memo.pdf) · [Báo cáo tổng hợp 10 trang](Credit-Research-V2.pdf)
+
+[Quy trình và kiểm thử](PHASE4.md) · [Kết luận ban đầu](committee-record.csv) · [108 phương án](committee-scenarios.csv). Hoãn đề nghị 500 tỷ. Mức 490 tỷ chỉ là trần kỹ thuật. Không có phê duyệt hoặc quyền rút vốn.
+
 **V2.0 · Phase 3 | Module 08–11** · [Phương pháp](PHASE3.md) · [Mô hình](risk.py) · [Thử RAROC và giá](https://susayold.github.io/corporate-credit/?v=phase3#m10)
 
 Chạy `python risk.py`, `python render_risk.py`, `python -m unittest test_risk` và `node test_ui.cjs`. Xem [điểm](grades.csv), [mô phỏng 52 tuần](stress.csv), [216 cấu hình giá](pricing.csv) và [cảnh báo](watch.csv). Đây là phần mở rộng độc lập, giữ các kết quả gốc bên dưới làm đối chứng.
@@ -10,9 +14,9 @@ Chạy độc lập bằng Python 3.11+ với `python finance.py` và `python -m
 
 **V2.0 · Phase 1 | Module 01–03** · [Đọc kết quả và đính chính](PHASE1.md) · [Thử sáu cấu hình](https://susayold.github.io/corporate-credit/#evidence)
 
-23/34 mã có đủ bốn nhãn tháng 12. Cả sáu khoảng bootstrap đều chứa 0. Kiểm tra công khai với `python test_phase1.py` và `node test_ui.cjs`. PDF và Power BI bên dưới thuộc phiên bản 1.
+23/34 mã có đủ bốn nhãn tháng 12. Cả sáu khoảng bootstrap đều chứa 0. Kiểm tra công khai với `python test_phase1.py` và `node test_ui.cjs`. Tài liệu lưu trữ bên dưới thuộc phiên bản 1.
 
-[Hồ sơ tương tác](https://susayold.github.io/corporate-credit/) · [Báo cáo 12 trang](Committee.pdf) · [Power BI](Credit-PowerBI.zip)
+[Hồ sơ tương tác](https://susayold.github.io/corporate-credit/) · [Lưu trữ PDF v1](Committee.pdf) · [Lưu trữ Power BI v1](Credit-PowerBI.zip)
 
 **Tình huống giả định, ngày 26/12/2026.** Hoãn đề nghị 500 tỷ đồng trong 12 tháng. Khoản 490 tỷ là trần kỹ thuật dưới giả định cơ sở, không phải quyết định cấp tín dụng của bất kỳ bên nào. Dữ liệu hợp nhất và giả định mô hình không chứng minh tiền có thể chuyển đến pháp nhân vay.
 
@@ -52,7 +56,7 @@ Mô hình và kiểm thử cần NumPy và pandas. PDF cần ReportLab cùng Dej
 |09|5 kịch bản, 20.000 đường chung mỗi quy mô|Mô phỏng (results/simulation.csv)|
 |10|Cơ sở vay, cơ chế chặn rút và giá tối thiểu|24 tổ hợp (results/collateral.csv), 9 mức rủi ro (results/pricing.csv)|
 |11|Ngưỡng cảnh báo, đầu mối, hành động|Kịch bản (results/alerts.csv), rà soát mới (results/review.csv)|
-|12|Hồ sơ trình, biên bản và giám sát|[PDF](Committee.pdf), [PBIP](Credit-PowerBI.zip)|
+|12|Hồ sơ trình, biên bản và giám sát|[Tờ trình](Credit-Approval-Memo.pdf), [Hội đồng](PHASE4.md)|
 
 ## Dữ liệu và khả năng đối chiếu
 
@@ -62,7 +66,7 @@ Mô hình và kiểm thử cần NumPy và pandas. PDF cần ReportLab cùng Dej
 - [Credit gốc](https://susayold.github.io/credit-risk-portfolio/corporate-underwriting/) cung cấp câu hỏi, trần, mốc chu kỳ tiền, đòn bẩy, giá và các giả định tổn thất. Không có đầy đủ lịch gốc giải thích 1,45× so với 1,59×. Số dư, cash interest và CFADS có định nghĩa riêng. Chỉ số bao phủ lãi 5,07× dùng EBIT chia lãi tiền mặt. Không dùng mô hình PD bán lẻ cho công ty niêm yết.
 - [FinSight](https://susayold.github.io/finance-research/finsight/ratios.csv) cung cấp cặp C, N, Y để tái kiểm tra riêng. Kế thừa phương pháp giải ngược DSCR của VietGreen, ràng buộc thanh khoản của VietNova, kiểm tra nguồn rút của Harbour, so sánh dự báo theo thời gian của Delta và kiểm soát điều kiện của Credit Policy Lab. Đây là mô hình mới, không chuyển trực tiếp hệ số của doanh nghiệp khác.
 
-## Giả định và cách đọc
+## Giả định và cách đọc bản đối chứng ban đầu
 
 - Xem data/policy.json và engine.py. Giữ tiền gửi ngắn hạn ở giá sổ sách, không cấn trừ nghĩa vụ, không tính thu nhập đầu tư. Mọi năm trả lãi trên dư đầu kỳ và trả gốc cuối năm. Lô mua thêm 500 tỷ nằm riêng ngoài biến động vốn lưu động thường xuyên, giải ngân và mua hàng bù nhau. Phần thuế chỉ minh họa. Chênh lệch cân đối kế thừa do làm tròn. Số dư âm biểu thị thiếu nguồn trước can thiệp. Năm sau khi thiếu vốn chỉ là phép kéo dài cơ học.
 - Dòng tiền sẵn trả nợ trừ vốn lưu động thông thường và toàn bộ CapEx. Sàn DSCR 1,20×. Trần dòng tiền bằng khoản vay tối đa khi tính lại thuế và lãi, sau đó chặn theo tài sản và đề nghị, làm tròn xuống 10 tỷ. Bốn xác nhận hồ sơ đều đang thiếu. Cột release chỉ mô tả cổng chứng từ mỗi kịch bản, không tự phê duyệt. Trang web điều chỉnh khoản đề nghị, vòng quay và tỷ lệ gia hạn, giữ nguyên các biến cơ sở khác.

@@ -78,3 +78,30 @@ for(let i=0;i<9;i++){
 for(let i=0;i<6;i++)choose('gradeChoice',i)
 for(let i=0;i<4;i++)choose('shockChoice',i)
 console.log('PASS Phase 3 menus and 216 prices')
+elements.panelCase.value='Base'
+elements.panelPool.value='unverified'
+elements.panelLine.value='500'
+const cp=['entity','lien','stock','funding','review']
+for(const k of cp)elements['cp-'+k].checked=false
+for(const script of ['decision-data.js','decision-ui.js'])vm.runInNewContext(fs.readFileSync(__dirname+'/'+script,'utf8'),context)
+assert.match(elements.panelStatus.textContent,/Hoãn/)
+const matrix=fs.readFileSync(__dirname+'/committee-scenarios.csv','utf8').trim().split('\n').slice(1)
+assert.equal(matrix.length,108)
+for(const row of matrix){
+ const parts=row.split(',')
+ elements.panelCase.value=parts[0]
+ elements.panelLine.value=parts[1]
+ elements.panelPool.value=parts[2]
+ for(let i=0;i<32;i++){
+  cp.forEach((k,j)=>elements['cp-'+k].checked=!!(i&(1<<j)))
+  elements.panelCase.onchange()
+  const status=i<31?'DEFER':parts[12]
+  assert.ok(elements.panelStatus.textContent.startsWith({DEFER:'Hoãn',RESTRUCTURE:'Cần đổi',RESUBMIT:'Có thể trình'}[status]))
+  assert.match(elements.panelStatus.textContent,/Được rút 0 tỷ/)
+  if((i&6)!==6)assert.ok(elements.panelBasis.textContent.includes('Chưa xác minh'))
+ }
+}
+elements.panelReset.onclick()
+assert.equal(elements.panelPool.value,'unverified')
+assert.ok(cp.every(k=>!elements['cp-'+k].checked))
+console.log('PASS committee 108 x 32 states and reset')

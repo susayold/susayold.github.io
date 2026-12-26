@@ -23,3 +23,9 @@ tbody th{font-weight:550;background:inherit;color:inherit;text-align:left}
 .signal.Review{border-color:#c08423;background:#fff7e7}
 #m8 details{margin-bottom:16px}summary{cursor:pointer;font-weight:650}
 @media(max-width:520px){.riskInputs{display:block}#stressBars .auditRow{font-size:13px}}
+.panel fieldset{min-width:0;border:1px solid #8cbeba;padding:12px;border-radius:8px}
+.panel fieldset label{display:flex;gap:9px;align-items:flex-start;cursor:pointer}
+.panel input[type=checkbox]{flex:none;width:17px;height:17px;margin:4px 0 0}
+.panel .riskInputs label:last-child{grid-column:auto}
+#panelStatus{color:#15485d;font-size:21px}
+#m12 .buttons a{border:1px solid #8cbeba}
