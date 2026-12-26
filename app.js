@@ -10,7 +10,17 @@ crdpi:['Giám sát','Monitoring','showcase/financial-risk-analytics-portfolio/mo
 assurance:['Kiểm định thẻ điểm','Scorecard test','https://github.com/susayold/credit-model-assurance-lab/blob/main/lc_review.md'],
 capital:['Kế hoạch vốn','Capital plan','https://github.com/susayold/basel-iii/blob/main/docs/ke-hoach-von-ba-nam.md'],
 policy:['Thử nghiệm chính sách','Policy experiments','showcase/risk-system-rule-implementation/#bi-study']}
-function detail(p){const e=evidence[p.id];return p[lang]+(e?' <br>'+link(e[2],t(e[0],e[1])+' ↗','evidence'):'')}
+function extension(p){
+ const query=lang==='en'?'?lang=en':''
+ if(p.id==='capital')return link('labs/capital/'+query,t('Kiểm tra ngược sức chịu đựng','Reverse stress test')+' ↗','evidence')
+ if(p.id==='policy')return link('labs/policy/'+query,t('Lợi nhuận sau chi phí vốn','Risk-adjusted profit')+' ↗','evidence')
+ if(p.site.startsWith('studies/'))return link('labs/checks/'+query+'#'+p.site.split('/')[1].split('.')[0],t('Đối chiếu số liệu','Check figures')+' ↗','evidence')
+ return ''
+}
+function detail(p){
+ const e=evidence[p.id], links=[e?link(e[2],t(e[0],e[1])+' ↗','evidence'):'',extension(p)].filter(Boolean)
+ return p[lang]+(links.length?'<br>'+links.join(' · '):'')
+}
 function actions(p){return '<div class="actions">'+link(p.site,'Website ↗')+link(p.git,'GitHub ↗')+'</div>'}
 function heading(p){return '<div><h3>'+link(p.site,p.name)+'</h3><span class="tags">'+p.tags+'</span></div>'}
 const norm=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replaceAll('đ','d')
@@ -30,10 +40,10 @@ const featured=[
 function feature([id,img,accent,bg,vi,en]){
  const p=projects.find(x=>x.id===id)
  const group=id==='capital'?t('Vốn & dự phòng','Capital & provisions'):t(...labels[p.group])
- return '<article class="card" style="--accent:'+accent+';--tint:'+bg+'"><div class="kind">'+group+'</div>'+link(p.site,'<img src="'+img+'" alt="'+p.name+' · Power BI">','screen')+'<div class="text"><h3>'+link(p.site,p.name)+'</h3><p>'+t(vi,en)+'</p><span class="tags">'+p.tags+'</span>'+actions(p)+'</div></article>'
+ return '<article class="card" style="--accent:'+accent+';--tint:'+bg+'"><div class="kind">'+group+'</div>'+link(p.site,'<img src="'+img+'" alt="'+p.name+' · Power BI">','screen')+'<div class="text"><h3>'+link(p.site,p.name)+'</h3><p>'+t(vi,en)+(extension(p)?'<br>'+extension(p):'')+'</p><span class="tags">'+p.tags+'</span>'+actions(p)+'</div></article>'
 }
 function render(){
-for(const p of projects)if(p.site.startsWith('studies/'))p.site=p.site.split('?')[0]+(lang==='en'?'?lang=en':'')
+for(const p of projects)if((p.site.startsWith('studies/')||p.id==='merchant'))p.site=p.site.split('?')[0]+(lang==='en'?'?lang=en':'')
 document.documentElement.lang=lang
 document.querySelectorAll('[data-en]').forEach(e=>{e.dataset.vi??=e.textContent;e.textContent=e.dataset[lang]})
 $('q').placeholder=t('Tìm dự án, công cụ...','Search projects or tools...')

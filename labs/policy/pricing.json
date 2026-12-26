@@ -1,0 +1,1703 @@
+[
+  {
+    "d": 20,
+    "f": 5,
+    "k": 1,
+    "count": 0,
+    "winner": null,
+    "compare": [
+      {
+        "id": 0,
+        "auto": 25,
+        "upper": 35,
+        "dti": 0,
+        "fico": 0,
+        "fail": [
+          "bad",
+          "loss"
+        ],
+        "contribution": 48.8492,
+        "net": -219.6002,
+        "hurdle": 15.22705,
+        "raroc": 2.72952,
+        "ead": 17896.626,
+        "reviews": 261015,
+        "declines": 0
+      },
+      {
+        "id": 1,
+        "auto": 20,
+        "upper": 35,
+        "dti": 0,
+        "fico": 0,
+        "fail": [
+          "volume",
+          "review"
+        ],
+        "contribution": 64.1511,
+        "net": -188.1732,
+        "hurdle": 15.11864,
+        "raroc": 3.81361,
+        "ead": 16821.6204,
+        "reviews": 652585,
+        "declines": 0
+      },
+      {
+        "id": 5,
+        "auto": 15,
+        "upper": 25,
+        "dti": 0,
+        "fico": 0,
+        "fail": [
+          "volume",
+          "review"
+        ],
+        "contribution": 198.107,
+        "net": -1.999,
+        "hurdle": 14.01498,
+        "raroc": 14.85016,
+        "ead": 13340.3954,
+        "reviews": 650329,
+        "declines": 261015
+      }
+    ]
+  },
+  {
+    "d": 20,
+    "f": 5,
+    "k": 1.25,
+    "count": 0,
+    "winner": null,
+    "compare": [
+      {
+        "id": 0,
+        "auto": 25,
+        "upper": 35,
+        "dti": 0,
+        "fico": 0,
+        "fail": [
+          "bad",
+          "loss"
+        ],
+        "contribution": -296.7405,
+        "net": -565.1899,
+        "hurdle": 17.15808,
+        "raroc": -16.58081,
+        "ead": 17896.626,
+        "reviews": 261015,
+        "declines": 0
+      },
+      {
+        "id": 1,
+        "auto": 20,
+        "upper": 35,
+        "dti": 0,
+        "fico": 0,
+        "fail": [
+          "volume",
+          "review"
+        ],
+        "contribution": -255.9173,
+        "net": -508.2416,
+        "hurdle": 17.02136,
+        "raroc": -15.21359,
+        "ead": 16821.6204,
+        "reviews": 652585,
+        "declines": 0
+      },
+      {
+        "id": 15,
+        "auto": 15,
+        "upper": 25,
+        "dti": 50,
+        "fico": 700,
+        "fail": [
+          "volume",
+          "review"
+        ],
+        "contribution": -21.9371,
+        "net": -218.2063,
+        "hurdle": 15.66766,
+        "raroc": -1.67656,
+        "ead": 13084.6121,
+        "reviews": 728767,
+        "declines": 261015
+      }
+    ]
+  },
+  {
+    "d": 20,
+    "f": 5,
+    "k": 1.5,
+    "count": 0,
+    "winner": null,
+    "compare": [
+      {
+        "id": 0,
+        "auto": 25,
+        "upper": 35,
+        "dti": 0,
+        "fico": 0,
+        "fail": [
+          "bad",
+          "loss"
+        ],
+        "contribution": -642.3303,
+        "net": -910.7796,
+        "hurdle": 19.08911,
+        "raroc": -35.89114,
+        "ead": 17896.626,
+        "reviews": 261015,
+        "declines": 0
+      },
+      {
+        "id": 1,
+        "auto": 20,
+        "upper": 35,
+        "dti": 0,
+        "fico": 0,
+        "fail": [
+          "volume",
+          "review"
+        ],
+        "contribution": -575.9856,
+        "net": -828.3099,
+        "hurdle": 18.92408,
+        "raroc": -34.24079,
+        "ead": 16821.6204,
+        "reviews": 652585,
+        "declines": 0
+      },
+      {
+        "id": 15,
+        "auto": 15,
+        "upper": 25,
+        "dti": 50,
+        "fico": 700,
+        "fail": [
+          "volume",
+          "review"
+        ],
+        "contribution": -235.3868,
+        "net": -431.656,
+        "hurdle": 17.29896,
+        "raroc": -17.98959,
+        "ead": 13084.6121,
+        "reviews": 728767,
+        "declines": 261015
+      }
+    ]
+  },
+  {
+    "d": 20,
+    "f": 7,
+    "k": 1,
+    "count": 0,
+    "winner": null,
+    "compare": [
+      {
+        "id": 0,
+        "auto": 25,
+        "upper": 35,
+        "dti": 0,
+        "fico": 0,
+        "fail": [
+          "bad",
+          "loss"
+        ],
+        "contribution": -309.0833,
+        "net": -577.5327,
+        "hurdle": 17.22705,
+        "raroc": -17.27048,
+        "ead": 17896.626,
+        "reviews": 261015,
+        "declines": 0
+      },
+      {
+        "id": 1,
+        "auto": 20,
+        "upper": 35,
+        "dti": 0,
+        "fico": 0,
+        "fail": [
+          "volume",
+          "review"
+        ],
+        "contribution": -272.2813,
+        "net": -524.6056,
+        "hurdle": 17.11864,
+        "raroc": -16.18639,
+        "ead": 16821.6204,
+        "reviews": 652585,
+        "declines": 0
+      },
+      {
+        "id": 15,
+        "auto": 15,
+        "upper": 25,
+        "dti": 50,
+        "fico": 700,
+        "fail": [
+          "volume",
+          "review"
+        ],
+        "contribution": -70.1796,
+        "net": -266.4488,
+        "hurdle": 16.03635,
+        "raroc": -5.36352,
+        "ead": 13084.6121,
+        "reviews": 728767,
+        "declines": 261015
+      }
+    ]
+  },
+  {
+    "d": 20,
+    "f": 7,
+    "k": 1.25,
+    "count": 0,
+    "winner": null,
+    "compare": [
+      {
+        "id": 0,
+        "auto": 25,
+        "upper": 35,
+        "dti": 0,
+        "fico": 0,
+        "fail": [
+          "bad",
+          "loss"
+        ],
+        "contribution": -654.6731,
+        "net": -923.1224,
+        "hurdle": 19.15808,
+        "raroc": -36.58081,
+        "ead": 17896.626,
+        "reviews": 261015,
+        "declines": 0
+      },
+      {
+        "id": 1,
+        "auto": 20,
+        "upper": 35,
+        "dti": 0,
+        "fico": 0,
+        "fail": [
+          "volume",
+          "review"
+        ],
+        "contribution": -592.3497,
+        "net": -844.674,
+        "hurdle": 19.02136,
+        "raroc": -35.21359,
+        "ead": 16821.6204,
+        "reviews": 652585,
+        "declines": 0
+      },
+      {
+        "id": 7,
+        "auto": 15,
+        "upper": 25,
+        "dti": 30,
+        "fico": 700,
+        "fail": [
+          "volume",
+          "review"
+        ],
+        "contribution": -283.778,
+        "net": -479.8792,
+        "hurdle": 17.67065,
+        "raroc": -21.70651,
+        "ead": 13073.4086,
+        "reviews": 732583,
+        "declines": 261015
+      }
+    ]
+  },
+  {
+    "d": 20,
+    "f": 7,
+    "k": 1.5,
+    "count": 0,
+    "winner": null,
+    "compare": [
+      {
+        "id": 0,
+        "auto": 25,
+        "upper": 35,
+        "dti": 0,
+        "fico": 0,
+        "fail": [
+          "bad",
+          "loss"
+        ],
+        "contribution": -1000.2628,
+        "net": -1268.7122,
+        "hurdle": 21.08911,
+        "raroc": -55.89114,
+        "ead": 17896.626,
+        "reviews": 261015,
+        "declines": 0
+      },
+      {
+        "id": 1,
+        "auto": 20,
+        "upper": 35,
+        "dti": 0,
+        "fico": 0,
+        "fail": [
+          "volume",
+          "review"
+        ],
+        "contribution": -912.418,
+        "net": -1164.7423,
+        "hurdle": 20.92408,
+        "raroc": -54.24079,
+        "ead": 16821.6204,
+        "reviews": 652585,
+        "declines": 0
+      },
+      {
+        "id": 7,
+        "auto": 15,
+        "upper": 25,
+        "dti": 30,
+        "fico": 700,
+        "fail": [
+          "volume",
+          "review"
+        ],
+        "contribution": -497.1215,
+        "net": -693.2226,
+        "hurdle": 19.30254,
+        "raroc": -38.02539,
+        "ead": 13073.4086,
+        "reviews": 732583,
+        "declines": 261015
+      }
+    ]
+  },
+  {
+    "d": 20,
+    "f": 9,
+    "k": 1,
+    "count": 0,
+    "winner": null,
+    "compare": [
+      {
+        "id": 0,
+        "auto": 25,
+        "upper": 35,
+        "dti": 0,
+        "fico": 0,
+        "fail": [
+          "bad",
+          "loss"
+        ],
+        "contribution": -667.0159,
+        "net": -935.4652,
+        "hurdle": 19.22705,
+        "raroc": -37.27048,
+        "ead": 17896.626,
+        "reviews": 261015,
+        "declines": 0
+      },
+      {
+        "id": 1,
+        "auto": 20,
+        "upper": 35,
+        "dti": 0,
+        "fico": 0,
+        "fail": [
+          "volume",
+          "review"
+        ],
+        "contribution": -608.7137,
+        "net": -861.038,
+        "hurdle": 19.11864,
+        "raroc": -36.18639,
+        "ead": 16821.6204,
+        "reviews": 652585,
+        "declines": 0
+      },
+      {
+        "id": 7,
+        "auto": 15,
+        "upper": 25,
+        "dti": 30,
+        "fico": 700,
+        "fail": [
+          "volume",
+          "review"
+        ],
+        "contribution": -331.9027,
+        "net": -528.0039,
+        "hurdle": 18.03876,
+        "raroc": -25.38762,
+        "ead": 13073.4086,
+        "reviews": 732583,
+        "declines": 261015
+      }
+    ]
+  },
+  {
+    "d": 20,
+    "f": 9,
+    "k": 1.25,
+    "count": 0,
+    "winner": null,
+    "compare": [
+      {
+        "id": 0,
+        "auto": 25,
+        "upper": 35,
+        "dti": 0,
+        "fico": 0,
+        "fail": [
+          "bad",
+          "loss"
+        ],
+        "contribution": -1012.6056,
+        "net": -1281.055,
+        "hurdle": 21.15808,
+        "raroc": -56.58081,
+        "ead": 17896.626,
+        "reviews": 261015,
+        "declines": 0
+      },
+      {
+        "id": 1,
+        "auto": 20,
+        "upper": 35,
+        "dti": 0,
+        "fico": 0,
+        "fail": [
+          "volume",
+          "review"
+        ],
+        "contribution": -928.7821,
+        "net": -1181.1064,
+        "hurdle": 21.02136,
+        "raroc": -55.21359,
+        "ead": 16821.6204,
+        "reviews": 652585,
+        "declines": 0
+      },
+      {
+        "id": 7,
+        "auto": 15,
+        "upper": 25,
+        "dti": 30,
+        "fico": 700,
+        "fail": [
+          "volume",
+          "review"
+        ],
+        "contribution": -545.2462,
+        "net": -741.3473,
+        "hurdle": 19.67065,
+        "raroc": -41.70651,
+        "ead": 13073.4086,
+        "reviews": 732583,
+        "declines": 261015
+      }
+    ]
+  },
+  {
+    "d": 20,
+    "f": 9,
+    "k": 1.5,
+    "count": 0,
+    "winner": null,
+    "compare": [
+      {
+        "id": 0,
+        "auto": 25,
+        "upper": 35,
+        "dti": 0,
+        "fico": 0,
+        "fail": [
+          "bad",
+          "loss"
+        ],
+        "contribution": -1358.1953,
+        "net": -1626.6447,
+        "hurdle": 23.08911,
+        "raroc": -75.89114,
+        "ead": 17896.626,
+        "reviews": 261015,
+        "declines": 0
+      },
+      {
+        "id": 1,
+        "auto": 20,
+        "upper": 35,
+        "dti": 0,
+        "fico": 0,
+        "fail": [
+          "volume",
+          "review"
+        ],
+        "contribution": -1248.8504,
+        "net": -1501.1747,
+        "hurdle": 22.92408,
+        "raroc": -74.24079,
+        "ead": 16821.6204,
+        "reviews": 652585,
+        "declines": 0
+      },
+      {
+        "id": 7,
+        "auto": 15,
+        "upper": 25,
+        "dti": 30,
+        "fico": 700,
+        "fail": [
+          "volume",
+          "review"
+        ],
+        "contribution": -758.5897,
+        "net": -954.6908,
+        "hurdle": 21.30254,
+        "raroc": -58.02539,
+        "ead": 13073.4086,
+        "reviews": 732583,
+        "declines": 261015
+      }
+    ]
+  },
+  {
+    "d": 30,
+    "f": 5,
+    "k": 1,
+    "count": 0,
+    "winner": null,
+    "compare": [
+      {
+        "id": 0,
+        "auto": 25,
+        "upper": 35,
+        "dti": 0,
+        "fico": 0,
+        "fail": [
+          "bad",
+          "loss"
+        ],
+        "contribution": 66.4949,
+        "net": -196.8105,
+        "hurdle": 15.12119,
+        "raroc": 3.78809,
+        "ead": 17553.6943,
+        "reviews": 261015,
+        "declines": 0
+      },
+      {
+        "id": 1,
+        "auto": 20,
+        "upper": 35,
+        "dti": 0,
+        "fico": 0,
+        "fail": [
+          "volume",
+          "review"
+        ],
+        "contribution": 89.8393,
+        "net": -149.2784,
+        "hurdle": 14.93643,
+        "raroc": 5.63568,
+        "ead": 15941.1859,
+        "reviews": 652585,
+        "declines": 0
+      },
+      {
+        "id": 5,
+        "auto": 15,
+        "upper": 25,
+        "dti": 0,
+        "fico": 0,
+        "fail": [
+          "volume",
+          "review"
+        ],
+        "contribution": 202.5422,
+        "net": 16.0321,
+        "hurdle": 13.87106,
+        "raroc": 16.28938,
+        "ead": 12434.0069,
+        "reviews": 650329,
+        "declines": 261015
+      }
+    ]
+  },
+  {
+    "d": 30,
+    "f": 5,
+    "k": 1.25,
+    "count": 0,
+    "winner": null,
+    "compare": [
+      {
+        "id": 0,
+        "auto": 25,
+        "upper": 35,
+        "dti": 0,
+        "fico": 0,
+        "fail": [
+          "bad",
+          "loss"
+        ],
+        "contribution": -267.8247,
+        "net": -531.1301,
+        "hurdle": 17.02575,
+        "raroc": -15.25746,
+        "ead": 17553.6943,
+        "reviews": 261015,
+        "declines": 0
+      },
+      {
+        "id": 1,
+        "auto": 20,
+        "upper": 35,
+        "dti": 0,
+        "fico": 0,
+        "fail": [
+          "volume",
+          "review"
+        ],
+        "contribution": -206.1982,
+        "net": -445.316,
+        "hurdle": 16.79349,
+        "raroc": -12.93494,
+        "ead": 15941.1859,
+        "reviews": 652585,
+        "declines": 0
+      },
+      {
+        "id": 15,
+        "auto": 15,
+        "upper": 25,
+        "dti": 50,
+        "fico": 700,
+        "fail": [
+          "volume",
+          "review"
+        ],
+        "contribution": 0.2692,
+        "net": -180.4858,
+        "hurdle": 15.49777,
+        "raroc": 0.02234,
+        "ead": 12050.332,
+        "reviews": 728767,
+        "declines": 261015
+      }
+    ]
+  },
+  {
+    "d": 30,
+    "f": 5,
+    "k": 1.5,
+    "count": 0,
+    "winner": null,
+    "compare": [
+      {
+        "id": 0,
+        "auto": 25,
+        "upper": 35,
+        "dti": 0,
+        "fico": 0,
+        "fail": [
+          "bad",
+          "loss"
+        ],
+        "contribution": -602.1444,
+        "net": -865.4498,
+        "hurdle": 18.9303,
+        "raroc": -34.303,
+        "ead": 17553.6943,
+        "reviews": 261015,
+        "declines": 0
+      },
+      {
+        "id": 1,
+        "auto": 20,
+        "upper": 35,
+        "dti": 0,
+        "fico": 0,
+        "fail": [
+          "volume",
+          "review"
+        ],
+        "contribution": -502.2358,
+        "net": -741.3536,
+        "hurdle": 18.65056,
+        "raroc": -31.50555,
+        "ead": 15941.1859,
+        "reviews": 652585,
+        "declines": 0
+      },
+      {
+        "id": 15,
+        "auto": 15,
+        "upper": 25,
+        "dti": 50,
+        "fico": 700,
+        "fail": [
+          "volume",
+          "review"
+        ],
+        "contribution": -192.1908,
+        "net": -372.9458,
+        "hurdle": 17.0949,
+        "raroc": -15.949,
+        "ead": 12050.332,
+        "reviews": 728767,
+        "declines": 261015
+      }
+    ]
+  },
+  {
+    "d": 30,
+    "f": 7,
+    "k": 1,
+    "count": 0,
+    "winner": null,
+    "compare": [
+      {
+        "id": 0,
+        "auto": 25,
+        "upper": 35,
+        "dti": 0,
+        "fico": 0,
+        "fail": [
+          "bad",
+          "loss"
+        ],
+        "contribution": -284.579,
+        "net": -547.8844,
+        "hurdle": 17.12119,
+        "raroc": -16.21191,
+        "ead": 17553.6943,
+        "reviews": 261015,
+        "declines": 0
+      },
+      {
+        "id": 1,
+        "auto": 20,
+        "upper": 35,
+        "dti": 0,
+        "fico": 0,
+        "fail": [
+          "volume",
+          "review"
+        ],
+        "contribution": -228.9844,
+        "net": -468.1022,
+        "hurdle": 16.93643,
+        "raroc": -14.36432,
+        "ead": 15941.1859,
+        "reviews": 652585,
+        "declines": 0
+      },
+      {
+        "id": 15,
+        "auto": 15,
+        "upper": 25,
+        "dti": 50,
+        "fico": 700,
+        "fail": [
+          "volume",
+          "review"
+        ],
+        "contribution": -48.2775,
+        "net": -229.0325,
+        "hurdle": 15.90063,
+        "raroc": -4.00632,
+        "ead": 12050.332,
+        "reviews": 728767,
+        "declines": 261015
+      }
+    ]
+  },
+  {
+    "d": 30,
+    "f": 7,
+    "k": 1.25,
+    "count": 0,
+    "winner": null,
+    "compare": [
+      {
+        "id": 0,
+        "auto": 25,
+        "upper": 35,
+        "dti": 0,
+        "fico": 0,
+        "fail": [
+          "bad",
+          "loss"
+        ],
+        "contribution": -618.8986,
+        "net": -882.204,
+        "hurdle": 19.02575,
+        "raroc": -35.25746,
+        "ead": 17553.6943,
+        "reviews": 261015,
+        "declines": 0
+      },
+      {
+        "id": 1,
+        "auto": 20,
+        "upper": 35,
+        "dti": 0,
+        "fico": 0,
+        "fail": [
+          "volume",
+          "review"
+        ],
+        "contribution": -525.022,
+        "net": -764.1398,
+        "hurdle": 18.79349,
+        "raroc": -32.93494,
+        "ead": 15941.1859,
+        "reviews": 652585,
+        "declines": 0
+      },
+      {
+        "id": 7,
+        "auto": 15,
+        "upper": 25,
+        "dti": 30,
+        "fico": 700,
+        "fail": [
+          "volume",
+          "review"
+        ],
+        "contribution": -240.9567,
+        "net": -421.4596,
+        "hurdle": 17.50238,
+        "raroc": -20.02378,
+        "ead": 12033.5267,
+        "reviews": 732583,
+        "declines": 261015
+      }
+    ]
+  },
+  {
+    "d": 30,
+    "f": 7,
+    "k": 1.5,
+    "count": 0,
+    "winner": null,
+    "compare": [
+      {
+        "id": 0,
+        "auto": 25,
+        "upper": 35,
+        "dti": 0,
+        "fico": 0,
+        "fail": [
+          "bad",
+          "loss"
+        ],
+        "contribution": -953.2183,
+        "net": -1216.5237,
+        "hurdle": 20.9303,
+        "raroc": -54.303,
+        "ead": 17553.6943,
+        "reviews": 261015,
+        "declines": 0
+      },
+      {
+        "id": 1,
+        "auto": 20,
+        "upper": 35,
+        "dti": 0,
+        "fico": 0,
+        "fail": [
+          "volume",
+          "review"
+        ],
+        "contribution": -821.0596,
+        "net": -1060.1773,
+        "hurdle": 20.65056,
+        "raroc": -51.50555,
+        "ead": 15941.1859,
+        "reviews": 652585,
+        "declines": 0
+      },
+      {
+        "id": 7,
+        "auto": 15,
+        "upper": 25,
+        "dti": 30,
+        "fico": 700,
+        "fail": [
+          "volume",
+          "review"
+        ],
+        "contribution": -433.2573,
+        "net": -613.7602,
+        "hurdle": 19.10042,
+        "raroc": -36.00419,
+        "ead": 12033.5267,
+        "reviews": 732583,
+        "declines": 261015
+      }
+    ]
+  },
+  {
+    "d": 30,
+    "f": 9,
+    "k": 1,
+    "count": 0,
+    "winner": null,
+    "compare": [
+      {
+        "id": 0,
+        "auto": 25,
+        "upper": 35,
+        "dti": 0,
+        "fico": 0,
+        "fail": [
+          "bad",
+          "loss"
+        ],
+        "contribution": -635.6529,
+        "net": -898.9583,
+        "hurdle": 19.12119,
+        "raroc": -36.21191,
+        "ead": 17553.6943,
+        "reviews": 261015,
+        "declines": 0
+      },
+      {
+        "id": 1,
+        "auto": 20,
+        "upper": 35,
+        "dti": 0,
+        "fico": 0,
+        "fail": [
+          "volume",
+          "review"
+        ],
+        "contribution": -547.8081,
+        "net": -786.9259,
+        "hurdle": 18.93643,
+        "raroc": -34.36432,
+        "ead": 15941.1859,
+        "reviews": 652585,
+        "declines": 0
+      },
+      {
+        "id": 7,
+        "auto": 15,
+        "upper": 25,
+        "dti": 30,
+        "fico": 700,
+        "fail": [
+          "volume",
+          "review"
+        ],
+        "contribution": -289.3266,
+        "net": -469.8295,
+        "hurdle": 17.90434,
+        "raroc": -24.04338,
+        "ead": 12033.5267,
+        "reviews": 732583,
+        "declines": 261015
+      }
+    ]
+  },
+  {
+    "d": 30,
+    "f": 9,
+    "k": 1.25,
+    "count": 0,
+    "winner": null,
+    "compare": [
+      {
+        "id": 0,
+        "auto": 25,
+        "upper": 35,
+        "dti": 0,
+        "fico": 0,
+        "fail": [
+          "bad",
+          "loss"
+        ],
+        "contribution": -969.9725,
+        "net": -1233.2779,
+        "hurdle": 21.02575,
+        "raroc": -55.25746,
+        "ead": 17553.6943,
+        "reviews": 261015,
+        "declines": 0
+      },
+      {
+        "id": 1,
+        "auto": 20,
+        "upper": 35,
+        "dti": 0,
+        "fico": 0,
+        "fail": [
+          "volume",
+          "review"
+        ],
+        "contribution": -843.8457,
+        "net": -1082.9635,
+        "hurdle": 20.79349,
+        "raroc": -52.93494,
+        "ead": 15941.1859,
+        "reviews": 652585,
+        "declines": 0
+      },
+      {
+        "id": 7,
+        "auto": 15,
+        "upper": 25,
+        "dti": 30,
+        "fico": 700,
+        "fail": [
+          "volume",
+          "review"
+        ],
+        "contribution": -481.6272,
+        "net": -662.1301,
+        "hurdle": 19.50238,
+        "raroc": -40.02378,
+        "ead": 12033.5267,
+        "reviews": 732583,
+        "declines": 261015
+      }
+    ]
+  },
+  {
+    "d": 30,
+    "f": 9,
+    "k": 1.5,
+    "count": 0,
+    "winner": null,
+    "compare": [
+      {
+        "id": 0,
+        "auto": 25,
+        "upper": 35,
+        "dti": 0,
+        "fico": 0,
+        "fail": [
+          "bad",
+          "loss"
+        ],
+        "contribution": -1304.2922,
+        "net": -1567.5976,
+        "hurdle": 22.9303,
+        "raroc": -74.303,
+        "ead": 17553.6943,
+        "reviews": 261015,
+        "declines": 0
+      },
+      {
+        "id": 1,
+        "auto": 20,
+        "upper": 35,
+        "dti": 0,
+        "fico": 0,
+        "fail": [
+          "volume",
+          "review"
+        ],
+        "contribution": -1139.8833,
+        "net": -1379.0011,
+        "hurdle": 22.65056,
+        "raroc": -71.50555,
+        "ead": 15941.1859,
+        "reviews": 652585,
+        "declines": 0
+      },
+      {
+        "id": 7,
+        "auto": 15,
+        "upper": 25,
+        "dti": 30,
+        "fico": 700,
+        "fail": [
+          "volume",
+          "review"
+        ],
+        "contribution": -673.9279,
+        "net": -854.4308,
+        "hurdle": 21.10042,
+        "raroc": -56.00419,
+        "ead": 12033.5267,
+        "reviews": 732583,
+        "declines": 261015
+      }
+    ]
+  },
+  {
+    "d": 40,
+    "f": 5,
+    "k": 1,
+    "count": 0,
+    "winner": null,
+    "compare": [
+      {
+        "id": 0,
+        "auto": 25,
+        "upper": 35,
+        "dti": 0,
+        "fico": 0,
+        "fail": [
+          "bad",
+          "loss"
+        ],
+        "contribution": 84.1407,
+        "net": -174.0208,
+        "hurdle": 15.01112,
+        "raroc": 4.88884,
+        "ead": 17210.7626,
+        "reviews": 261015,
+        "declines": 0
+      },
+      {
+        "id": 1,
+        "auto": 20,
+        "upper": 35,
+        "dti": 0,
+        "fico": 0,
+        "fail": [
+          "volume",
+          "review"
+        ],
+        "contribution": 115.5276,
+        "net": -110.3837,
+        "hurdle": 14.73292,
+        "raroc": 7.67077,
+        "ead": 15060.7514,
+        "reviews": 652585,
+        "declines": 0
+      },
+      {
+        "id": 5,
+        "auto": 15,
+        "upper": 25,
+        "dti": 0,
+        "fico": 0,
+        "fail": [
+          "volume",
+          "review"
+        ],
+        "contribution": 206.9775,
+        "net": 34.0632,
+        "hurdle": 13.70451,
+        "raroc": 17.95492,
+        "ead": 11527.6184,
+        "reviews": 650329,
+        "declines": 261015
+      }
+    ]
+  },
+  {
+    "d": 40,
+    "f": 5,
+    "k": 1.25,
+    "count": 0,
+    "winner": null,
+    "compare": [
+      {
+        "id": 0,
+        "auto": 25,
+        "upper": 35,
+        "dti": 0,
+        "fico": 0,
+        "fail": [
+          "bad",
+          "loss"
+        ],
+        "contribution": -238.9089,
+        "net": -497.0704,
+        "hurdle": 16.88814,
+        "raroc": -13.88137,
+        "ead": 17210.7626,
+        "reviews": 261015,
+        "declines": 0
+      },
+      {
+        "id": 1,
+        "auto": 20,
+        "upper": 35,
+        "dti": 0,
+        "fico": 0,
+        "fail": [
+          "volume",
+          "review"
+        ],
+        "contribution": -156.4792,
+        "net": -382.3905,
+        "hurdle": 16.53899,
+        "raroc": -10.38987,
+        "ead": 15060.7514,
+        "reviews": 652585,
+        "declines": 0
+      },
+      {
+        "id": 15,
+        "auto": 15,
+        "upper": 25,
+        "dti": 50,
+        "fico": 700,
+        "fail": [
+          "volume",
+          "review"
+        ],
+        "contribution": 22.4754,
+        "net": -142.7653,
+        "hurdle": 15.29598,
+        "raroc": 2.04024,
+        "ead": 11016.0519,
+        "reviews": 728767,
+        "declines": 261015
+      }
+    ]
+  },
+  {
+    "d": 40,
+    "f": 5,
+    "k": 1.5,
+    "count": 0,
+    "winner": null,
+    "compare": [
+      {
+        "id": 0,
+        "auto": 25,
+        "upper": 35,
+        "dti": 0,
+        "fico": 0,
+        "fail": [
+          "bad",
+          "loss"
+        ],
+        "contribution": -561.9585,
+        "net": -820.1199,
+        "hurdle": 18.76516,
+        "raroc": -32.65158,
+        "ead": 17210.7626,
+        "reviews": 261015,
+        "declines": 0
+      },
+      {
+        "id": 1,
+        "auto": 20,
+        "upper": 35,
+        "dti": 0,
+        "fico": 0,
+        "fail": [
+          "volume",
+          "review"
+        ],
+        "contribution": -428.4861,
+        "net": -654.3973,
+        "hurdle": 18.34505,
+        "raroc": -28.45051,
+        "ead": 15060.7514,
+        "reviews": 652585,
+        "declines": 0
+      },
+      {
+        "id": 15,
+        "auto": 15,
+        "upper": 25,
+        "dti": 50,
+        "fico": 700,
+        "fail": [
+          "volume",
+          "review"
+        ],
+        "contribution": -148.9948,
+        "net": -314.2356,
+        "hurdle": 16.85252,
+        "raroc": -13.52524,
+        "ead": 11016.0519,
+        "reviews": 728767,
+        "declines": 261015
+      }
+    ]
+  },
+  {
+    "d": 40,
+    "f": 7,
+    "k": 1,
+    "count": 0,
+    "winner": null,
+    "compare": [
+      {
+        "id": 0,
+        "auto": 25,
+        "upper": 35,
+        "dti": 0,
+        "fico": 0,
+        "fail": [
+          "bad",
+          "loss"
+        ],
+        "contribution": -260.0746,
+        "net": -518.236,
+        "hurdle": 17.01112,
+        "raroc": -15.11116,
+        "ead": 17210.7626,
+        "reviews": 261015,
+        "declines": 0
+      },
+      {
+        "id": 1,
+        "auto": 20,
+        "upper": 35,
+        "dti": 0,
+        "fico": 0,
+        "fail": [
+          "volume",
+          "review"
+        ],
+        "contribution": -185.6874,
+        "net": -411.5987,
+        "hurdle": 16.73292,
+        "raroc": -12.32923,
+        "ead": 15060.7514,
+        "reviews": 652585,
+        "declines": 0
+      },
+      {
+        "id": 15,
+        "auto": 15,
+        "upper": 25,
+        "dti": 50,
+        "fico": 700,
+        "fail": [
+          "volume",
+          "review"
+        ],
+        "contribution": -26.3754,
+        "net": -191.6161,
+        "hurdle": 15.73943,
+        "raroc": -2.39427,
+        "ead": 11016.0519,
+        "reviews": 728767,
+        "declines": 261015
+      }
+    ]
+  },
+  {
+    "d": 40,
+    "f": 7,
+    "k": 1.25,
+    "count": 0,
+    "winner": null,
+    "compare": [
+      {
+        "id": 0,
+        "auto": 25,
+        "upper": 35,
+        "dti": 0,
+        "fico": 0,
+        "fail": [
+          "bad",
+          "loss"
+        ],
+        "contribution": -583.1242,
+        "net": -841.2856,
+        "hurdle": 18.88814,
+        "raroc": -33.88137,
+        "ead": 17210.7626,
+        "reviews": 261015,
+        "declines": 0
+      },
+      {
+        "id": 1,
+        "auto": 20,
+        "upper": 35,
+        "dti": 0,
+        "fico": 0,
+        "fail": [
+          "volume",
+          "review"
+        ],
+        "contribution": -457.6943,
+        "net": -683.6055,
+        "hurdle": 18.53899,
+        "raroc": -30.38987,
+        "ead": 15060.7514,
+        "reviews": 652585,
+        "declines": 0
+      },
+      {
+        "id": 7,
+        "auto": 15,
+        "upper": 25,
+        "dti": 30,
+        "fico": 700,
+        "fail": [
+          "volume",
+          "review"
+        ],
+        "contribution": -198.1354,
+        "net": -363.04,
+        "hurdle": 17.30227,
+        "raroc": -18.02272,
+        "ead": 10993.6449,
+        "reviews": 732583,
+        "declines": 261015
+      }
+    ]
+  },
+  {
+    "d": 40,
+    "f": 7,
+    "k": 1.5,
+    "count": 0,
+    "winner": null,
+    "compare": [
+      {
+        "id": 0,
+        "auto": 25,
+        "upper": 35,
+        "dti": 0,
+        "fico": 0,
+        "fail": [
+          "bad",
+          "loss"
+        ],
+        "contribution": -906.1738,
+        "net": -1164.3352,
+        "hurdle": 20.76516,
+        "raroc": -52.65158,
+        "ead": 17210.7626,
+        "reviews": 261015,
+        "declines": 0
+      },
+      {
+        "id": 1,
+        "auto": 20,
+        "upper": 35,
+        "dti": 0,
+        "fico": 0,
+        "fail": [
+          "volume",
+          "review"
+        ],
+        "contribution": -729.7011,
+        "net": -955.6124,
+        "hurdle": 20.34505,
+        "raroc": -48.45051,
+        "ead": 15060.7514,
+        "reviews": 652585,
+        "declines": 0
+      },
+      {
+        "id": 7,
+        "auto": 15,
+        "upper": 25,
+        "dti": 30,
+        "fico": 700,
+        "fail": [
+          "volume",
+          "review"
+        ],
+        "contribution": -369.3931,
+        "net": -534.2978,
+        "hurdle": 18.86006,
+        "raroc": -33.60061,
+        "ead": 10993.6449,
+        "reviews": 732583,
+        "declines": 261015
+      }
+    ]
+  },
+  {
+    "d": 40,
+    "f": 9,
+    "k": 1,
+    "count": 0,
+    "winner": null,
+    "compare": [
+      {
+        "id": 0,
+        "auto": 25,
+        "upper": 35,
+        "dti": 0,
+        "fico": 0,
+        "fail": [
+          "bad",
+          "loss"
+        ],
+        "contribution": -604.2899,
+        "net": -862.4513,
+        "hurdle": 19.01112,
+        "raroc": -35.11116,
+        "ead": 17210.7626,
+        "reviews": 261015,
+        "declines": 0
+      },
+      {
+        "id": 1,
+        "auto": 20,
+        "upper": 35,
+        "dti": 0,
+        "fico": 0,
+        "fail": [
+          "volume",
+          "review"
+        ],
+        "contribution": -486.9025,
+        "net": -712.8137,
+        "hurdle": 18.73292,
+        "raroc": -32.32923,
+        "ead": 15060.7514,
+        "reviews": 652585,
+        "declines": 0
+      },
+      {
+        "id": 7,
+        "auto": 15,
+        "upper": 25,
+        "dti": 30,
+        "fico": 700,
+        "fail": [
+          "volume",
+          "review"
+        ],
+        "contribution": -246.7505,
+        "net": -411.6552,
+        "hurdle": 17.74448,
+        "raroc": -22.44483,
+        "ead": 10993.6449,
+        "reviews": 732583,
+        "declines": 261015
+      }
+    ]
+  },
+  {
+    "d": 40,
+    "f": 9,
+    "k": 1.25,
+    "count": 0,
+    "winner": null,
+    "compare": [
+      {
+        "id": 0,
+        "auto": 25,
+        "upper": 35,
+        "dti": 0,
+        "fico": 0,
+        "fail": [
+          "bad",
+          "loss"
+        ],
+        "contribution": -927.3394,
+        "net": -1185.5009,
+        "hurdle": 20.88814,
+        "raroc": -53.88137,
+        "ead": 17210.7626,
+        "reviews": 261015,
+        "declines": 0
+      },
+      {
+        "id": 1,
+        "auto": 20,
+        "upper": 35,
+        "dti": 0,
+        "fico": 0,
+        "fail": [
+          "volume",
+          "review"
+        ],
+        "contribution": -758.9093,
+        "net": -984.8206,
+        "hurdle": 20.53899,
+        "raroc": -50.38987,
+        "ead": 15060.7514,
+        "reviews": 652585,
+        "declines": 0
+      },
+      {
+        "id": 7,
+        "auto": 15,
+        "upper": 25,
+        "dti": 30,
+        "fico": 700,
+        "fail": [
+          "volume",
+          "review"
+        ],
+        "contribution": -418.0083,
+        "net": -582.9129,
+        "hurdle": 19.30227,
+        "raroc": -38.02272,
+        "ead": 10993.6449,
+        "reviews": 732583,
+        "declines": 261015
+      }
+    ]
+  },
+  {
+    "d": 40,
+    "f": 9,
+    "k": 1.5,
+    "count": 0,
+    "winner": null,
+    "compare": [
+      {
+        "id": 0,
+        "auto": 25,
+        "upper": 35,
+        "dti": 0,
+        "fico": 0,
+        "fail": [
+          "bad",
+          "loss"
+        ],
+        "contribution": -1250.389,
+        "net": -1508.5505,
+        "hurdle": 22.76516,
+        "raroc": -72.65158,
+        "ead": 17210.7626,
+        "reviews": 261015,
+        "declines": 0
+      },
+      {
+        "id": 1,
+        "auto": 20,
+        "upper": 35,
+        "dti": 0,
+        "fico": 0,
+        "fail": [
+          "volume",
+          "review"
+        ],
+        "contribution": -1030.9161,
+        "net": -1256.8274,
+        "hurdle": 22.34505,
+        "raroc": -68.45051,
+        "ead": 15060.7514,
+        "reviews": 652585,
+        "declines": 0
+      },
+      {
+        "id": 7,
+        "auto": 15,
+        "upper": 25,
+        "dti": 30,
+        "fico": 700,
+        "fail": [
+          "volume",
+          "review"
+        ],
+        "contribution": -589.266,
+        "net": -754.1707,
+        "hurdle": 20.86006,
+        "raroc": -53.60061,
+        "ead": 10993.6449,
+        "reviews": 732583,
+        "declines": 261015
+      }
+    ]
+  }
+]
