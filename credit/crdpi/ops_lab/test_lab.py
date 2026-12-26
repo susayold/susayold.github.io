@@ -36,7 +36,9 @@ def test_release(tmp_path, monkeypatch):
     a, _ = r.train(41)
     with pytest.raises(ValueError):
         r.release(a, " ")
-    r.release(a, "review")
+    with pytest.raises(ValueError, match="Stale version"):
+        r.release(str(a+1), "review")
+    r.release(str(a), "review")
     result = post(x).json()
     assert expit(
         result["base_logit"] + sum(result["contributions"].values())
@@ -48,7 +50,7 @@ def test_release(tmp_path, monkeypatch):
     with pytest.raises(ValueError):
         r.release(c, "review")
     assert client.get("/health").json()["champion"] == b
-    r.release(a, "review", True)
+    r.release(str(a), "review", True)
     assert post(x).json() == result
     assert len((tmp_path / "audit.jsonl").read_text().splitlines()) == 3
     file = Path(r.client.get_model_version(NAME, a).source) / "model.cbm"

@@ -109,7 +109,8 @@ class Registry:
             self.client.create_registered_model(NAME)
 
     def alias(self, name):
-        return self.client.get_registered_model(NAME).aliases.get(name)
+        value = self.client.get_registered_model(NAME).aliases.get(name)
+        return int(value) if value is not None else None
 
     def load(self, v):
         meta = self.client.get_model_version(NAME, str(v))
@@ -161,11 +162,13 @@ class Registry:
             },
         ).version
         self.client.set_registered_model_alias(NAME, "candidate", v)
-        return v, metrics
+        return int(v), metrics
 
     def release(self, v, reviewer, rollback=False):
         if not reviewer.strip():
             raise ValueError("Reviewer required")
+        # MLflow SQL returns numeric versions while CLI arguments arrive as strings.
+        v = int(v)
         current = self.alias("champion")
         if v != self.alias("previous" if rollback else "candidate") or v == current:
             raise ValueError("Stale version")
@@ -253,7 +256,7 @@ if __name__ == "__main__":
     parser.add_argument("action", choices=["train", "approve", "rollback", "report"])
     parser.add_argument("--seed", type=int, default=41)
     parser.add_argument("--stress", action="store_true")
-    parser.add_argument("--version")
+    parser.add_argument("--version", type=int)
     parser.add_argument("--reviewer", default="")
     args = parser.parse_args()
     if args.action == "report":
