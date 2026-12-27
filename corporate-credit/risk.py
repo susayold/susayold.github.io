@@ -169,7 +169,11 @@ def monitor(data):
     rows=[]
     for key,op,threshold,owner,days,action,close in RULES:
         value=data.get(key)
-        missing=value is None or not isfinite(value)
+        missing=type(value) not in (int,float) or not isfinite(value)
+        if not missing and ((key=='roll' and not 0<=value<=1) or
+                            (key=='documents' and value not in (0,1)) or
+                            (key=='inventory_growth' and value < -1)):
+            raise ValueError(key)
         hit=missing or (value<threshold if op=='lt' else value>threshold)
         status='Missing' if missing else ('Stop' if days==0 else 'Review') if hit else 'Clear'
         rows.append(dict(metric=key,value=value,op=op,threshold=threshold,status=status,

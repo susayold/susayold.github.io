@@ -1,5 +1,9 @@
 # Corporate Credit & Cash Flow Intelligence
 
+**V3.0 · Phase 3 | Module 08–11** · [Mô hình tương tác](https://susayold.github.io/corporate-credit/?v=303#risk3) · [Nghiên cứu và kiểm định](V3-PHASE3.md) · [Stress](stress3.py) · [Tín dụng](credit3.py)
+
+Module 04–11 cùng dùng kịch bản dòng tiền. Ở cơ sở, giảm 500 còn 490 tỷ chỉ kéo tỷ lệ mô phỏng dưới DSCR 1,20× từ 40,55% về 40,14%. Giữ đề nghị ở trạng thái hoãn. PD, thu hồi và vốn phân bổ là giả định. Hội đồng và PDF vẫn ở V2.
+
 **V3.0 · Phase 2 | Module 04–07** · [Thử 17 kịch bản](https://susayold.github.io/corporate-credit/?v=302#funding) · [Phân tích và nguồn](V3-PHASE2.md) · [Mô hình](funding.py) · [Đối chiếu thực tế](v3-9m.csv)
 
 Hoãn khoản vay 500 tỷ. Khi giả định vòng tái cấp bị rút từ 13 tuần xuống 7 tuần, DSCR ròng giảm từ 1,298× còn 1,099×. Trần kỹ thuật giảm từ 490 tỷ về 0. Module 08–12 giữ V2. Trang 5 báo cáo V2 đã sửa cách làm tròn ngưỡng tối thiểu lên 91,12%.

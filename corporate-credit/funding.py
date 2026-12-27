@@ -84,7 +84,9 @@ def ladder(p):
         yield dict(week=w,bank_due=due,upas=upas,renewed=funds[w],interest_old=interest,debt=bank)
 
 
-def simulate(p, line=500, years=3):
+def simulate(p, line=500, years=3, *, coupon_rate=.095):
+    if type(coupon_rate) not in (int,float) or not 0 <= coupon_rate <= 1:
+        raise ValueError('coupon_rate')
     if type(line) not in (float,int) or not 0<=line<=500 or years not in (1,2,3):
         raise ValueError('size or horizon')
     cash, ar, stock, ap, equity, sti = [B[k] for k in ('cash','ar','inventory','ap','equity','investments')]
@@ -98,7 +100,7 @@ def simulate(p, line=500, years=3):
         rows = schedule[y*52:y*52+52]
         draw = line if not y else 0
         sale = draw*1.08*(1-p.markdown)
-        coupon = draw*.095*13/52
+        coupon = draw*coupon_rate*13/52
         gross = sum(r['bank_due']+r['upas'] for r in rows)+draw
         refi = sum(r['renewed'] for r in rows)
         interest = sum(r['interest_old'] for r in rows)+coupon

@@ -151,3 +151,33 @@ for(const [,s] of scenarios)for(const size of ['0','490','500']){
  }
 }
 console.log('PASS 51 V3 cases and 2040 moving windows')
+elements.case3.selectedOptions=elements.fundCase.selectedOptions
+elements.pool3.value='unverified'
+elements.terms3.value='standard'
+for(const file of ['credit3-data.js','credit3.js'])vm.runInNewContext(fs.readFileSync(__dirname+'/'+file,'utf8'),context)
+for(const [,s] of scenarios)for(const size of ['0','490','500']){
+ elements.fundCase.value=s
+ elements.fundLine.value=size
+ elements.fundCase.onchange()
+ assert.equal(elements.case3.value,s)
+ assert.equal(elements.size3.value,size)
+ for(const pool of ['unverified','verified','aged','severe'])for(const terms of ['standard','stress','partial','full_ccf']){
+   elements.pool3.value=pool
+   elements.terms3.value=terms
+   elements.terms3.onchange()
+   assert.equal(elements.events3.innerHTML.match(/<strong>/g).length,9)
+   assert.equal(elements.pool3.disabled,size==='0')
+   if(size!=='0')assert.match(elements.retest3.textContent,/Được rút 0 tỷ/)
+   for(const id of ['matrix3','drivers3','bridge3','events3'])assert.doesNotMatch(elements[id].innerHTML,/undefined|NaN/)
+ }
+}
+elements.case3.value='Base'
+elements.size3.value='490'
+elements.pool3.value='verified'
+elements.terms3.value='standard'
+elements.case3.onchange()
+assert.equal(elements.fundLine.value,'490')
+assert.equal(elements.fundCase.value,'Base')
+assert.match(elements.price3.textContent,/21,79/)
+assert.match(elements.status3.textContent,/Dừng 1/)
+console.log('PASS 544 prices and 17 no-loan views, 04–11 sync')
