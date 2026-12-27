@@ -1,5 +1,7 @@
 # V3.0 · Chất lượng dữ liệu và dự báo dòng tiền
 
+> Ghi chú tại thời điểm hoàn thành Phase 1. Xem [hồ sơ V3 hoàn chỉnh](V3-PHASE4.md) để sử dụng Module 12 và hai PDF hiện hành.
+
 [Tra cứu doanh nghiệp](https://susayold.github.io/corporate-credit/#m1) · [So sánh dự báo](https://susayold.github.io/corporate-credit/#forecast) · [Tải kết quả](forecast-review.csv)
 
 **Quyết định phân tích** — Giữ mô hình dòng tiền theo tác nhân kinh doanh cho hồ sơ vay. Dùng mức bình quân CFO và lợi nhuận để kiểm tra chéo. Mức giảm sai số của Ridge 6 rất nhỏ, thay đổi theo năm và cách lọc mẫu. Không truyền kết quả này vào PD, DSCR hay hạn mức. Hồ sơ V2 vẫn hoãn.

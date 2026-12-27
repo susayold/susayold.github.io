@@ -1,5 +1,7 @@
 # V3.0 · Phase 3 | Rủi ro doanh nghiệp, thanh khoản và giá khoản vay
 
+> Ghi chú tại thời điểm hoàn thành Phase 3. Xem [hồ sơ V3 hoàn chỉnh](V3-PHASE4.md) để sử dụng Module 12 và hai PDF hiện hành.
+
 [Thử trực tiếp](https://susayold.github.io/corporate-credit/?v=303#risk3) · [Mô hình dòng tiền](V3-PHASE2.md) · [Stress](stress3.py) · [Xếp hạng, giá và cảnh báo](credit3.py)
 
 **Giữ đề nghị giả định 500 tỷ ở trạng thái hoãn.** Giảm xuống 490 tỷ giúp đáp ứng trần tài sản cơ sở nếu quyền ưu tiên được xác nhận. Trong mô phỏng có nhân tố chung, tỷ lệ DSCR dưới 1,20× chỉ giảm 0,41 điểm phần trăm. Rủi ro tái cấp vốn của nợ cũ vẫn lớn. Ưu tiên thu thập lịch đáo hạn và cam kết cấp vốn, số dư tự do theo pháp nhân, sổ kho, chứng từ thu tiền và quyền ưu tiên trước khi thương lượng lãi.

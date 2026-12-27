@@ -1,16 +1,22 @@
 # Corporate Credit & Cash Flow Intelligence
 
+**V3.0 · Phase 4 | Module 12** · [Hội đồng](https://susayold.github.io/corporate-credit/?v=304#m12) · [Tờ trình 4 trang](Credit-Approval-Memo-V3.pdf) · [Báo cáo 10 trang](Credit-Research-V3.pdf) · [Quy tắc và kiểm thử](V3-PHASE4.md)
+
+Hoãn khoản vay giả định 500 tỷ trong 13 tuần. 490 tỷ chỉ có thể trình lại sau khi xác minh đủ bảy nhóm bằng chứng và kiểm tra nguồn bù. [Phiếu hoãn](v3-record.csv) · [561 tổ hợp](v3-committee.csv) · [Mã](committee3.py)
+
 **V3.0 · Phase 3 | Module 08–11** · [Mô hình tương tác](https://susayold.github.io/corporate-credit/?v=303#risk3) · [Nghiên cứu và kiểm định](V3-PHASE3.md) · [Stress](stress3.py) · [Tín dụng](credit3.py)
 
-Module 04–11 cùng dùng kịch bản dòng tiền. Ở cơ sở, giảm 500 còn 490 tỷ chỉ kéo tỷ lệ mô phỏng dưới DSCR 1,20× từ 40,55% về 40,14%. Giữ đề nghị ở trạng thái hoãn. PD, thu hồi và vốn phân bổ là giả định. Hội đồng và PDF vẫn ở V2.
+Module 04–11 cùng dùng kịch bản dòng tiền. Ở cơ sở, giảm 500 còn 490 tỷ chỉ kéo tỷ lệ mô phỏng dưới DSCR 1,20× từ 40,55% về 40,14%. Giữ đề nghị ở trạng thái hoãn. PD, thu hồi và vốn phân bổ là giả định.
 
 **V3.0 · Phase 2 | Module 04–07** · [Thử 17 kịch bản](https://susayold.github.io/corporate-credit/?v=302#funding) · [Phân tích và nguồn](V3-PHASE2.md) · [Mô hình](funding.py) · [Đối chiếu thực tế](v3-9m.csv)
 
-Hoãn khoản vay 500 tỷ. Khi giả định vòng tái cấp bị rút từ 13 tuần xuống 7 tuần, DSCR ròng giảm từ 1,298× còn 1,099×. Trần kỹ thuật giảm từ 490 tỷ về 0. Module 08–12 giữ V2. Trang 5 báo cáo V2 đã sửa cách làm tròn ngưỡng tối thiểu lên 91,12%.
+Hoãn khoản vay 500 tỷ. Khi giả định vòng tái cấp bị rút từ 13 tuần xuống 7 tuần, DSCR ròng giảm từ 1,298× còn 1,099×. Trần kỹ thuật giảm từ 490 tỷ về 0. Trang 5 báo cáo V2 đã sửa cách làm tròn ngưỡng tối thiểu lên 91,12%.
 
 **V3.0 · Phase 1 | Module 01–03** · [Kiểm định tương tác](https://susayold.github.io/corporate-credit/#forecast) · [Phương pháp và nguồn](V3-PHASE1.md) · [Mã](research.py) · [Kết quả](forecast-review.csv)
 
-Đối chiếu 26 nhãn kỳ, mở rộng MWG FY2017–25 và kiểm tra 5 cách dự báo CFO. Trên 68 cặp, Ridge 6 giảm MAE 0,11 điểm so với bình quân CFO và lãi. Khoảng 95% chứa 0. Đánh giá hồi cứu theo năm. Các module 04–12 và tài liệu sau đây giữ phiên bản V2.
+Đối chiếu 26 nhãn kỳ, mở rộng MWG FY2017–25 và kiểm tra 5 cách dự báo CFO. Trên 68 cặp, Ridge 6 giảm MAE 0,11 điểm so với bình quân CFO và lãi. Khoảng 95% chứa 0. Đánh giá hồi cứu theo năm.
+
+## Lưu trữ phiên bản trước
 
 **V2.0 · Phase 4 | Module 12** · [Hội đồng mô phỏng](https://susayold.github.io/corporate-credit/?v=4#m12) · [Tờ trình 3 trang](Credit-Approval-Memo.pdf) · [Báo cáo tổng hợp 10 trang](Credit-Research-V2.pdf)
 

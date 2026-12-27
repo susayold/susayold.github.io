@@ -1,5 +1,7 @@
 # V3.0 · Phase 2 | Sức vay của nhà bán lẻ khi nợ quay vòng
 
+> Ghi chú tại thời điểm hoàn thành Phase 2. Xem [hồ sơ V3 hoàn chỉnh](V3-PHASE4.md) để sử dụng Module 12 và hai PDF hiện hành.
+
 [Thử 17 kịch bản](https://susayold.github.io/corporate-credit/?v=302#funding) · [Mô hình](funding.py) · [Bộ giả định](v3-drivers.csv) · [Kết quả](v3-capacity.csv)
 
 **Hoãn đề nghị giả định 500 tỷ.** Rổ tài sản 818 tỷ với tỷ lệ ứng trước 60% chỉ hỗ trợ 490,8 tỷ trước làm tròn. Ngay cả mức 490 tỷ cũng phụ thuộc lịch tái cấp, việc bán hàng và khả năng tiếp cận tiền. Ở nhịp vay 7 tuần, mô hình không còn dư địa cấp thêm theo bộ đệm đề xuất. Chưa xác minh được nguồn và tài sản của pháp nhân đi vay. Mức được rút luôn bằng 0.

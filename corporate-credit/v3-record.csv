@@ -1,0 +1,8 @@
+id,date,status,requested,approved,drawable,proof,owner,required,verified
+MWG-V3-01,2026-12-27,DEFER,500,0,0,entity,Credit,"BCTC riêng, lịch nợ và dòng tiền 13 tuần của bên vay",0
+MWG-V3-01,2026-12-27,DEFER,500,0,0,authority,Compliance,"KYC, nhóm liên quan, dư địa giới hạn và thẩm quyền",0
+MWG-V3-01,2026-12-27,DEFER,500,0,0,priority,Legal,"Sở hữu, đăng ký, thứ tự ưu tiên và quyền xử lý",0
+MWG-V3-01,2026-12-27,DEFER,500,0,0,stock,Collateral,"Kiểm đếm theo SKU, tuổi hàng, giá trị thuần và bảo hiểm",0
+MWG-V3-01,2026-12-27,DEFER,500,0,0,rollover,Treasury,Cam kết tái cấp theo ngày và nguồn bù khi chậm hoặc rút kỳ,0
+MWG-V3-01,2026-12-27,DEFER,500,0,0,receipts,Operations,"Hóa đơn, người mua và tài khoản kiểm soát tiền lô",0
+MWG-V3-01,2026-12-27,DEFER,500,0,0,challenge,Risk,"Phản biện độc lập, thử vòng 7 tuần và nguồn bù đã kiểm tra",0

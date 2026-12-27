@@ -181,3 +181,27 @@ assert.equal(elements.fundCase.value,'Base')
 assert.match(elements.price3.textContent,/21,79/)
 assert.match(elements.status3.textContent,/Dừng 1/)
 console.log('PASS 544 prices and 17 no-loan views, 04–11 sync')
+for(const file of ['committee3-data.js','committee3.js'])vm.runInNewContext(fs.readFileSync(__dirname+'/'+file,'utf8'),context)
+const proof=Object.keys(elements).filter(x=>x.startsWith('cp')&&!x.includes('-')&&elements[x].onchange)
+assert.equal(proof.length,7)
+for(const row of fs.readFileSync(__dirname+'/v3-committee.csv','utf8').trim().split(/\r?\n/).slice(1)){
+ const [case3,size3,pool3,terms3]=row.split(',')
+ for(const [id,v] of Object.entries({case3,size3,pool3,terms3}))if(v!=='none'){
+   elements['cc'+id].value=v
+   elements['cc'+id].onchange()
+ }
+ assert.equal(elements.fundCase.value,case3)
+ assert.equal(elements.fundLine.value,size3)
+ assert.ok(proof.every(id=>!elements[id].checked))
+ assert.ok(elements.ccresult.textContent.startsWith(size3==='0'?'Không':'Hoãn'))
+ for(const id of proof)elements[id].checked=true
+ elements.cpchallenge.onchange()
+ assert.ok(elements.ccresult.textContent.startsWith(({RESUBMIT:'Có thể',RESTRUCTURE:'Cấu trúc',DEFER:'Hoãn',NO_REQUEST:'Không'})[row.split(',')[15]]))
+ assert.doesNotMatch(elements.ccmatrix.innerHTML+elements.ccaction.textContent,/undefined|NaN/)
+ assert.match(elements.ccresult.textContent,/Được rút 0 tỷ/)
+}
+elements.fundCase.value='Base'
+elements.fundCase.onchange()
+assert.equal(elements.cccase3.value,'Base')
+assert.ok(proof.every(id=>!elements[id].checked))
+console.log('PASS committee, 561 linked views')
