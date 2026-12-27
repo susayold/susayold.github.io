@@ -192,7 +192,7 @@ bars([('Thu chậm 1 ngày',461.38,'461,38'),('Tồn kho thêm 1 ngày',369.64,'
 para('Thu chậm dùng doanh thu / 365. Hai cú sốc còn lại về hàng và nhà cung cấp dùng giá vốn / 365. Nếu mất 3,35 ngày tín dụng nhà cung cấp, đệm còn 157,25 tỷ, tương đương 0,43 ngày tồn kho.')
 head('Từ gốc đến hạn đến DSCR')
 grid(['Thành phần','Tỷ đồng'],[['Gốc cũ + gốc mới','30.430,94'],['Cộng lãi','1.544,05'],['Trừ tái cấp đúng hạn','28.434,40'],['Nghĩa vụ ròng','3.540,59']],[365,150])
-para('Để đạt 1,20× cần gia hạn ít nhất 91,11%. Trần dòng tiền cơ sở 1.577,66 tỷ giảm còn 473,20 tỷ khi DSO tăng 3,1 ngày. Kiểm tra từng bước 10 tỷ cùng sàn tiền, tài sản và đề nghị cho trần lần lượt 490 và 470 tỷ.')
+para('Để đạt 1,20× cần gia hạn ít nhất 91,12%. Trần dòng tiền cơ sở 1.577,66 tỷ giảm còn 473,20 tỷ khi DSO tăng 3,1 ngày. Kiểm tra từng bước 10 tỷ cùng sàn tiền, tài sản và đề nghị cho trần lần lượt 490 và 470 tỷ.')
 note('Hồ sơ trước ghi 1,45×. Giữ nghĩa vụ hiện tại, CFADS tương ứng phải thấp hơn 510,42 tỷ. Chưa có lịch cũ để xác định nguyên nhân chênh lệch.')
 page('08    /    XẾP NHÓM NỘI BỘ GIẢ ĐỊNH','Khi điểm tốt vẫn cần rà soát','Mỗi chỉ tiêu nhận 0–2 điểm bất lợi. Tổng 0–1 theo dõi thường, 2–3 tăng giám sát, từ 4 rà soát sâu. Điểm thô được lưu trước khi xét điều kiện bắt buộc.','grades.csv')
 grades=read('grades.csv')

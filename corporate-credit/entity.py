@@ -24,14 +24,14 @@ def forecast(rows):
                 raise ValueError(k)
             return v
         if week==1:
-            balance=amount('opening_unrestricted')
+            rolling=balance=amount('opening_unrestricted')
         elif row['opening_unrestricted']:
             raise ValueError('opening only in week 1')
         start = balance
         net=sum(map(amount,INFLOWS))-sum(map(amount,OUTFLOWS))
         balance+=net
         variance = actual_close = None
-        if row['actual_net']:
+        if row['actual_net'] not in ('',None):
             if actual_closed:
                 raise ValueError('non-contiguous actuals')
             variance = amount('actual_net')-net
@@ -39,8 +39,14 @@ def forecast(rows):
             actual_close=balance+cumulative
         else:
             actual_closed=True
-        result.append(dict(week=week,opening=start,net=net,closing=balance,
-                           gap=max(0,amount('floor')-min(start,balance)),
+        prior = rolling
+        rolling = actual_close if actual_close is not None else prior+net
+        floor = amount('floor')
+        result.append(dict(week=week,opening=prior,net=rolling-prior,closing=rolling,
+                           plan_opening=start,plan_net=net,plan_closing=balance,
+                           plan_gap=max(0,floor-min(start,balance)),
+                           actual_gap=None if actual_close is None else max(0,floor-min(prior,actual_close)),
+                           gap=max(0,floor-min(prior,rolling)),
                            variance=variance,actual_closing=actual_close))
     return result
 

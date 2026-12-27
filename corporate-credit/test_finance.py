@@ -80,7 +80,8 @@ class Finance(unittest.TestCase):
                    actual_net='-7' if w==1 else '') for w in range(1,14)]
         result=forecast(rows)
         self.assertEqual(result[0]['actual_closing'],33)
-        self.assertEqual(result[2]['gap'],5)
+        self.assertEqual(result[2]['plan_gap'],5)
+        self.assertEqual(result[2]['gap'],7)
         for key,value in [('entity','B'),('receipts',''),('week','3'),('verified_transfer','-2')]:
             with self.assertRaises(ValueError):
                 forecast(rows[:1]+[{**rows[1],key:value}]+rows[2:])

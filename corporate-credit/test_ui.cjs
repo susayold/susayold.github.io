@@ -127,3 +127,27 @@ for(const sample of ['all','dec','screened','retail'])
    assert.doesNotMatch(elements.scoreTable.innerHTML,/undefined|NaN/)
   }
 console.log('PASS V3 issuer register and 32 forecast selections')
+elements.fundCase.value='Base'
+elements.fundCase.selectedOptions=[{textContent:'Cơ sở'}]
+elements.fundLine.value='500'
+elements.fundWeek.value='1'
+for(const file of ['funding-data.js','funding.js'])vm.runInNewContext(fs.readFileSync(__dirname+'/'+file,'utf8'),context)
+assert.match(elements.fundSummary.textContent,/1,298/)
+assert.match(elements.fundVerdict.textContent,/98,12%/)
+assert.match(elements.answer.innerHTML,/91,12%/)
+const menu=html.split('id="fundCase">')[1].split('</select>')[0]
+const scenarios=[...menu.matchAll(/value="(\w+)"/g)]
+assert.equal(scenarios.length,17)
+for(const [,s] of scenarios)for(const size of ['0','490','500']){
+ elements.fundCase.value=s
+ elements.fundLine.value=size
+ elements.fundLine.onchange()
+ for(const id of ['fundAnnual','fundCap','fundWC','fundLot'])assert.doesNotMatch(elements[id].innerHTML,/NaN|undefined/)
+ assert.match(elements.fundVerdict.textContent,/Được rút 0 tỷ/)
+ for(let i=1;i<=40;i++){
+   elements.fundWeek.value=i
+   elements.fundWeek.oninput()
+   assert.equal(elements.fundWeeks.innerHTML.match(/<tr>/g).length,14)
+ }
+}
+console.log('PASS 51 V3 cases and 2040 moving windows')

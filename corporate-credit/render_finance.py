@@ -46,7 +46,7 @@ body+=section(6,'Một ngày thu chậm đáng giá bao nhiêu?', '''
 <aside>Khi giữ nguyên các biến khác, chỉ cần DSO tăng 3,02 ngày hoặc DIO tăng 3,78 ngày là hết đệm. Sau khi mất 3,35 ngày tín dụng nhà cung cấp, khoảng chịu đựng còn 0,43 ngày tồn kho.</aside>
 <a class="src" href="#controls">Thử đồng thời ba biến ↓</a><a class="src" href="reverse.csv">3.042 tổ hợp ↓</a>''')
 body+=section(7,'Giới hạn nào thực sự chặn khoản vay?', '''
-<p class="lead">Với đề nghị 500 tỷ, giả định 95% nợ cũ được tái cấp đúng hạn, CFADS 5.644,28 tỷ và nghĩa vụ ròng 3.540,59 tỷ cho DSCR 1,594×. Sàn 1,20× đòi hỏi tái cấp ít nhất 91,11%.</p>
+<p class="lead">Với đề nghị 500 tỷ, giả định 95% nợ cũ được tái cấp đúng hạn, CFADS 5.644,28 tỷ và nghĩa vụ ròng 3.540,59 tỷ cho DSCR 1,594×. Sàn 1,20× đòi hỏi tái cấp ít nhất 91,12%.</p>
 <p>Giả định toàn bộ 29.930,94 tỷ nợ cũ đến hạn cuối năm, lãi 5%. Khoản mới chịu 9,5%. Tiền tái cấp cùng ngày là 28.434,40 tỷ. Nếu đến sau hạn và chưa có nguồn bắc cầu, nhu cầu bù để giữ sàn lên tới 23.330,79 tỷ vào tuần 52.</p>
 <h3>Trần theo từng kịch bản</h3><div class="overflow" id="limitTable"></div>
 <p>DSCR và thiếu tiền đo tại 500 tỷ. Trần kỹ thuật kiểm tra lại từng mức vay theo bước 10 tỷ, giới hạn bởi đề nghị, tài sản 490,8 tỷ, DSCR và sàn tiền. Hồ sơ còn thiếu xác nhận nên mức được rút vẫn bằng 0.</p>

@@ -1,5 +1,9 @@
 # Corporate Credit & Cash Flow Intelligence
 
+**V3.0 · Phase 2 | Module 04–07** · [Thử 17 kịch bản](https://susayold.github.io/corporate-credit/?v=302#funding) · [Phân tích và nguồn](V3-PHASE2.md) · [Mô hình](funding.py) · [Đối chiếu thực tế](v3-9m.csv)
+
+Hoãn khoản vay 500 tỷ. Khi giả định vòng tái cấp bị rút từ 13 tuần xuống 7 tuần, DSCR ròng giảm từ 1,298× còn 1,099×. Trần kỹ thuật giảm từ 490 tỷ về 0. Module 08–12 giữ V2. Trang 5 báo cáo V2 đã sửa cách làm tròn ngưỡng tối thiểu lên 91,12%.
+
 **V3.0 · Phase 1 | Module 01–03** · [Kiểm định tương tác](https://susayold.github.io/corporate-credit/#forecast) · [Phương pháp và nguồn](V3-PHASE1.md) · [Mã](research.py) · [Kết quả](forecast-review.csv)
 
 Đối chiếu 26 nhãn kỳ, mở rộng MWG FY2017–25 và kiểm tra 5 cách dự báo CFO. Trên 68 cặp, Ridge 6 giảm MAE 0,11 điểm so với bình quân CFO và lãi. Khoảng 95% chứa 0. Đánh giá hồi cứu theo năm. Các module 04–12 và tài liệu sau đây giữ phiên bản V2.

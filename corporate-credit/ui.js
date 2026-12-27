@@ -68,7 +68,7 @@ function calc(){
   if(test.room>=0&&test.low>=2000)cap=a
  }
  const required=100*(1.05-(x.cf/1.2-loan*1.095)/29930.943)
- $('answer').innerHTML='<b>DSCR '+fmt(x.ratio,3)+'×</b> · '+(x.room>=0?'Dư ':'Thiếu ')+fmt(Math.abs(x.room))+' tỷ so với yêu cầu dòng tiền.<br>CFADS '+fmt(x.cf)+' · Nghĩa vụ '+fmt(x.due)+' · Đáy tiền '+fmt(x.low)+' tỷ.<br>'+(required>100?'Gia hạn 100% vẫn thiếu.':'Gia hạn tối thiểu theo DSCR '+fmt(required)+'%.')+'<br>Trần kỹ thuật trong đề nghị <b>'+fmt(cap,0)+' tỷ</b>. Đủ điều kiện rút 0 tỷ.'
+ $('answer').innerHTML='<b>DSCR '+fmt(x.ratio,3)+'×</b> · '+(x.room>=0?'Dư ':'Thiếu ')+fmt(Math.abs(x.room))+' tỷ so với yêu cầu dòng tiền.<br>CFADS '+fmt(x.cf)+' · Nghĩa vụ '+fmt(x.due)+' · Đáy tiền '+fmt(x.low)+' tỷ.<br>'+(required>100?'Gia hạn 100% vẫn thiếu.':'Gia hạn tối thiểu theo DSCR '+fmt(Math.ceil(required*100)/100)+'%.')+'<br>Trần kỹ thuật trong đề nghị <b>'+fmt(cap,0)+' tỷ</b>. Đủ điều kiện rút 0 tỷ.'
 }
 $('controls').oninput=calc;$('reset').onclick=()=>{spec.forEach(([id,,,,,v])=>$(id).value=v);calc()};calc()
 function sensitivity(){
