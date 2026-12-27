@@ -1,6 +1,116 @@
 // Static, approved dashboard images. Paths resolve from the portfolio root.
 (() => {
 const reports = {
+ "ccci": [
+  "MWG · Corporate Credit & Cash Flow · V2",
+  [
+   [
+    "powerbi/ccci/01.png",
+    "Hạn mức",
+    "Credit limit"
+   ],
+   [
+    "powerbi/ccci/02.png",
+    "Dự phóng",
+    "Forecast"
+   ],
+   [
+    "powerbi/ccci/03.png",
+    "52 tuần",
+    "52-week liquidity"
+   ],
+   [
+    "powerbi/ccci/04.png",
+    "Mô phỏng",
+    "Stress tests"
+   ],
+   [
+    "powerbi/ccci/05.png",
+    "Định giá",
+    "Pricing"
+   ]
+  ]
+ ],
+ "crdpi": [
+  "CRD.PI · Portfolio Intelligence · V2",
+  [
+   [
+    "powerbi/crdpi/01.png",
+    "Hiệu chỉnh",
+    "Calibration"
+   ],
+   [
+    "powerbi/crdpi/02.png",
+    "Giám sát",
+    "Model monitoring"
+   ],
+   [
+    "powerbi/crdpi/03.png",
+    "Năm vay",
+    "Loan vintages"
+   ],
+   [
+    "powerbi/crdpi/04.png",
+    "Tập trung",
+    "Concentration"
+   ]
+  ]
+ ],
+ "aegis": [
+  "AegisRisk360 · Credit Risk · V2",
+  [
+   [
+    "powerbi/aegis/01.png",
+    "Kiểm định",
+    "Model validation"
+   ],
+   [
+    "powerbi/aegis/02.png",
+    "Dải PD",
+    "PD bands"
+   ],
+   [
+    "powerbi/aegis/03.png",
+    "Ngưỡng",
+    "Approval thresholds"
+   ],
+   [
+    "powerbi/aegis/04.png",
+    "Tổn thất",
+    "Loss by stage"
+   ],
+   [
+    "powerbi/aegis/05.png",
+    "Kịch bản",
+    "Scenarios"
+   ]
+  ]
+ ],
+ "sme-limits": [
+  "SME Credit Risk Data Mart · V2",
+  [
+   [
+    "powerbi/sme-limits/01.png",
+    "Danh mục",
+    "Portfolio"
+   ],
+   [
+    "powerbi/sme-limits/02.png",
+    "Tập trung",
+    "Industry exposure"
+   ],
+   [
+    "powerbi/sme-limits/03.png",
+    "Cảnh báo",
+    "Alerts"
+   ],
+   [
+    "powerbi/sme-limits/04.png",
+    "Đối soát",
+    "Reconciliation"
+   ]
+  ]
+ ],
  "ecl": [
   "IFRS 9 · ECL & Stress Testing",
   [
@@ -945,10 +1055,10 @@ if(current){
   const node=document.createElement('bi-gallery')
   node.dataset.id=current;node.id='power-bi'
   document.body.append(node)
-  const heading=document.querySelector('h1')
+  const heading=document.querySelector('#hero-title') || document.querySelector('h1')
   if(heading){
     const shortcut=document.createElement('a')
-    shortcut.href='#power-bi';shortcut.textContent='Power BI ↓'
+    shortcut.href='#power-bi';shortcut.textContent='Power BI'+(reports[current]?.[0].endsWith('V2')?' V2':'')+' ↓'
     shortcut.style.cssText='display:inline-block;font:700 14px/1.4 system-ui;color:#1646bc;background:#ecf3ff;border-radius:8px;padding:8px 14px;margin:8px 0;text-decoration:none'
     heading.after(shortcut)
   }

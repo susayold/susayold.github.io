@@ -4,6 +4,35 @@
 
 Hoãn khoản vay giả định 500 tỷ trong 13 tuần. 490 tỷ chỉ có thể trình lại sau khi xác minh đủ bảy nhóm bằng chứng và kiểm tra nguồn bù. [Phiếu hoãn](v3-record.csv) · [561 tổ hợp](v3-committee.csv) · [Mã](committee3.py)
 
+## Power BI V2 · MWG · Corporate Credit & Cash Flow
+
+Dù DSCR cơ sở đạt 1,298 lần, trần kỹ thuật chỉ là 490 tỷ đồng. Báo cáo theo dõi đáy tiền mặt ở tuần 39 và giải thích vì sao cần hoãn đề nghị 500 tỷ đồng.
+
+[![MWG · Corporate Credit & Cash Flow · 52 tuần](../powerbi/ccci/03.png)](https://susayold.github.io/?bi=ccci#power-bi)
+
+[**Xem đủ 5 trang ↗**](https://susayold.github.io/?bi=ccci#power-bi)
+
+<details>
+<summary>Các trang còn lại</summary>
+
+**01 · Hạn mức**
+
+[![MWG · Corporate Credit & Cash Flow · Hạn mức](../powerbi/ccci/01.png)](../powerbi/ccci/01.png)
+
+**02 · Dự phóng**
+
+[![MWG · Corporate Credit & Cash Flow · Dự phóng](../powerbi/ccci/02.png)](../powerbi/ccci/02.png)
+
+**04 · Mô phỏng**
+
+[![MWG · Corporate Credit & Cash Flow · Mô phỏng](../powerbi/ccci/04.png)](../powerbi/ccci/04.png)
+
+**05 · Định giá**
+
+[![MWG · Corporate Credit & Cash Flow · Định giá](../powerbi/ccci/05.png)](../powerbi/ccci/05.png)
+
+</details>
+
 **V3.0 · Phase 3 | Module 08–11** · [Mô hình tương tác](https://susayold.github.io/corporate-credit/?v=303#risk3) · [Nghiên cứu và kiểm định](V3-PHASE3.md) · [Stress](stress3.py) · [Tín dụng](credit3.py)
 
 Module 04–11 cùng dùng kịch bản dòng tiền. Ở cơ sở, giảm 500 còn 490 tỷ chỉ kéo tỷ lệ mô phỏng dưới DSCR 1,20× từ 40,55% về 40,14%. Giữ đề nghị ở trạng thái hoãn. PD, thu hồi và vốn phân bổ là giả định.

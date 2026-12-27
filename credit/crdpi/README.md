@@ -4,6 +4,31 @@
 
 **Should the risk team replace the model or review calibration first?** Across 44,221 out-of-time loans in 2017, the observed default rate was 13.32% against a volume-weighted forecast of 15.15%. Review calibration first. The historical model stays frozen.
 
+## Power BI V2 · CRD.PI · Portfolio Intelligence
+
+Across 44,221 out-of-time loans, the observed default rate was 13.32% against a 15.15% forecast. The quarterly comparison explains why the first step is to review calibration.
+
+[![CRD.PI · Portfolio Intelligence · Calibration](../../powerbi/crdpi/01.png)](https://susayold.github.io/?bi=crdpi#power-bi)
+
+[**View all 4 dashboards ↗**](https://susayold.github.io/?bi=crdpi#power-bi)
+
+<details>
+<summary>More dashboard screenshots</summary>
+
+**02 · Model monitoring**
+
+[![CRD.PI · Portfolio Intelligence · Model monitoring](../../powerbi/crdpi/02.png)](../../powerbi/crdpi/02.png)
+
+**03 · Loan vintages**
+
+[![CRD.PI · Portfolio Intelligence · Loan vintages](../../powerbi/crdpi/03.png)](../../powerbi/crdpi/03.png)
+
+**04 · Concentration**
+
+[![CRD.PI · Portfolio Intelligence · Concentration](../../powerbi/crdpi/04.png)](../../powerbi/crdpi/04.png)
+
+</details>
+
 | Review step | Evidence |
 |---|---|
 | Data controls and reconciliation | [Portfolio evidence](evidence/block-b/README.md) |
