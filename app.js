@@ -23,14 +23,14 @@ function detail(p){
  const e=evidence[p.id], links=[e?link(e[2],t(e[0],e[1])+' ↗','evidence'):'',extension(p)].filter(Boolean)
  return p[lang]+(links.length?'<br>'+links.join(' · '):'')
 }
-function actions(p){return '<div class="actions">'+link(p.site,'Website ↗')+link(p.git,'GitHub ↗')+'</div>'}
+function actions(p){return '<div class="actions">'+link(p.site,'Website ↗')+link(p.git,'GitHub ↗')+PowerViews.button(p.id)+'</div>'}
 function heading(p){return '<div><h3>'+link(p.site,p.name)+'</h3><span class="tags">'+p.tags+'</span></div>'}
 const norm=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replaceAll('đ','d')
 function search(){
 const q=norm($('q').value.trim())
-const arr=projects.filter(p=>(filter==='all'||p.group===filter)&&norm([p.name,p.tags,p.vi,p.en,...labels[p.group]].join(' ')).includes(q))
+const arr=projects.filter(p=>(filter==='all'||p.group===filter)&&norm([p.name,p.tags,p.vi,p.en,PowerViews.has(p.id)?'Power BI':'',...labels[p.group]].join(' ')).includes(q))
 $('result').textContent=arr.length?arr.length+t(' dự án và chuyên đề',' projects and studies'):t('Không có kết quả. Thử từ khóa khác hoặc chọn Tất cả.','No matches. Try another search or select All.')
-$('list').innerHTML=arr.map((p,i)=>'<article class="row"><span class="no">'+String(i+1).padStart(2,'0')+'</span>'+heading(p)+'<p>'+detail(p)+'</p>'+actions(p)+'</article>').join('')
+$('list').innerHTML=arr.map((p,i)=>'<article class="row">'+(PowerViews.tile(p.id,p.name)||'<span class="no">'+String(i+1).padStart(2,'0')+'</span>')+heading(p)+'<p>'+detail(p)+'</p>'+actions(p)+'</article>').join('')
 }
 const featured=[
  ['policy','showcase/risk-system-rule-implementation/powerbi/01.png','#315bd8','#dce9ff','Chọn ngưỡng duyệt nào để kiểm soát tỷ lệ xấu mà vẫn giữ khối lượng hồ sơ trong khả năng xử lý của đội thẩm định?','Which approval cutoff keeps bad rates in check while keeping manual reviews within team capacity?'],
