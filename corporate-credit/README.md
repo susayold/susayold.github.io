@@ -1,5 +1,9 @@
 # Corporate Credit & Cash Flow Intelligence
 
+**V3.0 · Phase 1 | Module 01–03** · [Kiểm định tương tác](https://susayold.github.io/corporate-credit/#forecast) · [Phương pháp và nguồn](V3-PHASE1.md) · [Mã](research.py) · [Kết quả](forecast-review.csv)
+
+Đối chiếu 26 nhãn kỳ, mở rộng MWG FY2017–25 và kiểm tra 5 cách dự báo CFO. Trên 68 cặp, Ridge 6 giảm MAE 0,11 điểm so với bình quân CFO và lãi. Khoảng 95% chứa 0. Đánh giá hồi cứu theo năm. Các module 04–12 và tài liệu sau đây giữ phiên bản V2.
+
 **V2.0 · Phase 4 | Module 12** · [Hội đồng mô phỏng](https://susayold.github.io/corporate-credit/?v=4#m12) · [Tờ trình 3 trang](Credit-Approval-Memo.pdf) · [Báo cáo tổng hợp 10 trang](Credit-Research-V2.pdf)
 
 [Quy trình và kiểm thử](PHASE4.md) · [Kết luận ban đầu](committee-record.csv) · [108 phương án](committee-scenarios.csv). Hoãn đề nghị 500 tỷ. Mức 490 tỷ chỉ là trần kỹ thuật. Không có phê duyệt hoặc quyền rút vốn.

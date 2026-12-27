@@ -105,3 +105,25 @@ elements.panelReset.onclick()
 assert.equal(elements.panelPool.value,'unverified')
 assert.ok(cp.every(k=>!elements['cp-'+k].checked))
 console.log('PASS committee 108 x 32 states and reset')
+elements.firm.addEventListener=(_,fn)=>{elements.firm.review=fn}
+Object.assign(elements.cohort,{value:'all'})
+elements.horizon.value='both'
+elements.earnings.value='net_margin'
+for(const file of ['study-data.js','study.js'])vm.runInNewContext(fs.readFileSync(__dirname+'/'+file,'utf8'),context)
+assert.match(elements.finding.textContent,/7,30/)
+for(const [,s] of firms){
+ elements.firm.value=s
+ elements.firm.review()
+ assert.equal(elements.reviewTable.innerHTML.split('<tr>').length,6)
+}
+for(const sample of ['all','dec','screened','retail'])
+ for(const basis of ['net_margin','alt_margin'])
+  for(const w of ['both','2024','2025','fixed']){
+   elements.cohort.value=sample
+   elements.earnings.value=basis
+   elements.horizon.value=w
+   elements.horizon.onchange()
+   assert.equal(elements.scoreTable.innerHTML.split('<tr>').length,w==='fixed'?5:7)
+   assert.doesNotMatch(elements.scoreTable.innerHTML,/undefined|NaN/)
+  }
+console.log('PASS V3 issuer register and 32 forecast selections')
