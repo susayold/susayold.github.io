@@ -33,8 +33,9 @@ async function test(lab,file,en){
 }
 ;(async()=>{
  const projects=vm.runInNewContext(read('../projects.js')+';projects')
- assert.equal(projects.length,32)
- assert.equal(new Set(projects.map(p=>p.id)).size,32)
+ assert.equal(projects.filter(p=>p.id!=='ccci').length,32)
+ assert.deepEqual(Array.from(projects.filter(p=>p.id==='ccci'),p=>p.site),['corporate-credit/'])
+ assert.equal(new Set(projects.map(p=>p.id)).size,projects.length)
  assert.deepEqual(Array.from(projects.filter(p=>p.site.startsWith('studies/')),p=>p.site.slice(8,-5)).sort(),Object.keys(JSON.parse(read('checks/inputs.json'))).sort())
  for(const en of [false,true])for(const [lab,file] of Object.entries({mlops:'report',advanced:'report',merchant:'merchant',capital:'reverse',policy:'pricing',checks:'inputs'}))await test(lab,file,en)
 })()
