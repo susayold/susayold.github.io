@@ -33,7 +33,8 @@ async function test(lab,file,en){
 }
 ;(async()=>{
  const projects=vm.runInNewContext(read('../projects.js')+';projects')
- assert.equal(projects.filter(p=>p.id!=='ccci').length,32)
+ assert.equal(projects.filter(p=>p.id!=='ccci'&&p.id!=='fraud').length,32)
+ assert.deepEqual(Array.from(projects.filter(p=>p.id==='fraud'),p=>p.git),['https://github.com/susayold/fraud-risk-analytics'])
  assert.deepEqual(Array.from(projects.filter(p=>p.id==='ccci'),p=>p.site),['corporate-credit/'])
  assert.equal(new Set(projects.map(p=>p.id)).size,projects.length)
  assert.deepEqual(Array.from(projects.filter(p=>p.site.startsWith('studies/')),p=>p.site.slice(8,-5)).sort(),Object.keys(JSON.parse(read('checks/inputs.json'))).sort())
