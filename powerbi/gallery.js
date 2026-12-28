@@ -422,27 +422,27 @@ const reports = {
   ]
  ],
  "atlas": [
-  "CreditAtlas · US House Prices",
+  "CreditAtlas · FHFA",
   [
    [
-    "powerbi/atlas/01.png?v=kpi561",
-    "Hoa Kỳ",
-    "National index"
+    "powerbi/approved/atlas/01.png",
+    "Giá nhà Mỹ còn tăng nhanh đến đâu?",
+    "US housing cycle"
    ],
    [
-    "powerbi/atlas/02.png?v=kpi561",
-    "Đông",
-    "Eastern divisions"
+    "powerbi/approved/atlas/02.png",
+    "Vùng nào tăng nhanh hơn toàn quốc?",
+    "Nine Census divisions"
    ],
    [
-    "powerbi/atlas/03.png?v=kpi561",
-    "Tây",
-    "Western divisions"
+    "powerbi/approved/atlas/03.png",
+    "Khoảng cách giữa các vùng thay đổi ra sao?",
+    "Regional dispersion"
    ],
    [
-    "powerbi/atlas/04.png?v=kpi561",
-    "SEC",
-    "SEC"
+    "powerbi/approved/atlas/04.png",
+    "Tốc độ hiện tại so với đỉnh năm năm",
+    "Five-year growth"
    ]
   ]
  ],
@@ -610,9 +610,14 @@ const reports = {
   "SEC Loan Data Review",
   [
    [
-    "powerbi/sec/01.png",
-    "SEC",
-    "Độ phủ theo trường"
+    "powerbi/approved/sec/01.png",
+    "Trường nào đủ bằng chứng gốc?",
+    "Evidence coverage"
+   ],
+   [
+    "powerbi/approved/sec/02.png",
+    "Xác minh ứng viên cải thiện độ phủ bao nhiêu?",
+    "Verification scenarios"
    ]
   ]
  ],
@@ -900,97 +905,97 @@ const reports = {
   "CreditParam",
   [
    [
-    "credit-risk-portfolio/creditparam/powerbi/01.png?v=kpi561",
+    "powerbi/approved/param/01.png",
     "Does recalibration hold up?",
     "Does recalibration hold up?"
    ],
    [
-    "credit-risk-portfolio/creditparam/powerbi/02.png?v=kpi561",
+    "powerbi/approved/param/02.png",
     "When the mortgage cycle turned",
     "When the mortgage cycle turned"
    ],
    [
-    "credit-risk-portfolio/creditparam/powerbi/03.png?v=kpi561",
+    "powerbi/approved/param/03.png",
     "Ranking versus calibration",
     "Ranking versus calibration"
    ],
    [
-    "credit-risk-portfolio/creditparam/powerbi/04.png?v=kpi561",
+    "powerbi/approved/param/04.png",
     "Where the forecast misses",
     "Where the forecast misses"
    ],
    [
-    "credit-risk-portfolio/creditparam/powerbi/05.png?v=kpi561",
+    "powerbi/approved/param/05.png",
     "Delinquency migration",
     "Delinquency migration"
    ],
    [
-    "credit-risk-portfolio/creditparam/powerbi/06.png?v=kpi561",
+    "powerbi/approved/param/06.png",
     "Mortgage loss under stress",
     "Mortgage loss under stress"
    ],
    [
-    "credit-risk-portfolio/creditparam/powerbi/07.png?v=kpi561",
+    "powerbi/approved/param/07.png",
     "How much loss can we observe?",
     "How much loss can we observe?"
    ],
    [
-    "credit-risk-portfolio/creditparam/powerbi/08.png?v=kpi561",
+    "powerbi/approved/param/08.png",
     "Lifetime loss by loan size",
     "Lifetime loss by loan size"
    ],
    [
-    "credit-risk-portfolio/creditparam/powerbi/09.png?v=kpi561",
+    "powerbi/approved/param/09.png",
     "Collections between snapshots",
     "Collections between snapshots"
    ],
    [
-    "credit-risk-portfolio/creditparam/powerbi/10.png?v=kpi561",
+    "powerbi/approved/param/10.png",
     "Remaining term and discounting",
     "Remaining term and discounting"
    ]
   ]
  ],
  "assurance": [
-  "Credit Model Assurance",
+  "Credit Model Assurance Lab",
   [
    [
-    "credit-model-assurance-lab/assurance-01.png?v=kpi561",
+    "powerbi/approved/assurance/01.png",
     "Can ranking conceal a PD shift?",
     "Can ranking conceal a PD shift?"
    ],
    [
-    "credit-model-assurance-lab/assurance-02.png?v=kpi561",
+    "powerbi/approved/assurance/02.png",
     "Review volume at the cutoff",
     "Review volume at the cutoff"
    ],
    [
-    "credit-model-assurance-lab/assurance-03.png?v=kpi561",
+    "powerbi/approved/assurance/03.png",
     "Mortgage calibration over time",
     "Mortgage calibration over time"
    ],
    [
-    "credit-model-assurance-lab/assurance-04.png?v=kpi561",
+    "powerbi/approved/assurance/04.png",
     "Calibration across score bands",
     "Calibration across score bands"
    ],
    [
-    "credit-model-assurance-lab/assurance-05.png?v=kpi561",
+    "powerbi/approved/assurance/05.png",
     "Does the scorecard transfer?",
     "Does the scorecard transfer?"
    ],
    [
-    "credit-model-assurance-lab/assurance-06.png?v=kpi561",
+    "powerbi/approved/assurance/06.png",
     "Risk concentration by PD band",
     "Risk concentration by PD band"
    ],
    [
-    "credit-model-assurance-lab/assurance-07.png?v=kpi561",
+    "powerbi/approved/assurance/07.png",
     "What changed after recalibration?",
     "What changed after recalibration?"
    ],
    [
-    "credit-model-assurance-lab/assurance-08.png?v=kpi561",
+    "powerbi/approved/assurance/08.png",
     "How missing outcomes affect PD",
     "How missing outcomes affect PD"
    ]
@@ -1095,6 +1100,116 @@ const reports = {
     "Who accepted the offer?"
    ]
   ]
+ ],
+ "vietgreen": [
+  "VietGreen",
+  [
+   [
+    "powerbi/approved/vietgreen/01.png",
+    "Dòng tiền nào bảo đảm trả nợ?",
+    "Debt service and coverage"
+   ]
+  ]
+ ],
+ "dmx": [
+  "DMX",
+  [
+   [
+    "powerbi/approved/dmx/01.png",
+    "Giá 80.000 đồng cần lợi thế nào?",
+    "Offer price sensitivity"
+   ]
+  ]
+ ],
+ "finsight": [
+  "FinSight",
+  [
+   [
+    "powerbi/approved/finsight/01.png",
+    "Mô hình nào dự báo dòng tiền tốt nhất?",
+    "Cash flow forecast accuracy"
+   ]
+  ]
+ ],
+ "vietnova": [
+  "VietNova",
+  [
+   [
+    "powerbi/approved/vietnova/01.png",
+    "NPV dương có đủ để xuống tiền?",
+    "Capital allocation under liquidity constraints"
+   ]
+  ]
+ ],
+ "harbour": [
+  "Harbour",
+  [
+   [
+    "powerbi/approved/harbour/01.png",
+    "Cần chuẩn bị bao nhiêu vốn trước hạn?",
+    "Funding shortfalls under stress"
+   ]
+  ]
+ ],
+ "delta": [
+  "Delta Air Lines",
+  [
+   [
+    "powerbi/approved/delta/01.png",
+    "Doanh thu thực tế lệch dự báo bao nhiêu?",
+    "Quarterly revenue forecast errors"
+   ]
+  ]
+ ],
+ "creditline": [
+  "CreditLine Business",
+  [
+   [
+    "powerbi/approved/creditline/01.png",
+    "Khi nào tiền mặt xuống dưới mức đệm?",
+    "Liquidity"
+   ],
+   [
+    "powerbi/approved/creditline/02.png",
+    "Thứ tự thu và trả trong ca D",
+    "Payment order"
+   ],
+   [
+    "powerbi/approved/creditline/03.png",
+    "Khoản thu trễ và tái định giá",
+    "Stress cases"
+   ],
+   [
+    "powerbi/approved/creditline/04.png",
+    "Mức rút nào đủ tiền nhập hàng?",
+    "Drawdown sizing"
+   ]
+  ]
+ ],
+ "marginflow": [
+  "MarginFlow",
+  [
+   [
+    "powerbi/approved/marginflow/01.png",
+    "Đổi bao nhiêu tồn kho để tăng mức phục vụ?",
+    "Inventory"
+   ],
+   [
+    "powerbi/approved/marginflow/02.png",
+    "Tuần nào chính sách mới kém hiệu quả?",
+    "Shortages"
+   ],
+   [
+    "powerbi/approved/marginflow/03.png",
+    "Khi nào nên giữ dự báo bình quân tám tuần?",
+    "Forecast tests"
+   ],
+   [
+    "powerbi/approved/marginflow/04.png",
+    "Rủi ro trễ tập trung vào tuần nào?",
+    "Delivery risk"
+   ]
+  ]
  ]
 }
 const findings = {
@@ -1161,10 +1276,10 @@ const findings = {
   "PR-AUC tháng 6 đạt 0,1264 rồi giảm còn 0,0683 vào tháng 7. Số ca cùng giảm từ 215 xuống 156 trên lượng giao dịch tương tự."
  ],
  "atlas": [
-  "HPI toàn quốc đạt 719,87 trong quý II/2026, tăng 3,03% so với cùng kỳ. Mức tăng so với quý I là 7,67 điểm.",
-  "Mid-Atlantic tăng 5,10% so với cùng kỳ, cao hơn cả nước khoảng 2,07 điểm phần trăm. South Atlantic chỉ tăng 2,49%.",
-  "Pacific tăng 1,24% so với cùng kỳ, thấp nhất trong chín vùng. West North Central vượt mức toàn quốc với 3,36%.",
-  "Có 649 ngày đáo hạn ứng viên nhưng chưa có ngày nào đạt chuẩn quan sát gốc. Lãi suất toàn phần còn thiếu ở cả 1.906 dòng."
+  "Quý II/2026, chỉ số đạt 719,87 điểm. Giá nhà tăng 3,03% so với cùng kỳ và tăng 7,67 điểm trong quý.",
+  "Mid-Atlantic tăng 5,10% so với cùng kỳ, trong khi Pacific chỉ tăng 1,24%. Cần tách giả định giá theo vùng.",
+  "Quý gần nhất có 5 vùng vượt Mỹ. Chênh lệch giữa vùng nhanh nhất và chậm nhất là 3.86 điểm %.",
+  "Đọc tốc độ hiện nay cùng CAGR. Tốc độ giảm so với đỉnh chưa đồng nghĩa với giá nhà giảm."
  ],
  "hmc": [
   "Năm 2025 lãi gộp tăng lên 142,8 tỷ đồng. Chi phí bán hàng và quản lý cộng lại đã chiếm 110,8 tỷ đồng.",
@@ -1455,6 +1570,40 @@ const findings = {
    "Nhóm chi phí cao hơn có tỷ lệ chấp nhận thấp hơn 3,36 điểm phần trăm. Mức giảm phản hồi 0,98 điểm chưa rõ ràng vì khoảng 95% từ −3,22 đến +1,25 điểm.",
    "Acceptance falls by 3.36 percentage points. The return-rate interval includes zero."
   ]
+ ],
+ "sec": [
+  "649 ngày đáo hạn vẫn chờ xác minh. Chưa có quan sát gốc cho ngày đáo hạn và lãi suất toàn phần.",
+  "Dù xác minh thành công cả 986 ô, vẫn thiếu 4.753 ô. Cần tìm nguồn bổ sung cho lãi suất toàn phần."
+ ],
+ "marginflow": [
+  "Giao sau một tuần, MF23 tăng đáp ứng 8,92 điểm % nhưng cần thêm 61,45% tồn và hàng đang về. Chưa rõ ROI.",
+  "MF23 giảm thiếu mạnh ở tuần 5 nhưng kém hơn đặt định kỳ ở tuần 7 khi thời gian giao là một tuần.",
+  "MA8 có WAPE thấp hơn mốc tuần cuối ở cả bốn kỳ. Ở kỳ bốn tuần, bộ chọn tăng tổn thất so với MA8.",
+  "Có 10 trong 173 dòng giao trễ, 4 dòng trễ trên 14 ngày. Đọc tỷ lệ cùng quy mô từng tuần."
+ ],
+ "creditline": [
+  "Ca D kết kỳ còn 891 triệu nhưng thiếu 4.809 triệu để giữ đệm khi thu nợ. Ca B giữ được đệm suốt kỳ.",
+  "Ngày 91, ngân hàng thu trước khi khách hàng trả 5.400 triệu. Cần 4.509 triệu để thanh toán đúng lúc.",
+  "Thu trễ 7 ngày đã gây thiếu lúc đáo hạn. Cú sốc giá riêng làm vượt hạn mức 280 triệu dù tiền vẫn đủ.",
+  "Rút 4.500 triệu chỉ vừa chạm đệm. Rút thêm 100 triệu tốn khoảng 2,37 triệu tiền lãi và dùng hết hạn mức."
+ ],
+ "vietgreen": [
+  "DSCR P90 giữ ở 1,35 lần trong 15 năm. Khả năng trả nợ vẫn đi cùng NPV vốn chủ âm khoảng 95 tỷ."
+ ],
+ "dmx": [
+  "Ở B3, giá trị giảm từ 89.196 còn 81.776 đồng khi RONIC về WACC. Biên an toàn chỉ còn 2,22%."
+ ],
+ "finsight": [
+  "Giữ nguyên CFO cho MAE 3,56 điểm, thấp hơn cả ba mô hình ước lượng. Dùng làm mốc kiểm định."
+ ],
+ "vietnova": [
+  "Kho và kênh trực tiếp có NPV 227,89 triệu nhưng chỉ dư 391,46 triệu hạn mức. Kho riêng qua cả hai phép thử."
+ ],
+ "harbour": [
+  "Cú sốc kết hợp gây thiếu trong 58 ngày. Ngay cả khi tiếp cận đủ hạn mức vẫn còn 37 ngày thiếu."
+ ],
+ "delta": [
+  "Quý III/2026, Policy dự báo thấp hơn thực tế 1.639 triệu USD. Kiểm tra sai lệch trước khi thay mô hình."
  ]
 }
 const alias = {
