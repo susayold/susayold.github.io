@@ -1597,8 +1597,8 @@ const findings = {
   ]
  ],
  "sec": [
-  "649 ngày đáo hạn vẫn chờ xác minh. Chưa có quan sát gốc cho ngày đáo hạn và lãi suất toàn phần.",
-  "Dù xác minh thành công cả 986 ô, vẫn thiếu 4.753 ô. Cần tìm nguồn bổ sung cho lãi suất toàn phần."
+  "Có 649 giá trị ngày đáo hạn cần xác minh. Trong 1.906 dòng, 1.257 dòng còn thiếu ngày đáo hạn. Chưa có bằng chứng gốc cho ngày đáo hạn hoặc lãi suất toàn phần.",
+  "Ngay cả khi xác minh đủ 986 ô, vẫn còn thiếu 4.753 ô. Xác minh 649 ngày đáo hạn và 337 giá trị PIK có thể nâng độ phủ lên 37,66%. Lãi suất toàn phần vẫn cần nguồn bổ sung."
  ],
  "marginflow": [
   "Giao sau một tuần, MF23 tăng đáp ứng 8,92 điểm % nhưng cần thêm 61,45% tồn và hàng đang về. Chưa rõ ROI.",
@@ -1635,6 +1635,121 @@ const findings = {
   "Mid-Atlantic tăng 5,10% so với cùng kỳ, trong khi Pacific chỉ tăng 1,24%. Cần tách giả định giá theo vùng.",
   "Quý gần nhất có 5 vùng vượt Mỹ. Chênh lệch giữa vùng nhanh nhất và chậm nhất là 3.86 điểm %.",
   "Đọc tốc độ hiện nay cùng CAGR. Tốc độ giảm so với đỉnh chưa đồng nghĩa với giá nhà giảm."
+ ],
+ "ccci": [
+  "Hoãn đề nghị vay 500 tỷ đồng. Mức 490 tỷ đồng chỉ là trần để trình lại theo kịch bản cơ sở. Cả bảy nhóm bằng chứng vẫn chờ xác minh.",
+  "Dòng tiền sau đầu tư tăng từ 3.898 lên 5.636 tỷ đồng. Cần đối chiếu lịch đáo hạn từng tuần trước khi quyết định hạn mức.",
+  "Tuần 39, tiền mặt còn 3.773 tỷ đồng, cao hơn mức sàn 1.773 tỷ đồng. Cần theo dõi lịch tái cấp vốn ngay trước thời điểm tiền mặt xuống thấp nhất.",
+  "Trong kịch bản suy giảm, 58,66% đường mô phỏng có DSCR dưới 1 lần. Rủi ro thiếu tiền tăng mạnh so với kịch bản cú sốc chung.",
+  "Xác minh tài sản giúp giảm tổn thất kỳ vọng từ 1,51 xuống 0,15 tỷ đồng. Giá trị làm cơ sở cho vay vẫn thấp hơn đề nghị 9,2 tỷ đồng."
+ ],
+ "crdpi": [
+  "Tỷ lệ xấu cả năm là 13,32%, thấp hơn mức PD dự báo 15,15%. Cả bốn quý đều dự báo cao. Nên kiểm tra hiệu chỉnh trước khi thay mô hình.",
+  "Quý II/2016, mô hình dự báo thiếu khoảng 957 ca xấu. Từ quý III/2016, dự báo liên tục cao hơn thực tế.",
+  "Năm 2015 có giá trị khoản vay xấu lớn nhất. Trong sáu năm hiển thị, tỷ lệ xấu đạt đỉnh 23,28% vào năm 2016.",
+  "Các khoản vay gộp nợ chiếm 64% vốn xấu. Nhóm Q4 chiếm 45,5% vốn xấu dù chỉ chiếm 21,66% số khoản."
+ ],
+ "aegis": [
+  "Trên mẫu năm 2025, mô hình logistic đạt AUC 0,6514 nhưng O/E chỉ đạt 77,3%. Nên giữ khâu phê duyệt thủ công và kiểm tra hiệu chỉnh.",
+  "Nhóm 10% hồ sơ có PD cao nhất chứa 51 trong 200 ca xấu. Tỷ lệ xấu trong nhóm này là 18,28%, gấp 2,55 lần bình quân.",
+  "Ở ngưỡng 12,47%, mô phỏng duyệt 2.509 hồ sơ và để lọt 149 ca xấu. Đây là ngưỡng có giá trị giả định cao nhất trong 33 mức thử.",
+  "Stage 3 chiếm 9,88% số khoản nhưng tạo ra 96,07% ECL. Cần rà soát các khoản tồn đọng và lịch thu hồi trước khi ngoại suy.",
+  "Ngay cả kịch bản tốt cũng vượt ngưỡng 8%. ECL gia quyền đạt 34,42 tỷ đồng, tương đương 38,66% dư nợ."
+ ],
+ "sme-limits": [
+  "Dư nợ tháng 11 tăng ròng 45,62 tỷ đồng. F001 vượt hạn mức 5 tỷ đồng, còn 15 tỷ đồng của F003 chiếm toàn bộ PAR30.",
+  "Ngành phân phối thép chiếm 62,28% dư nợ và có 91,34 tỷ đồng chưa được bảo đảm. Ưu tiên rà soát tài sản theo từng hạn mức.",
+  "Chuyển F001 sang bộ phận vận hành và tiếp tục theo dõi F002. Với F003, cần xác minh lịch trả gốc đã quá hạn 36 ngày.",
+  "Bản đầu bị chặn vì thiếu khoản thu F002. Bản trình lại ngày 03/12 giảm dư sổ từ 446,63 xuống 434,63 tỷ đồng."
+ ],
+ "collections": [
+  "Mỗi hồ sơ được phân bổ có một lần thử liên hệ. Tỷ lệ hứa trả được tính trên số liên hệ đã xác minh đúng người.",
+  "Quy mô các nhóm khác nhau theo thiết kế. Hãy so sánh hiệu quả trên mỗi tài khoản trước khi so tổng số tiền.",
+  "Thử nghiệm so sánh dòng tiền ròng trên mỗi tài khoản được phân vào các nhóm ngẫu nhiên. Các khoảng ước lượng chưa được hiệu chỉnh.",
+  "Phương án phân bổ dùng 49 nhân viên gọi điện và 25 nhân viên thực địa. Với ba lượt thăm mỗi ca, đội thực địa đã đạt giới hạn công suất.",
+  "Tháng 12/2017 vượt ngưỡng nghiên cứu 3,35 điểm phần trăm. Nhóm khoản vay này đã ở mức cảnh báo đỏ từ tháng 11.",
+  "Hạng B đóng góp nhiều nhất vào mức tăng. Cần rà soát diễn biến trong từng hạng trước khi siết hạng D và E.",
+  "Trong tình huống minh họa, vấn đề được mở lại ở tháng thứ năm. Cả bảy hành động trong hồ sơ lịch sử vẫn chưa đóng."
+ ],
+ "experiment": [
+  "Tỷ lệ được tính trên các tài khoản đã giải ngân. Đến ngày 120, ba kỳ thanh toán đầu tiên mới có đủ thời gian quan sát.",
+  "Hạn mức thay đổi khi gia hạn. Quyết định chỉ sử dụng thông tin đã có đến ngày 180.",
+  "Các mức lãi suất là giả định theo năm. Giá trị ròng ước tính cho thấy độ nhạy trên từng hồ sơ.",
+  "Cả hai gói mô phỏng đều chưa đạt đủ điều kiện để triển khai. Không cộng dòng tổng vào số liệu của từng phân khúc.",
+  "Tỷ lệ để trống khi chưa đủ thời gian quan sát. Hồ sơ chờ thẩm định chưa có kết quả trả nợ."
+ ],
+ "origination": [
+  "Chỉ có thể sử dụng đầy đủ nhãn mô phỏng khi đánh giá hồi cứu. Cần tách thông tin có tại thời điểm xét duyệt khỏi kết quả biết sau đó.",
+  "Một hồ sơ có thể khớp nhiều quy tắc. Cần kiểm tra riêng các định danh dùng chung để tránh đếm trùng.",
+  "Các cảnh báo tồn đọng cần được chuyển cấp xử lý. Không tự động đưa ra quyết định bất lợi với người vay chỉ dựa trên cảnh báo."
+ ]
+}
+const contextNotes = {
+ "ccci": [
+  "Đề nghị giả định. Kỳ tái cấp vốn là 9 và 7 tuần. Mỗi kịch bản dùng 20.000 đường mô phỏng với cùng cú sốc.",
+  "Dự phóng 2026–2028. CFADS là dòng tiền dành cho trả nợ. Tiền sau đầu tư ở đây chỉ trừ chi đầu tư khỏi CFO.",
+  "Mô phỏng 52 tuần. Đệm còn lại bằng tiền cuối tuần trừ 2.000 tỷ đồng.",
+  "P05 là phân vị 5%. Phép thử bỏ trễ loại phần trễ phát sinh thêm. Vi phạm điều kiện không đồng nghĩa với vỡ nợ.",
+  "PD, thu hồi và vốn là giả định trên cùng dư nợ 500 tỷ đồng. Kết quả định giá không thay thế điều kiện cấp tín dụng."
+ ],
+ "crdpi": [
+  "Mẫu ngoài thời gian. PD năm được gia quyền theo số khoản. O/E bằng số ca thực tế chia cho số ca dự báo.",
+  "Chênh lệch bằng số ca thực tế trừ số ca kỳ vọng. KS đo khả năng phân tách hai nhóm. Không gộp AUC từng quý thành AUC năm.",
+  "Vốn xấu là số tiền vay ban đầu gắn nhãn BAD. Chỉ tiêu này không đo thiệt hại. Mẫu 2018 được theo dõi riêng.",
+  "Các nhóm có thể giao nhau. FICO 640–679, DTI từ 20% đến dưới 30%. Q3 và Q4 là các tứ phân vị theo số tiền vay. Mật độ bằng tỷ trọng vốn xấu chia tỷ trọng số khoản."
+ ],
+ "aegis": [
+  "Mẫu phát triển 2021–2023, kiểm định 2024, ngoài thời gian 2025. O/E so sánh số ca thực tế với dự báo. PSI 0,0081.",
+  "Phân vị xếp từ thấp đến cao. Tỷ lệ quan sát theo dải khác với PD trung bình và ngưỡng tích lũy dùng để hiệu chỉnh.",
+  "Trục ngang thể hiện ngưỡng PD đã làm tròn. Mô phỏng trên khoản đã cấp, chưa dùng để tự động duyệt vay.",
+  "Phân nhóm giả lập tháng 12. Tổng ba dòng sau làm tròn cao hơn ECL công bố 0,001 tỷ đồng. Tỷ trọng tính theo tổng dòng.",
+  "Đơn vị tỷ đồng. ECL gia quyền bằng tổng tổn thất nhân trọng số từng kịch bản. Mô phỏng nội bộ, không dùng để hạch toán."
+ ],
+ "sme-limits": [
+  "Mô phỏng trên bản trình lại. Tăng ròng gồm giải ngân trừ thu gốc và điều chỉnh. Tháng 6 bắt đầu từ số dư 0.",
+  "Phần chưa được bảo đảm là tổng chênh lệch dương giữa dư nợ và tài sản đủ điều kiện tại từng hạn mức.",
+  "Bản trình lại ngày 03/12. Dư địa hạn mức không bù trừ cho nhau. Cơ cấu chỉ tính ba hồ sơ cảnh báo.",
+  "Ngày 22 là mốc gốc. Hai cột ngày 30 là hai phiên bản cùng kỳ. Chỉ bản sửa được phát hành."
+ ],
+ "sec": [
+  "207 hồ sơ · 617 đợt khoản vay. “Lãi đủ” là lãi suất toàn phần. Ô PIK trống chưa đủ để kết luận khoản vay không có lãi nhập gốc.",
+  "Giả định tỷ lệ duyệt bằng nhau cho từng trường và làm tròn xuống. Độ phủ được tính trên 7.624 ô. Chưa thể suy ra số dòng có đủ cả bốn trường."
+ ],
+ "atlas-fhfa": [
+  "HPI giao dịch toàn bộ, chưa điều chỉnh mùa vụ. Đổi tốc độ là thay đổi theo quý của tốc độ tăng trưởng năm.",
+  "Mức chênh lệch so với Mỹ tính theo tăng trưởng năm. Thay đổi tốc độ so với quý trước. Các mã vùng nằm trong README.",
+  "Trung vị và độ lệch chuẩn tính đều trên chín vùng. FHFA công bố HPI toàn quốc độc lập.",
+  "Sáu vùng được đối chiếu với Mỹ. Đỉnh và đáy đo tốc độ tăng năm trong 20 quý. CAGR là tốc độ tăng trưởng kép hằng năm."
+ ],
+ "creditline": [
+  "Dữ liệu giả lập. Đệm 300 triệu đồng. Mức thiếu cuối ngày là giá trị lớn nhất trong 91 ngày. Các tình huống độc lập.",
+  "Mở kỳ là số dư ban đầu. Rút vốn và mua hàng ngày 0, trả khoản cũ ngày 85 và thực hiện hai giao dịch cuối vào ngày 91.",
+  "N là số ngày thu chậm so với ngày 84. Cú sốc giá là 1.000 điểm cơ bản. Kịch bản kết hợp gồm trễ 14 ngày và cú sốc giá.",
+  "Sáu mức cuối trong 47 mức mô phỏng. Mức dưới 4.500 bị chặn. Tiền lãi của các mức đó chỉ là ước tính."
+ ],
+ "vietgreen": [
+  "Trục ngang theo năm vay. Dòng tiền phục vụ nợ P90 bằng DSCR P90 nhân nghĩa vụ nợ. Số dư tính cuối năm."
+ ],
+ "dmx": [
+  "A, B, C tương ứng WACC 11,352%, 12,352%, 13,352%. Số sau chữ là tăng trưởng dài hạn (%). Giá đối chiếu 80.000 đồng."
+ ],
+ "harbour": [
+  "Mô phỏng thu tiền chậm và các cú sốc đồng thời. Kịch bản đủ hạn mức giả định vẫn sử dụng được toàn bộ hạn mức khi chịu sốc."
+ ],
+ "delta": [
+  "Dự báo trước một quý. Sai số bằng dự báo trừ doanh thu công bố. Chỉ gồm các quý đã có kết quả."
+ ],
+ "vietnova": [
+  "W là kho, D là kênh trực tiếp, F là nhà máy. Mức cơ sở 7,5%. Kịch bản xấu dùng 10,5% và không có khoản thu đầu."
+ ],
+ "finsight": [
+  "Sai số tính theo điểm tỷ lệ trên mẫu 2024–2025. Trung vị lỗi là trung vị sai số tuyệt đối. Giữ CFO là dự báo gốc."
+ ],
+ "marginflow": [
+  "ĐK là đặt định kỳ, MF là MF23. Số sau mã là tuần chờ giao. Đơn vị triệu lượng bán gốc. Tồn và hàng về là bình quân.",
+  "Tuần 1–13. Giảm thiếu bằng lượng thiếu khi đặt định kỳ trừ lượng thiếu theo MF23. Giá trị âm là bất lợi.",
+  "T là số tuần dự báo trước. Tổn thất theo thang điểm của mô hình. Các chuỗi có thể chịu chung cú sốc.",
+  "Tuần 1–13 từ 01/10 đến 30/12/2014. P95 huấn luyện là 13 ngày. Mẫu giao hàng tách biệt với mô phỏng tồn kho."
  ]
 }
 const alias = {
@@ -1723,6 +1838,25 @@ dialog .crLead{color:white;font-size:17px}
 dialog .crText{color:#d6e4f5;font-size:15px;margin-top:3px}
 @media(max-width:660px){.crBrief{padding:17px 16px 20px;gap:0}.crFlag{position:absolute;right:14px;top:12px;width:29px;height:29px;border-radius:9px}.crFlag svg{width:16px}.crTag{margin-bottom:11px}.crLead{font-size:17px}.crText{font-size:15px}}
 
+
+.frame .open.focused{aspect-ratio:1600/760;overflow:hidden;display:block;padding:0;background:#edf3f8}
+.frame .open.study{aspect-ratio:1600/820}
+.frame .open.focused .shot{object-fit:fill;display:block;width:100%;height:auto;aspect-ratio:16/9;max-height:none}
+.view.focused{container-type:size;display:grid;place-items:center;min-height:0;min-width:0}
+.view .pageWindow{width:100%;height:100%}
+.view.large .pageWindow{width:max-content;height:max-content}
+.view.focused .pageWindow{overflow:hidden;aspect-ratio:1600/760;height:auto}
+.view.focused.study .pageWindow{aspect-ratio:1600/820}
+.view.focused:not(.large) .pageWindow{width:min(100%,210.52cqh)}
+.view.focused.study:not(.large) .pageWindow{width:min(100%,195.12cqh)}
+.view.focused .pageWindow img{height:auto;max-height:none;aspect-ratio:16/9}
+.view.focused.large{display:block}
+.view.focused.large .pageWindow{width:var(--nativeWidth,3200px)}
+.crContext{margin-top:12px;padding-top:10px;border-top:1px solid #d5e5ea;font:400 14px/1.55 "Segoe UI",system-ui,sans-serif;color:#475f75}
+dialog .crContext{color:#bdd2e5;border-color:#385470;margin-top:7px;padding-top:6px}
+dialog .finding:not([hidden]){max-height:29dvh}
+@media(max-width:600px){.crContext{font-size:13px}dialog .finding:not([hidden]){max-height:42dvh}}
+
 @media print{ :host{display:none} }
 `
 function paintFinding(el,raw,label,page,detail=''){
@@ -1742,7 +1876,7 @@ function paintFinding(el,raw,label,page,detail=''){
  const tail=[end>0?t.slice(end+1).trim():'',detail.trim()].filter(Boolean).join(' ')
  const title=document.createElement('div')
  title.className='crLead'
- const pattern=/(?:[+−-]?\d+(?:[.,]\d+)*(?:%|×|x\b| bp[s]?\b| điểm phần trăm| nghìn tỷ đồng| triệu USD| tỷ đồng| triệu đồng| đồng)|\$[\d.,]+[MBK]?)/gu
+ const pattern=/(?:\b\d[\d.,]*(?= (?:giá trị|ngày đáo hạn|ô|hồ sơ|khoản vay|tuần|ca xấu|dòng)\b)|[+−-]?\d+(?:[.,]\d+)*(?:%|×|x\b| bp[s]?\b| điểm phần trăm| nghìn tỷ đồng| triệu USD| tỷ đồng| triệu đồng| đồng)|\$[\d.,]+[MBK]?)/gu
  let offset=0
  for(const match of lead.matchAll(pattern)){
   title.append(lead.slice(offset,match.index))
@@ -1767,7 +1901,7 @@ class Gallery extends HTMLElement {
         <div class="finding" hidden></div><div class="end"><small class="note"></small><div class="controls"><button data-step="-1">←</button><span class="count" aria-live="polite"></span><button data-step="1">→</button></div></div>
       </div>
       <dialog><div class="zoom"><strong></strong><button class="close">×</button></div>
-      <div class="view"><img alt=""></div>
+      <div class="view"><div class="pageWindow"><img alt=""></div></div>
       <div class="finding" hidden></div><div class="zoom"><a target="_blank" rel="noopener"></a><div class="controls"><button data-step="-1">←</button><span class="count" aria-live="polite"></span><button data-step="1">→</button></div></div></dialog>`
     const $=this.$=s=>this.shadowRoot.querySelector(s)
     const dlg=$('dialog'),view=$('.view')
@@ -1847,14 +1981,27 @@ class Gallery extends HTMLElement {
     const item=menu.children[this.index]
     if(menu.scrollWidth>menu.clientWidth)menu.scrollLeft+=item.getBoundingClientRect().left-menu.getBoundingClientRect().left-(menu.clientWidth-item.offsetWidth)/2
     const finding=findings[this.key]?.[this.index]
+    const detail=contextNotes[this.key]?.[this.index]
+    const study=['collections','experiment','origination'].includes(this.key)
+    for(const area of [$('.view'),$('.open')]){
+      area.classList.toggle('focused',Boolean(detail)||study)
+      area.classList.toggle('study',study)
+    }
+    $('.view').style.setProperty('--nativeWidth',study?'1776px':'3200px')
     this.shadowRoot.querySelectorAll('.finding').forEach(el=>{
       el.hidden=!finding
       if(!finding)return
       paintFinding(el,Array.isArray(finding)?tr(...finding):finding,tr('Nhận định','Key finding'),this.index+1)
+      if(detail){
+        const extra=document.createElement('div')
+        extra.className='crContext'
+        extra.textContent=detail
+        el.querySelector('.crBody').append(extra)
+      }
       el.scrollTop=0
     })
     $('.shot').src='/'+path;$('.shot').alt=caption
-    $('.view').classList.remove('large')
+    $('.view').classList.remove('large');$('.view').scrollTo(0,0)
     if($('dialog').open){$('.view img').src='/'+path;$('.view img').alt=caption}
     $('.zoom strong').textContent=caption
     $('dialog').ariaLabel=caption
