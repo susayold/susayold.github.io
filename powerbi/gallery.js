@@ -115,52 +115,52 @@ const reports = {
   "IFRS 9 · ECL & Stress Testing",
   [
    [
-    "powerbi/ecl/01.png?v=kpi561",
+    "powerbi/ecl/01.png?v=area574",
     "Danh mục",
     "Credit grades"
    ],
    [
-    "powerbi/ecl/02.png?v=kpi561",
+    "powerbi/ecl/02.png?v=area574",
     "Kịch bản",
     "Scenario weights"
    ],
    [
-    "powerbi/ecl/03.png?v=kpi561",
+    "powerbi/ecl/03.png?v=area574",
     "Phân tầng",
     "Staging"
    ],
    [
-    "powerbi/ecl/04.png?v=kpi561",
+    "powerbi/ecl/04.png?v=area574",
     "Kỳ hạn",
     "Loan term"
    ],
    [
-    "powerbi/ecl/05.png?v=kpi561",
+    "powerbi/ecl/05.png?v=area574",
     "Năm vay",
     "Origination year"
    ],
    [
-    "powerbi/ecl/06.png?v=kpi561",
+    "powerbi/ecl/06.png?v=area574",
     "DTI",
     "Debt to income"
    ],
    [
-    "powerbi/ecl/07.png?v=kpi561",
+    "powerbi/ecl/07.png?v=area574",
     "Điểm",
     "Score bands"
    ],
    [
-    "powerbi/ecl/08.png?v=kpi561",
+    "powerbi/ecl/08.png?v=area574",
     "Biến động",
     "Loss attribution"
    ],
    [
-    "powerbi/ecl/09.png?v=kpi561",
+    "powerbi/ecl/09.png?v=area574",
     "Độ nhạy",
     "Sensitivity"
    ],
    [
-    "powerbi/ecl/10.png?v=kpi561",
+    "powerbi/ecl/10.png?v=area574",
     "Giám sát",
     "Monitoring"
    ]
@@ -170,42 +170,42 @@ const reports = {
   "Credit Risk Decision Engine",
   [
    [
-    "powerbi/score/01.png?v=kpi561",
+    "powerbi/score/01.png?v=area574",
     "Hồ sơ",
     "Credit grades"
    ],
    [
-    "powerbi/score/02.png?v=kpi561",
+    "powerbi/score/02.png?v=area574",
     "Tổn thất",
     "Loss economics"
    ],
    [
-    "powerbi/score/03.png?v=kpi561",
+    "powerbi/score/03.png?v=area574",
     "Ngưỡng duyệt",
     "Approval cutoffs"
    ],
    [
-    "powerbi/score/04.png?v=kpi561",
+    "powerbi/score/04.png?v=area574",
     "Mô hình",
     "Model comparison"
    ],
    [
-    "powerbi/score/05.png?v=kpi561",
+    "powerbi/score/05.png?v=area574",
     "Hiệu chuẩn",
     "Calibration"
    ],
    [
-    "powerbi/score/06.png?v=kpi561",
+    "powerbi/score/06.png?v=area574",
     "Theo năm",
     "Annual cohorts"
    ],
    [
-    "powerbi/score/07.png?v=kpi561",
+    "powerbi/score/07.png?v=area574",
     "Kịch bản",
     "Scenarios"
    ],
    [
-    "powerbi/score/08.png?v=kpi561",
+    "powerbi/score/08.png?v=area574",
     "Định giá",
     "Pricing"
    ]
@@ -215,42 +215,42 @@ const reports = {
   "CreditRisk Nexus",
   [
    [
-    "powerbi/nexus/01.png?v=kpi561",
+    "powerbi/nexus/01.png?v=area574",
     "Thị trường",
     "Market overview"
    ],
    [
-    "powerbi/nexus/02.png?v=kpi561",
+    "powerbi/nexus/02.png?v=area574",
     "Biến động",
     "Quarterly movement"
    ],
    [
-    "powerbi/nexus/03.png?v=kpi561",
+    "powerbi/nexus/03.png?v=area574",
     "Ngân hàng",
     "Banks"
    ],
    [
-    "powerbi/nexus/04.png?v=kpi561",
+    "powerbi/nexus/04.png?v=area574",
     "Độ phủ",
     "Coverage"
    ],
    [
-    "powerbi/nexus/05.png?v=kpi561",
+    "powerbi/nexus/05.png?v=area574",
     "Dịch chuyển",
     "Drift"
    ],
    [
-    "powerbi/nexus/06.png?v=kpi561",
+    "powerbi/nexus/06.png?v=area574",
     "Nhóm PSI",
     "PSI bands"
    ],
    [
-    "powerbi/nexus/07.png?v=kpi561",
+    "powerbi/nexus/07.png?v=area574",
     "Xếp hạng",
     "Ranking"
    ],
    [
-    "powerbi/nexus/08.png?v=kpi561",
+    "powerbi/nexus/08.png?v=area574",
     "Dự báo",
     "Forecasts"
    ]
@@ -260,42 +260,42 @@ const reports = {
   "CreditScope · Financial Statements",
   [
    [
-    "powerbi/creditscope/01.png?v=kpi561",
+    "powerbi/creditscope/01.png?v=area574",
     "Tổng quan",
     "Overview"
    ],
    [
-    "powerbi/creditscope/02.png?v=kpi561",
+    "powerbi/creditscope/02.png?v=area574",
     "Sinh lời",
     "Profitability"
    ],
    [
-    "powerbi/creditscope/03.png?v=kpi561",
+    "powerbi/creditscope/03.png?v=area574",
     "Tài sản",
     "Assets"
    ],
    [
-    "powerbi/creditscope/04.png?v=kpi561",
+    "powerbi/creditscope/04.png?v=area574",
     "Thanh khoản",
     "Liquidity"
    ],
    [
-    "powerbi/creditscope/05.png?v=kpi561",
+    "powerbi/creditscope/05.png?v=area574",
     "Vốn lưu động",
     "Working capital"
    ],
    [
-    "powerbi/creditscope/06.png?v=kpi561",
+    "powerbi/creditscope/06.png?v=area574",
     "Nợ vay",
     "Borrowings"
    ],
    [
-    "powerbi/creditscope/07.png?v=kpi561",
+    "powerbi/creditscope/07.png?v=area574",
     "Dòng tiền",
     "Cash flow"
    ],
    [
-    "powerbi/creditscope/08.png?v=kpi561",
+    "powerbi/creditscope/08.png?v=area574",
     "Hiệu suất",
     "Efficiency"
    ]
@@ -305,27 +305,27 @@ const reports = {
   "Credit Risk Strategy Lab",
   [
    [
-    "powerbi/strategy-lab/01.png?v=kpi561",
+    "powerbi/strategy-lab/01.png?v=area574",
     "Danh mục",
     "Portfolio"
    ],
    [
-    "powerbi/strategy-lab/02.png?v=kpi561",
+    "powerbi/strategy-lab/02.png?v=area574",
     "Tích lũy",
     "Cumulative incidence"
    ],
    [
-    "powerbi/strategy-lab/03.png?v=kpi561",
+    "powerbi/strategy-lab/03.png?v=area574",
     "Relief",
     "Relief"
    ],
    [
-    "powerbi/strategy-lab/04.png?v=kpi561",
+    "powerbi/strategy-lab/04.png?v=area574",
     "Ngoài Relief",
     "Non-relief"
    ],
    [
-    "powerbi/strategy-lab/05.png?v=kpi561",
+    "powerbi/strategy-lab/05.png?v=area574",
     "Điểm FICO",
     "FICO mix"
    ]
@@ -335,42 +335,42 @@ const reports = {
   "SME Merchant Scoring",
   [
    [
-    "labs/merchant/powerbi-preview/01-Sector.png?v=kpi561",
+    "labs/merchant/powerbi-preview/01-Sector.png?v=area574",
     "Ngành",
     "Ngành"
    ],
    [
-    "labs/merchant/powerbi-preview/02-City.png?v=kpi561",
+    "labs/merchant/powerbi-preview/02-City.png?v=area574",
     "Địa bàn",
     "Địa bàn"
    ],
    [
-    "labs/merchant/powerbi-preview/03-Health.png?v=kpi561",
+    "labs/merchant/powerbi-preview/03-Health.png?v=area574",
     "Sức khỏe",
     "Sức khỏe"
    ],
    [
-    "labs/merchant/powerbi-preview/04-Flow.png?v=kpi561",
+    "labs/merchant/powerbi-preview/04-Flow.png?v=area574",
     "Dòng tiền",
     "Dòng tiền"
    ],
    [
-    "labs/merchant/powerbi-preview/05-Peers.png?v=kpi561",
+    "labs/merchant/powerbi-preview/05-Peers.png?v=area574",
     "So sánh",
     "So sánh"
    ],
    [
-    "labs/merchant/powerbi-preview/06-Stress.png?v=kpi561",
+    "labs/merchant/powerbi-preview/06-Stress.png?v=area574",
     "Sức chịu đựng",
     "Sức chịu đựng"
    ],
    [
-    "labs/merchant/powerbi-preview/07-Models.png?v=kpi561",
+    "labs/merchant/powerbi-preview/07-Models.png?v=area574",
     "Mô hình",
     "Mô hình"
    ],
    [
-    "labs/merchant/powerbi-preview/08-Calibration.png?v=kpi561",
+    "labs/merchant/powerbi-preview/08-Calibration.png?v=area574",
     "Hiệu chuẩn",
     "Hiệu chuẩn"
    ]
@@ -380,69 +380,69 @@ const reports = {
   "Financial Fraud Risk Analytics",
   [
    [
-    "powerbi/fraud/01.png?v=kpi561",
+    "powerbi/fraud/01.png?v=area574",
     "Danh mục",
     "Portfolio"
    ],
    [
-    "powerbi/fraud/02.png?v=kpi561",
+    "powerbi/fraud/02.png?v=area574",
     "Kênh",
     "Channels"
    ],
    [
-    "powerbi/fraud/03.png?v=kpi561",
+    "powerbi/fraud/03.png?v=area574",
     "Giá trị",
     "Amount bands"
    ],
    [
-    "powerbi/fraud/04.png?v=kpi561",
+    "powerbi/fraud/04.png?v=area574",
     "Ngành hàng",
     "Merchant categories"
    ],
    [
-    "powerbi/fraud/05.png?v=kpi561",
+    "powerbi/fraud/05.png?v=area574",
     "Mô hình",
     "Models"
    ],
    [
-    "powerbi/fraud/06.png?v=kpi561",
+    "powerbi/fraud/06.png?v=area574",
     "Top K",
     "Top K"
    ],
    [
-    "powerbi/fraud/07.png?v=kpi561",
+    "powerbi/fraud/07.png?v=area574",
     "Quyết định",
     "Review decisions"
    ],
    [
-    "powerbi/fraud/08.png?v=kpi561",
+    "powerbi/fraud/08.png?v=area574",
     "Giám sát",
     "Monitoring"
    ]
   ]
  ],
  "atlas": [
-  "CreditAtlas · FHFA",
+  "CreditAtlas · FHFA & SEC",
   [
    [
-    "powerbi/approved/atlas/01.png",
-    "Giá nhà Mỹ còn tăng nhanh đến đâu?",
-    "US housing cycle"
+    "powerbi/atlas/01.png?v=area574",
+    "Hoa Kỳ",
+    "National index"
    ],
    [
-    "powerbi/approved/atlas/02.png",
-    "Vùng nào tăng nhanh hơn toàn quốc?",
-    "Nine Census divisions"
+    "powerbi/atlas/02.png?v=area574",
+    "Đông",
+    "Eastern divisions"
    ],
    [
-    "powerbi/approved/atlas/03.png",
-    "Khoảng cách giữa các vùng thay đổi ra sao?",
-    "Regional dispersion"
+    "powerbi/atlas/03.png?v=area574",
+    "Tây",
+    "Western divisions"
    ],
    [
-    "powerbi/approved/atlas/04.png",
-    "Tốc độ hiện tại so với đỉnh năm năm",
-    "Five-year growth"
+    "powerbi/atlas/04.png?v=area574",
+    "SEC",
+    "SEC"
    ]
   ]
  ],
@@ -450,27 +450,27 @@ const reports = {
   "HMC · Working Capital",
   [
    [
-    "powerbi/hmc/01.png?v=kpi561",
+    "powerbi/hmc/01.png?v=area574",
     "Kết quả",
     "Kết quả năm"
    ],
    [
-    "powerbi/hmc/02.png?v=kpi561",
+    "powerbi/hmc/02.png?v=area574",
     "Chín tháng",
     "Chín tháng"
    ],
    [
-    "powerbi/hmc/03.png?v=kpi561",
+    "powerbi/hmc/03.png?v=area574",
     "Chu kỳ",
     "Chu kỳ vốn"
    ],
    [
-    "powerbi/hmc/04.png?v=kpi561",
+    "powerbi/hmc/04.png?v=area574",
     "Thanh khoản",
     "Thanh khoản"
    ],
    [
-    "powerbi/hmc/05.png?v=kpi561",
+    "powerbi/hmc/05.png?v=area574",
     "Kịch bản",
     "Kịch bản"
    ]
@@ -480,27 +480,27 @@ const reports = {
   "Vietnam Mortgage Monitoring",
   [
    [
-    "powerbi/vn-mortgage/01.png?v=kpi561",
+    "powerbi/vn-mortgage/01.png?v=area574",
     "Dư nợ",
     "Dư nợ"
    ],
    [
-    "powerbi/vn-mortgage/02.png?v=kpi561",
+    "powerbi/vn-mortgage/02.png?v=area574",
     "Quá hạn",
     "Quá hạn"
    ],
    [
-    "powerbi/vn-mortgage/03.png?v=kpi561",
+    "powerbi/vn-mortgage/03.png?v=area574",
     "Chi nhánh",
     "Chi nhánh"
    ],
    [
-    "powerbi/vn-mortgage/04.png?v=kpi561",
+    "powerbi/vn-mortgage/04.png?v=area574",
     "Đối tác",
     "Đối tác"
    ],
    [
-    "powerbi/vn-mortgage/05.png?v=kpi561",
+    "powerbi/vn-mortgage/05.png?v=area574",
     "Dịch chuyển",
     "Dịch chuyển"
    ]
@@ -510,32 +510,32 @@ const reports = {
   "Vietnam Bank Asset Quality",
   [
    [
-    "powerbi/vn-asset-quality/01.png?v=kpi561",
+    "powerbi/vn-asset-quality/01.png?v=area574",
     "Nợ A–O",
     "Nợ A–O"
    ],
    [
-    "powerbi/vn-asset-quality/02.png?v=kpi561",
+    "powerbi/vn-asset-quality/02.png?v=area574",
     "DP A–O",
     "Dự phòng A–O"
    ],
    [
-    "powerbi/vn-asset-quality/03.png?v=kpi561",
+    "powerbi/vn-asset-quality/03.png?v=area574",
     "Đổi A–O",
     "Biến động A–O"
    ],
    [
-    "powerbi/vn-asset-quality/04.png?v=kpi561",
+    "powerbi/vn-asset-quality/04.png?v=area574",
     "Nợ S–V",
     "Nợ S–V"
    ],
    [
-    "powerbi/vn-asset-quality/05.png?v=kpi561",
+    "powerbi/vn-asset-quality/05.png?v=area574",
     "DP S–V",
     "Dự phòng S–V"
    ],
    [
-    "powerbi/vn-asset-quality/06.png?v=kpi561",
+    "powerbi/vn-asset-quality/06.png?v=area574",
     "Đổi S–V",
     "Biến động S–V"
    ]
@@ -545,32 +545,32 @@ const reports = {
   "Credit Portfolio & Recovery",
   [
    [
-    "powerbi/review/01.png?v=kpi561",
+    "powerbi/review/01.png?v=area574",
     "Kịch bản",
     "Mortgage scenarios"
    ],
    [
-    "powerbi/review/02.png?v=kpi561",
+    "powerbi/review/02.png?v=area574",
     "Theo lứa",
     "Cohorts"
    ],
    [
-    "powerbi/review/03.png?v=kpi561",
+    "powerbi/review/03.png?v=area574",
     "Hiệu chỉnh",
     "Recalibration"
    ],
    [
-    "powerbi/review/04.png?v=kpi561",
+    "powerbi/review/04.png?v=area574",
     "Hành vi",
     "Behavioral risk"
    ],
    [
-    "powerbi/review/05.png?v=kpi561",
+    "powerbi/review/05.png?v=area574",
     "Thu hồi",
     "Recoveries"
    ],
    [
-    "powerbi/review/06.png?v=kpi561",
+    "powerbi/review/06.png?v=area574",
     "Đề nghị",
     "Offer response"
    ]
@@ -580,27 +580,27 @@ const reports = {
   "Underwriting & Lending Decisions",
   [
    [
-    "powerbi/underwriting/01.png?v=kpi561",
+    "powerbi/underwriting/01.png?v=area574",
     "Doanh nghiệp",
     "Debt service"
    ],
    [
-    "powerbi/underwriting/02.png?v=kpi561",
+    "powerbi/underwriting/02.png?v=area574",
     "Bảo đảm",
     "Collateral"
    ],
    [
-    "powerbi/underwriting/03.png?v=kpi561",
+    "powerbi/underwriting/03.png?v=area574",
     "Tổn thất",
     "Loss budget"
    ],
    [
-    "powerbi/underwriting/04.png?v=kpi561",
+    "powerbi/underwriting/04.png?v=area574",
     "Chọn mẫu",
     "Selection bias"
    ],
    [
-    "powerbi/underwriting/05.png?v=kpi561",
+    "powerbi/underwriting/05.png?v=area574",
     "Kiểm định",
     "Validation"
    ]
@@ -625,42 +625,42 @@ const reports = {
   "Credit Portfolio Monitoring",
   [
    [
-    "showcase/credit-portfolio-monitoring/powerbi/report-01.png?v=kpi561",
+    "showcase/credit-portfolio-monitoring/powerbi/report-01.png?v=area574",
     "Tổng quan",
     "Overview"
    ],
    [
-    "showcase/credit-portfolio-monitoring/powerbi/report-02.png?v=kpi561",
+    "showcase/credit-portfolio-monitoring/powerbi/report-02.png?v=area574",
     "Dịch chuyển mô hình",
     "Model drift"
    ],
    [
-    "showcase/credit-portfolio-monitoring/powerbi/report-03.png?v=kpi561",
+    "showcase/credit-portfolio-monitoring/powerbi/report-03.png?v=area574",
     "Chuyển nhóm",
     "Migration"
    ],
    [
-    "showcase/credit-portfolio-monitoring/powerbi/report-04.png?v=kpi561",
+    "showcase/credit-portfolio-monitoring/powerbi/report-04.png?v=area574",
     "Lứa vay",
     "Vintage"
    ],
    [
-    "showcase/credit-portfolio-monitoring/powerbi/report-05.png?v=kpi561",
+    "showcase/credit-portfolio-monitoring/powerbi/report-05.png?v=area574",
     "Chính sách",
     "Credit policy"
    ],
    [
-    "showcase/credit-portfolio-monitoring/powerbi/report-06.png?v=kpi561",
+    "showcase/credit-portfolio-monitoring/powerbi/report-06.png?v=area574",
     "ECL",
     "ECL"
    ],
    [
-    "showcase/credit-portfolio-monitoring/powerbi/report-07.png?v=kpi561",
+    "showcase/credit-portfolio-monitoring/powerbi/report-07.png?v=area574",
     "Ngân hàng & SME",
     "Banks & SME"
    ],
    [
-    "showcase/credit-portfolio-monitoring/powerbi/report-08.png?v=kpi561",
+    "showcase/credit-portfolio-monitoring/powerbi/report-08.png?v=area574",
     "Cảnh báo",
     "Early warning"
    ]
@@ -670,32 +670,32 @@ const reports = {
   "Credit Risk & ML Scoring",
   [
    [
-    "showcase/credit-risk-analytics-ml-scoring/dashboard/dashboard_page_01.png?v=kpi561",
+    "showcase/credit-risk-analytics-ml-scoring/dashboard/dashboard_page_01.png?v=area574",
     "Danh mục",
     "Portfolio"
    ],
    [
-    "showcase/credit-risk-analytics-ml-scoring/dashboard/dashboard_page_02.png?v=kpi561",
+    "showcase/credit-risk-analytics-ml-scoring/dashboard/dashboard_page_02.png?v=area574",
     "Khách hàng",
     "Customer profile"
    ],
    [
-    "showcase/credit-risk-analytics-ml-scoring/dashboard/dashboard_page_03.png?v=kpi561",
+    "showcase/credit-risk-analytics-ml-scoring/dashboard/dashboard_page_03.png?v=area574",
     "Khả năng trả nợ",
     "Affordability"
    ],
    [
-    "showcase/credit-risk-analytics-ml-scoring/dashboard/dashboard_page_04.png?v=kpi561",
+    "showcase/credit-risk-analytics-ml-scoring/dashboard/dashboard_page_04.png?v=area574",
     "Lịch sử tín dụng",
     "Credit history"
    ],
    [
-    "showcase/credit-risk-analytics-ml-scoring/dashboard/dashboard_page_05.png?v=kpi561",
+    "showcase/credit-risk-analytics-ml-scoring/dashboard/dashboard_page_05.png?v=area574",
     "Thanh toán",
     "Payment behavior"
    ],
    [
-    "showcase/credit-risk-analytics-ml-scoring/dashboard/dashboard_page_06.png?v=kpi561",
+    "showcase/credit-risk-analytics-ml-scoring/dashboard/dashboard_page_06.png?v=area574",
     "Ưu tiên rà soát",
     "Review priorities"
    ]
@@ -705,47 +705,47 @@ const reports = {
   "Credit Policy Lab",
   [
    [
-    "showcase/risk-system-rule-implementation/powerbi/01.png?v=kpi561",
+    "showcase/risk-system-rule-implementation/powerbi/01.png?v=area574",
     "Tổng quan",
     "Overview"
    ],
    [
-    "showcase/risk-system-rule-implementation/powerbi/02.png?v=kpi561",
+    "showcase/risk-system-rule-implementation/powerbi/02.png?v=area574",
     "Phân luồng",
     "Routing"
    ],
    [
-    "showcase/risk-system-rule-implementation/powerbi/03.png?v=kpi561",
+    "showcase/risk-system-rule-implementation/powerbi/03.png?v=area574",
     "Mô phỏng",
     "Simulation"
    ],
    [
-    "showcase/risk-system-rule-implementation/powerbi/04.png?v=kpi561",
+    "showcase/risk-system-rule-implementation/powerbi/04.png?v=area574",
     "Rủi ro",
     "Risk"
    ],
    [
-    "showcase/risk-system-rule-implementation/powerbi/05.png?v=kpi561",
+    "showcase/risk-system-rule-implementation/powerbi/05.png?v=area574",
     "Phân khúc",
     "Segments"
    ],
    [
-    "showcase/risk-system-rule-implementation/powerbi/06.png?v=kpi561",
+    "showcase/risk-system-rule-implementation/powerbi/06.png?v=area574",
     "Tài chính",
     "Economics"
    ],
    [
-    "showcase/risk-system-rule-implementation/powerbi/07.png?v=kpi561",
+    "showcase/risk-system-rule-implementation/powerbi/07.png?v=area574",
     "Vận hành",
     "Operations"
    ],
    [
-    "showcase/risk-system-rule-implementation/powerbi/08.png?v=kpi561",
+    "showcase/risk-system-rule-implementation/powerbi/08.png?v=area574",
     "Quản trị",
     "Governance"
    ],
    [
-    "showcase/risk-system-rule-implementation/powerbi/09.png?v=kpi561",
+    "showcase/risk-system-rule-implementation/powerbi/09.png?v=area574",
     "Chi tiết",
     "Detail"
    ]
@@ -845,27 +845,27 @@ const reports = {
   "Basel III · Capital Planning",
   [
    [
-    "powerbi/capital/01.png?v=kpi561",
+    "powerbi/capital/01.png?v=area574",
     "Ngân hàng",
     "Ngân hàng"
    ],
    [
-    "powerbi/capital/02.png?v=kpi561",
+    "powerbi/capital/02.png?v=area574",
     "Cơ cấu",
     "Cơ cấu RWA"
    ],
    [
-    "powerbi/capital/03.png?v=kpi561",
+    "powerbi/capital/03.png?v=area574",
     "Cơ sở",
     "Cơ sở"
    ],
    [
-    "powerbi/capital/04.png?v=kpi561",
+    "powerbi/capital/04.png?v=area574",
     "Bất lợi",
     "Bất lợi"
    ],
    [
-    "powerbi/capital/05.png?v=kpi561",
+    "powerbi/capital/05.png?v=area574",
     "Nghiêm trọng",
     "Nghiêm trọng"
    ]
@@ -875,27 +875,27 @@ const reports = {
   "CreditOptima · Limit Strategy",
   [
    [
-    "powerbi/optima/01.png?v=kpi561",
+    "powerbi/optima/01.png?v=area574",
     "Nghiên cứu",
     "Benchmark"
    ],
    [
-    "powerbi/optima/02.png?v=kpi561",
+    "powerbi/optima/02.png?v=area574",
     "Hiệu chuẩn",
     "Calibration"
    ],
    [
-    "powerbi/optima/03.png?v=kpi561",
+    "powerbi/optima/03.png?v=area574",
     "Hạn mức",
     "Commitment limits"
    ],
    [
-    "powerbi/optima/04.png?v=kpi561",
+    "powerbi/optima/04.png?v=area574",
     "Chính sách",
     "Policy comparison"
    ],
    [
-    "powerbi/optima/05.png?v=kpi561",
+    "powerbi/optima/05.png?v=area574",
     "Độ nhạy",
     "Funding sensitivity"
    ]
@@ -905,52 +905,52 @@ const reports = {
   "CreditParam",
   [
    [
-    "powerbi/approved/param/01.png",
+    "powerbi/approved/param/01.png?v=area574",
     "Does recalibration hold up?",
     "Does recalibration hold up?"
    ],
    [
-    "powerbi/approved/param/02.png",
+    "powerbi/approved/param/02.png?v=area574",
     "When the mortgage cycle turned",
     "When the mortgage cycle turned"
    ],
    [
-    "powerbi/approved/param/03.png",
+    "powerbi/approved/param/03.png?v=area574",
     "Ranking versus calibration",
     "Ranking versus calibration"
    ],
    [
-    "powerbi/approved/param/04.png",
+    "powerbi/approved/param/04.png?v=area574",
     "Where the forecast misses",
     "Where the forecast misses"
    ],
    [
-    "powerbi/approved/param/05.png",
+    "powerbi/approved/param/05.png?v=area574",
     "Delinquency migration",
     "Delinquency migration"
    ],
    [
-    "powerbi/approved/param/06.png",
+    "powerbi/approved/param/06.png?v=area574",
     "Mortgage loss under stress",
     "Mortgage loss under stress"
    ],
    [
-    "powerbi/approved/param/07.png",
+    "powerbi/approved/param/07.png?v=area574",
     "How much loss can we observe?",
     "How much loss can we observe?"
    ],
    [
-    "powerbi/approved/param/08.png",
+    "powerbi/approved/param/08.png?v=area574",
     "Lifetime loss by loan size",
     "Lifetime loss by loan size"
    ],
    [
-    "powerbi/approved/param/09.png",
+    "powerbi/approved/param/09.png?v=area574",
     "Collections between snapshots",
     "Collections between snapshots"
    ],
    [
-    "powerbi/approved/param/10.png",
+    "powerbi/approved/param/10.png?v=area574",
     "Remaining term and discounting",
     "Remaining term and discounting"
    ]
@@ -960,42 +960,42 @@ const reports = {
   "Credit Model Assurance Lab",
   [
    [
-    "powerbi/approved/assurance/01.png",
+    "powerbi/approved/assurance/01.png?v=area574",
     "Can ranking conceal a PD shift?",
     "Can ranking conceal a PD shift?"
    ],
    [
-    "powerbi/approved/assurance/02.png",
+    "powerbi/approved/assurance/02.png?v=area574",
     "Review volume at the cutoff",
     "Review volume at the cutoff"
    ],
    [
-    "powerbi/approved/assurance/03.png",
+    "powerbi/approved/assurance/03.png?v=area574",
     "Mortgage calibration over time",
     "Mortgage calibration over time"
    ],
    [
-    "powerbi/approved/assurance/04.png",
+    "powerbi/approved/assurance/04.png?v=area574",
     "Calibration across score bands",
     "Calibration across score bands"
    ],
    [
-    "powerbi/approved/assurance/05.png",
+    "powerbi/approved/assurance/05.png?v=area574",
     "Does the scorecard transfer?",
     "Does the scorecard transfer?"
    ],
    [
-    "powerbi/approved/assurance/06.png",
+    "powerbi/approved/assurance/06.png?v=area574",
     "Risk concentration by PD band",
     "Risk concentration by PD band"
    ],
    [
-    "powerbi/approved/assurance/07.png",
+    "powerbi/approved/assurance/07.png?v=area574",
     "What changed after recalibration?",
     "What changed after recalibration?"
    ],
    [
-    "powerbi/approved/assurance/08.png",
+    "powerbi/approved/assurance/08.png?v=area574",
     "How missing outcomes affect PD",
     "How missing outcomes affect PD"
    ]
@@ -1005,47 +1005,47 @@ const reports = {
   "Basel III & Capital Planning",
   [
    [
-    "basel-iii/capital-01.png?v=kpi561",
+    "basel-iii/capital-01.png?v=area574",
     "Có thể tăng dư nợ 15%?",
     "Can lending grow by 15%?"
    ],
    [
-    "basel-iii/capital-02.png?v=kpi561",
+    "basel-iii/capital-02.png?v=area574",
     "RWA tập trung ở đâu?",
     "Where does credit RWA sit?"
    ],
    [
-    "basel-iii/capital-03.png?v=kpi561",
+    "basel-iii/capital-03.png?v=area574",
     "Yếu tố làm thay đổi RWA",
     "What drove the RWA change?"
    ],
    [
-    "basel-iii/capital-04.png?v=kpi561",
+    "basel-iii/capital-04.png?v=area574",
     "Lộ trình vốn ba năm",
     "Three-year capital path"
    ],
    [
-    "basel-iii/capital-05.png?v=kpi561",
+    "basel-iii/capital-05.png?v=area574",
     "Nợ xấu và vốn giữ lại",
     "How arrears consume capital"
    ],
    [
-    "basel-iii/capital-06.png?v=kpi561",
+    "basel-iii/capital-06.png?v=area574",
     "Giảm tăng trưởng hay tăng vốn?",
     "Growth or fresh equity?"
    ],
    [
-    "basel-iii/capital-07.png?v=kpi561",
+    "basel-iii/capital-07.png?v=area574",
     "Ngưỡng chịu đựng nợ xấu",
     "Reverse stress threshold"
    ],
    [
-    "basel-iii/capital-08.png?v=kpi561",
+    "basel-iii/capital-08.png?v=area574",
     "Giá nhà và nhu cầu vốn",
     "Property shock and funding"
    ],
    [
-    "basel-iii/capital-09.png?v=kpi561",
+    "basel-iii/capital-09.png?v=area574",
     "Đối chiếu công bố ngân hàng",
     "Bank disclosures in context"
    ]
@@ -1055,47 +1055,47 @@ const reports = {
   "CreditOptima",
   [
    [
-    "credit-risk-portfolio/creditoptima/optima-01.png?v=kpi561",
+    "credit-risk-portfolio/creditoptima/optima-01.png?v=area574",
     "Có nên thay chính sách giữ nguyên hạn mức?",
     "Should we replace unchanged limits?"
    ],
    [
-    "credit-risk-portfolio/creditoptima/optima-02.png?v=kpi561",
+    "credit-risk-portfolio/creditoptima/optima-02.png?v=area574",
     "Lãi tăng có bù đủ tổn thất?",
     "Why does the optimizer lose?"
    ],
    [
-    "credit-risk-portfolio/creditoptima/optima-03.png?v=kpi561",
+    "credit-risk-portfolio/creditoptima/optima-03.png?v=area574",
     "Thử nghiệm hạn mức ban đầu",
     "Original limit experiment"
    ],
    [
-    "credit-risk-portfolio/creditoptima/optima-04.png?v=kpi561",
+    "credit-risk-portfolio/creditoptima/optima-04.png?v=area574",
     "Lịch sử thanh toán có ích đến đâu?",
     "Does payment history help?"
    ],
    [
-    "credit-risk-portfolio/creditoptima/optima-05.png?v=kpi561",
+    "credit-risk-portfolio/creditoptima/optima-05.png?v=area574",
     "Nhóm nào có rủi ro cao hơn dự báo?",
     "Where does the score miss?"
    ],
    [
-    "credit-risk-portfolio/creditoptima/optima-06.png?v=kpi561",
+    "credit-risk-portfolio/creditoptima/optima-06.png?v=area574",
     "Ngưỡng 16% chịu được tổn thất đến đâu?",
     "How fragile is the 16% cutoff?"
    ],
    [
-    "credit-risk-portfolio/creditoptima/optima-07.png?v=kpi561",
+    "credit-risk-portfolio/creditoptima/optima-07.png?v=area574",
     "Mẫu đã giải ngân bỏ sót điều gì?",
     "What is missing from booked loans?"
    ],
    [
-    "credit-risk-portfolio/creditoptima/optima-08.png?v=kpi561",
+    "credit-risk-portfolio/creditoptima/optima-08.png?v=area574",
     "Lãi suất cao có bù được rủi ro?",
     "Do higher rates offset credit losses?"
    ],
    [
-    "credit-risk-portfolio/creditoptima/optima-09.png?v=kpi561",
+    "credit-risk-portfolio/creditoptima/optima-09.png?v=area574",
     "Khách hàng phản hồi hay bên cho vay chấp nhận?",
     "Who accepted the offer?"
    ]
@@ -1210,6 +1210,31 @@ const reports = {
     "Delivery risk"
    ]
   ]
+ ],
+ "atlas-fhfa": [
+  "CreditAtlas · FHFA",
+  [
+   [
+    "powerbi/approved/atlas/01.png",
+    "Giá nhà Mỹ còn tăng nhanh đến đâu?",
+    "US housing cycle"
+   ],
+   [
+    "powerbi/approved/atlas/02.png",
+    "Vùng nào tăng nhanh hơn toàn quốc?",
+    "Nine Census divisions"
+   ],
+   [
+    "powerbi/approved/atlas/03.png",
+    "Khoảng cách giữa các vùng thay đổi ra sao?",
+    "Regional dispersion"
+   ],
+   [
+    "powerbi/approved/atlas/04.png",
+    "Tốc độ hiện tại so với đỉnh năm năm",
+    "Five-year growth"
+   ]
+  ]
  ]
 }
 const findings = {
@@ -1276,10 +1301,10 @@ const findings = {
   "PR-AUC tháng 6 đạt 0,1264 rồi giảm còn 0,0683 vào tháng 7. Số ca cùng giảm từ 215 xuống 156 trên lượng giao dịch tương tự."
  ],
  "atlas": [
-  "Quý II/2026, chỉ số đạt 719,87 điểm. Giá nhà tăng 3,03% so với cùng kỳ và tăng 7,67 điểm trong quý.",
-  "Mid-Atlantic tăng 5,10% so với cùng kỳ, trong khi Pacific chỉ tăng 1,24%. Cần tách giả định giá theo vùng.",
-  "Quý gần nhất có 5 vùng vượt Mỹ. Chênh lệch giữa vùng nhanh nhất và chậm nhất là 3.86 điểm %.",
-  "Đọc tốc độ hiện nay cùng CAGR. Tốc độ giảm so với đỉnh chưa đồng nghĩa với giá nhà giảm."
+  "HPI toàn quốc đạt 719,87 trong quý II/2026, tăng 3,03% so với cùng kỳ. Mức tăng so với quý I là 7,67 điểm.",
+  "Mid-Atlantic tăng 5,10% so với cùng kỳ, cao hơn cả nước khoảng 2,07 điểm phần trăm. South Atlantic chỉ tăng 2,49%.",
+  "Pacific tăng 1,24% so với cùng kỳ, thấp nhất trong chín vùng. West North Central vượt mức toàn quốc với 3,36%.",
+  "Có 649 ngày đáo hạn ứng viên nhưng chưa có ngày nào đạt chuẩn quan sát gốc. Lãi suất toàn phần còn thiếu ở cả 1.906 dòng."
  ],
  "hmc": [
   "Năm 2025 lãi gộp tăng lên 142,8 tỷ đồng. Chi phí bán hàng và quản lý cộng lại đã chiếm 110,8 tỷ đồng.",
@@ -1604,6 +1629,12 @@ const findings = {
  ],
  "delta": [
   "Quý III/2026, Policy dự báo thấp hơn thực tế 1.639 triệu USD. Kiểm tra sai lệch trước khi thay mô hình."
+ ],
+ "atlas-fhfa": [
+  "Quý II/2026, chỉ số đạt 719,87 điểm. Giá nhà tăng 3,03% so với cùng kỳ và tăng 7,67 điểm trong quý.",
+  "Mid-Atlantic tăng 5,10% so với cùng kỳ, trong khi Pacific chỉ tăng 1,24%. Cần tách giả định giá theo vùng.",
+  "Quý gần nhất có 5 vùng vượt Mỹ. Chênh lệch giữa vùng nhanh nhất và chậm nhất là 3.86 điểm %.",
+  "Đọc tốc độ hiện nay cùng CAGR. Tốc độ giảm so với đỉnh chưa đồng nghĩa với giá nhà giảm."
  ]
 }
 const alias = {
