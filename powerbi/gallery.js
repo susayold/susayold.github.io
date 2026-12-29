@@ -115,52 +115,52 @@ const reports = {
   "IFRS 9 · ECL & Stress Testing",
   [
    [
-    "powerbi/ecl/01.png?v=frame574",
+    "powerbi/ecl/01.png?v=canvas155",
     "Danh mục",
     "Credit grades"
    ],
    [
-    "powerbi/ecl/02.png?v=frame574",
+    "powerbi/ecl/02.png?v=canvas155",
     "Kịch bản",
     "Scenario weights"
    ],
    [
-    "powerbi/ecl/03.png?v=frame574",
+    "powerbi/ecl/03.png?v=canvas155",
     "Phân tầng",
     "Staging"
    ],
    [
-    "powerbi/ecl/04.png?v=frame574",
+    "powerbi/ecl/04.png?v=canvas155",
     "Kỳ hạn",
     "Loan term"
    ],
    [
-    "powerbi/ecl/05.png?v=frame574",
+    "powerbi/ecl/05.png?v=canvas155",
     "Năm vay",
     "Origination year"
    ],
    [
-    "powerbi/ecl/06.png?v=frame574",
+    "powerbi/ecl/06.png?v=canvas155",
     "DTI",
     "Debt to income"
    ],
    [
-    "powerbi/ecl/07.png?v=frame574",
+    "powerbi/ecl/07.png?v=canvas155",
     "Điểm",
     "Score bands"
    ],
    [
-    "powerbi/ecl/08.png?v=frame574",
+    "powerbi/ecl/08.png?v=canvas155",
     "Biến động",
     "Loss attribution"
    ],
    [
-    "powerbi/ecl/09.png?v=frame574",
+    "powerbi/ecl/09.png?v=canvas155",
     "Độ nhạy",
     "Sensitivity"
    ],
    [
-    "powerbi/ecl/10.png?v=frame574",
+    "powerbi/ecl/10.png?v=canvas155",
     "Giám sát",
     "Monitoring"
    ]
@@ -170,42 +170,42 @@ const reports = {
   "Credit Risk Decision Engine",
   [
    [
-    "powerbi/score/01.png?v=frame574",
+    "powerbi/score/01.png?v=canvas155",
     "Hồ sơ",
     "Credit grades"
    ],
    [
-    "powerbi/score/02.png?v=frame574",
+    "powerbi/score/02.png?v=canvas155",
     "Tổn thất",
     "Loss economics"
    ],
    [
-    "powerbi/score/03.png?v=frame574",
+    "powerbi/score/03.png?v=canvas155",
     "Ngưỡng duyệt",
     "Approval cutoffs"
    ],
    [
-    "powerbi/score/04.png?v=frame574",
+    "powerbi/score/04.png?v=canvas155",
     "Mô hình",
     "Model comparison"
    ],
    [
-    "powerbi/score/05.png?v=frame574",
+    "powerbi/score/05.png?v=canvas155",
     "Hiệu chuẩn",
     "Calibration"
    ],
    [
-    "powerbi/score/06.png?v=frame574",
+    "powerbi/score/06.png?v=canvas155",
     "Theo năm",
     "Annual cohorts"
    ],
    [
-    "powerbi/score/07.png?v=frame574",
+    "powerbi/score/07.png?v=canvas155",
     "Kịch bản",
     "Scenarios"
    ],
    [
-    "powerbi/score/08.png?v=frame574",
+    "powerbi/score/08.png?v=canvas155",
     "Định giá",
     "Pricing"
    ]
@@ -215,42 +215,42 @@ const reports = {
   "CreditRisk Nexus",
   [
    [
-    "powerbi/nexus/01.png?v=frame574",
+    "powerbi/nexus/01.png?v=canvas155",
     "Thị trường",
     "Market overview"
    ],
    [
-    "powerbi/nexus/02.png?v=frame574",
+    "powerbi/nexus/02.png?v=canvas155",
     "Biến động",
     "Quarterly movement"
    ],
    [
-    "powerbi/nexus/03.png?v=frame574",
+    "powerbi/nexus/03.png?v=canvas155",
     "Ngân hàng",
     "Banks"
    ],
    [
-    "powerbi/nexus/04.png?v=frame574",
+    "powerbi/nexus/04.png?v=canvas155",
     "Độ phủ",
     "Coverage"
    ],
    [
-    "powerbi/nexus/05.png?v=frame574",
+    "powerbi/nexus/05.png?v=canvas155",
     "Dịch chuyển",
     "Drift"
    ],
    [
-    "powerbi/nexus/06.png?v=frame574",
+    "powerbi/nexus/06.png?v=canvas155",
     "Nhóm PSI",
     "PSI bands"
    ],
    [
-    "powerbi/nexus/07.png?v=frame574",
+    "powerbi/nexus/07.png?v=canvas155",
     "Xếp hạng",
     "Ranking"
    ],
    [
-    "powerbi/nexus/08.png?v=frame574",
+    "powerbi/nexus/08.png?v=canvas155",
     "Dự báo",
     "Forecasts"
    ]
@@ -260,42 +260,42 @@ const reports = {
   "CreditScope · Financial Statements",
   [
    [
-    "powerbi/creditscope/01.png?v=frame574",
+    "powerbi/creditscope/01.png?v=canvas155",
     "Tổng quan",
     "Overview"
    ],
    [
-    "powerbi/creditscope/02.png?v=frame574",
+    "powerbi/creditscope/02.png?v=canvas155",
     "Sinh lời",
     "Profitability"
    ],
    [
-    "powerbi/creditscope/03.png?v=frame574",
+    "powerbi/creditscope/03.png?v=canvas155",
     "Tài sản",
     "Assets"
    ],
    [
-    "powerbi/creditscope/04.png?v=frame574",
+    "powerbi/creditscope/04.png?v=canvas155",
     "Thanh khoản",
     "Liquidity"
    ],
    [
-    "powerbi/creditscope/05.png?v=frame574",
+    "powerbi/creditscope/05.png?v=canvas155",
     "Vốn lưu động",
     "Working capital"
    ],
    [
-    "powerbi/creditscope/06.png?v=frame574",
+    "powerbi/creditscope/06.png?v=canvas155",
     "Nợ vay",
     "Borrowings"
    ],
    [
-    "powerbi/creditscope/07.png?v=frame574",
+    "powerbi/creditscope/07.png?v=canvas155",
     "Dòng tiền",
     "Cash flow"
    ],
    [
-    "powerbi/creditscope/08.png?v=frame574",
+    "powerbi/creditscope/08.png?v=canvas155",
     "Hiệu suất",
     "Efficiency"
    ]
@@ -305,27 +305,27 @@ const reports = {
   "Credit Risk Strategy Lab",
   [
    [
-    "powerbi/strategy-lab/01.png?v=frame574",
+    "powerbi/strategy-lab/01.png?v=canvas155",
     "Danh mục",
     "Portfolio"
    ],
    [
-    "powerbi/strategy-lab/02.png?v=frame574",
+    "powerbi/strategy-lab/02.png?v=canvas155",
     "Tích lũy",
     "Cumulative incidence"
    ],
    [
-    "powerbi/strategy-lab/03.png?v=frame574",
+    "powerbi/strategy-lab/03.png?v=canvas155",
     "Relief",
     "Relief"
    ],
    [
-    "powerbi/strategy-lab/04.png?v=frame574",
+    "powerbi/strategy-lab/04.png?v=canvas155",
     "Ngoài Relief",
     "Non-relief"
    ],
    [
-    "powerbi/strategy-lab/05.png?v=frame574",
+    "powerbi/strategy-lab/05.png?v=canvas155",
     "Điểm FICO",
     "FICO mix"
    ]
@@ -335,42 +335,42 @@ const reports = {
   "SME Merchant Scoring",
   [
    [
-    "labs/merchant/powerbi-preview/01-Sector.png?v=frame574",
+    "labs/merchant/powerbi-preview/01-Sector.png?v=canvas155",
     "Ngành",
     "Ngành"
    ],
    [
-    "labs/merchant/powerbi-preview/02-City.png?v=frame574",
+    "labs/merchant/powerbi-preview/02-City.png?v=canvas155",
     "Địa bàn",
     "Địa bàn"
    ],
    [
-    "labs/merchant/powerbi-preview/03-Health.png?v=frame574",
+    "labs/merchant/powerbi-preview/03-Health.png?v=canvas155",
     "Sức khỏe",
     "Sức khỏe"
    ],
    [
-    "labs/merchant/powerbi-preview/04-Flow.png?v=frame574",
+    "labs/merchant/powerbi-preview/04-Flow.png?v=canvas155",
     "Dòng tiền",
     "Dòng tiền"
    ],
    [
-    "labs/merchant/powerbi-preview/05-Peers.png?v=frame574",
+    "labs/merchant/powerbi-preview/05-Peers.png?v=canvas155",
     "So sánh",
     "So sánh"
    ],
    [
-    "labs/merchant/powerbi-preview/06-Stress.png?v=frame574",
+    "labs/merchant/powerbi-preview/06-Stress.png?v=canvas155",
     "Sức chịu đựng",
     "Sức chịu đựng"
    ],
    [
-    "labs/merchant/powerbi-preview/07-Models.png?v=frame574",
+    "labs/merchant/powerbi-preview/07-Models.png?v=canvas155",
     "Mô hình",
     "Mô hình"
    ],
    [
-    "labs/merchant/powerbi-preview/08-Calibration.png?v=frame574",
+    "labs/merchant/powerbi-preview/08-Calibration.png?v=canvas155",
     "Hiệu chuẩn",
     "Hiệu chuẩn"
    ]
@@ -380,42 +380,42 @@ const reports = {
   "Financial Fraud Risk Analytics",
   [
    [
-    "powerbi/fraud/01.png?v=frame574",
+    "powerbi/fraud/01.png?v=canvas155",
     "Danh mục",
     "Portfolio"
    ],
    [
-    "powerbi/fraud/02.png?v=frame574",
+    "powerbi/fraud/02.png?v=canvas155",
     "Kênh",
     "Channels"
    ],
    [
-    "powerbi/fraud/03.png?v=frame574",
+    "powerbi/fraud/03.png?v=canvas155",
     "Giá trị",
     "Amount bands"
    ],
    [
-    "powerbi/fraud/04.png?v=frame574",
+    "powerbi/fraud/04.png?v=canvas155",
     "Ngành hàng",
     "Merchant categories"
    ],
    [
-    "powerbi/fraud/05.png?v=frame574",
+    "powerbi/fraud/05.png?v=canvas155",
     "Mô hình",
     "Models"
    ],
    [
-    "powerbi/fraud/06.png?v=frame574",
+    "powerbi/fraud/06.png?v=canvas155",
     "Top K",
     "Top K"
    ],
    [
-    "powerbi/fraud/07.png?v=frame574",
+    "powerbi/fraud/07.png?v=canvas155",
     "Quyết định",
     "Review decisions"
    ],
    [
-    "powerbi/fraud/08.png?v=frame574",
+    "powerbi/fraud/08.png?v=canvas155",
     "Giám sát",
     "Monitoring"
    ]
@@ -425,22 +425,22 @@ const reports = {
   "CreditAtlas · FHFA & SEC",
   [
    [
-    "powerbi/atlas/01.png?v=frame574",
+    "powerbi/atlas/01.png?v=canvas155",
     "Hoa Kỳ",
     "National index"
    ],
    [
-    "powerbi/atlas/02.png?v=frame574",
+    "powerbi/atlas/02.png?v=canvas155",
     "Đông",
     "Eastern divisions"
    ],
    [
-    "powerbi/atlas/03.png?v=frame574",
+    "powerbi/atlas/03.png?v=canvas155",
     "Tây",
     "Western divisions"
    ],
    [
-    "powerbi/atlas/04.png?v=frame574",
+    "powerbi/atlas/04.png?v=canvas155",
     "SEC",
     "SEC"
    ]
@@ -450,27 +450,27 @@ const reports = {
   "HMC · Working Capital",
   [
    [
-    "powerbi/hmc/01.png?v=frame574",
+    "powerbi/hmc/01.png?v=canvas155",
     "Kết quả",
     "Kết quả năm"
    ],
    [
-    "powerbi/hmc/02.png?v=frame574",
+    "powerbi/hmc/02.png?v=canvas155",
     "Chín tháng",
     "Chín tháng"
    ],
    [
-    "powerbi/hmc/03.png?v=frame574",
+    "powerbi/hmc/03.png?v=canvas155",
     "Chu kỳ",
     "Chu kỳ vốn"
    ],
    [
-    "powerbi/hmc/04.png?v=frame574",
+    "powerbi/hmc/04.png?v=canvas155",
     "Thanh khoản",
     "Thanh khoản"
    ],
    [
-    "powerbi/hmc/05.png?v=frame574",
+    "powerbi/hmc/05.png?v=canvas155",
     "Kịch bản",
     "Kịch bản"
    ]
@@ -480,27 +480,27 @@ const reports = {
   "Vietnam Mortgage Monitoring",
   [
    [
-    "powerbi/vn-mortgage/01.png?v=frame574",
+    "powerbi/vn-mortgage/01.png?v=canvas155",
     "Dư nợ",
     "Dư nợ"
    ],
    [
-    "powerbi/vn-mortgage/02.png?v=frame574",
+    "powerbi/vn-mortgage/02.png?v=canvas155",
     "Quá hạn",
     "Quá hạn"
    ],
    [
-    "powerbi/vn-mortgage/03.png?v=frame574",
+    "powerbi/vn-mortgage/03.png?v=canvas155",
     "Chi nhánh",
     "Chi nhánh"
    ],
    [
-    "powerbi/vn-mortgage/04.png?v=frame574",
+    "powerbi/vn-mortgage/04.png?v=canvas155",
     "Đối tác",
     "Đối tác"
    ],
    [
-    "powerbi/vn-mortgage/05.png?v=frame574",
+    "powerbi/vn-mortgage/05.png?v=canvas155",
     "Dịch chuyển",
     "Dịch chuyển"
    ]
@@ -510,32 +510,32 @@ const reports = {
   "Vietnam Bank Asset Quality",
   [
    [
-    "powerbi/vn-asset-quality/01.png?v=frame574",
+    "powerbi/vn-asset-quality/01.png?v=canvas155",
     "Nợ A–O",
     "Nợ A–O"
    ],
    [
-    "powerbi/vn-asset-quality/02.png?v=frame574",
+    "powerbi/vn-asset-quality/02.png?v=canvas155",
     "DP A–O",
     "Dự phòng A–O"
    ],
    [
-    "powerbi/vn-asset-quality/03.png?v=frame574",
+    "powerbi/vn-asset-quality/03.png?v=canvas155",
     "Đổi A–O",
     "Biến động A–O"
    ],
    [
-    "powerbi/vn-asset-quality/04.png?v=frame574",
+    "powerbi/vn-asset-quality/04.png?v=canvas155",
     "Nợ S–V",
     "Nợ S–V"
    ],
    [
-    "powerbi/vn-asset-quality/05.png?v=frame574",
+    "powerbi/vn-asset-quality/05.png?v=canvas155",
     "DP S–V",
     "Dự phòng S–V"
    ],
    [
-    "powerbi/vn-asset-quality/06.png?v=frame574",
+    "powerbi/vn-asset-quality/06.png?v=canvas155",
     "Đổi S–V",
     "Biến động S–V"
    ]
@@ -545,32 +545,32 @@ const reports = {
   "Credit Portfolio & Recovery",
   [
    [
-    "powerbi/review/01.png?v=frame574",
+    "powerbi/review/01.png?v=canvas155",
     "Kịch bản",
     "Mortgage scenarios"
    ],
    [
-    "powerbi/review/02.png?v=frame574",
+    "powerbi/review/02.png?v=canvas155",
     "Theo lứa",
     "Cohorts"
    ],
    [
-    "powerbi/review/03.png?v=frame574",
+    "powerbi/review/03.png?v=canvas155",
     "Hiệu chỉnh",
     "Recalibration"
    ],
    [
-    "powerbi/review/04.png?v=frame574",
+    "powerbi/review/04.png?v=canvas155",
     "Hành vi",
     "Behavioral risk"
    ],
    [
-    "powerbi/review/05.png?v=frame574",
+    "powerbi/review/05.png?v=canvas155",
     "Thu hồi",
     "Recoveries"
    ],
    [
-    "powerbi/review/06.png?v=frame574",
+    "powerbi/review/06.png?v=canvas155",
     "Đề nghị",
     "Offer response"
    ]
@@ -580,27 +580,27 @@ const reports = {
   "Underwriting & Lending Decisions",
   [
    [
-    "powerbi/underwriting/01.png?v=frame574",
+    "powerbi/underwriting/01.png?v=canvas155",
     "Doanh nghiệp",
     "Debt service"
    ],
    [
-    "powerbi/underwriting/02.png?v=frame574",
+    "powerbi/underwriting/02.png?v=canvas155",
     "Bảo đảm",
     "Collateral"
    ],
    [
-    "powerbi/underwriting/03.png?v=frame574",
+    "powerbi/underwriting/03.png?v=canvas155",
     "Tổn thất",
     "Loss budget"
    ],
    [
-    "powerbi/underwriting/04.png?v=frame574",
+    "powerbi/underwriting/04.png?v=canvas155",
     "Chọn mẫu",
     "Selection bias"
    ],
    [
-    "powerbi/underwriting/05.png?v=frame574",
+    "powerbi/underwriting/05.png?v=canvas155",
     "Kiểm định",
     "Validation"
    ]
@@ -625,42 +625,42 @@ const reports = {
   "Credit Portfolio Monitoring",
   [
    [
-    "showcase/credit-portfolio-monitoring/powerbi/report-01.png?v=frame574",
+    "showcase/credit-portfolio-monitoring/powerbi/report-01.png?v=canvas155",
     "Tổng quan",
     "Overview"
    ],
    [
-    "showcase/credit-portfolio-monitoring/powerbi/report-02.png?v=frame574",
+    "showcase/credit-portfolio-monitoring/powerbi/report-02.png?v=canvas155",
     "Dịch chuyển mô hình",
     "Model drift"
    ],
    [
-    "showcase/credit-portfolio-monitoring/powerbi/report-03.png?v=frame574",
+    "showcase/credit-portfolio-monitoring/powerbi/report-03.png?v=canvas155",
     "Chuyển nhóm",
     "Migration"
    ],
    [
-    "showcase/credit-portfolio-monitoring/powerbi/report-04.png?v=frame574",
+    "showcase/credit-portfolio-monitoring/powerbi/report-04.png?v=canvas155",
     "Lứa vay",
     "Vintage"
    ],
    [
-    "showcase/credit-portfolio-monitoring/powerbi/report-05.png?v=frame574",
+    "showcase/credit-portfolio-monitoring/powerbi/report-05.png?v=canvas155",
     "Chính sách",
     "Credit policy"
    ],
    [
-    "showcase/credit-portfolio-monitoring/powerbi/report-06.png?v=frame574",
+    "showcase/credit-portfolio-monitoring/powerbi/report-06.png?v=canvas155",
     "ECL",
     "ECL"
    ],
    [
-    "showcase/credit-portfolio-monitoring/powerbi/report-07.png?v=frame574",
+    "showcase/credit-portfolio-monitoring/powerbi/report-07.png?v=canvas155",
     "Ngân hàng & SME",
     "Banks & SME"
    ],
    [
-    "showcase/credit-portfolio-monitoring/powerbi/report-08.png?v=frame574",
+    "showcase/credit-portfolio-monitoring/powerbi/report-08.png?v=canvas155",
     "Cảnh báo",
     "Early warning"
    ]
@@ -670,32 +670,32 @@ const reports = {
   "Credit Risk & ML Scoring",
   [
    [
-    "showcase/credit-risk-analytics-ml-scoring/dashboard/dashboard_page_01.png?v=frame574",
+    "showcase/credit-risk-analytics-ml-scoring/dashboard/dashboard_page_01.png?v=canvas155",
     "Danh mục",
     "Portfolio"
    ],
    [
-    "showcase/credit-risk-analytics-ml-scoring/dashboard/dashboard_page_02.png?v=frame574",
+    "showcase/credit-risk-analytics-ml-scoring/dashboard/dashboard_page_02.png?v=canvas155",
     "Khách hàng",
     "Customer profile"
    ],
    [
-    "showcase/credit-risk-analytics-ml-scoring/dashboard/dashboard_page_03.png?v=frame574",
+    "showcase/credit-risk-analytics-ml-scoring/dashboard/dashboard_page_03.png?v=canvas155",
     "Khả năng trả nợ",
     "Affordability"
    ],
    [
-    "showcase/credit-risk-analytics-ml-scoring/dashboard/dashboard_page_04.png?v=frame574",
+    "showcase/credit-risk-analytics-ml-scoring/dashboard/dashboard_page_04.png?v=canvas155",
     "Lịch sử tín dụng",
     "Credit history"
    ],
    [
-    "showcase/credit-risk-analytics-ml-scoring/dashboard/dashboard_page_05.png?v=frame574",
+    "showcase/credit-risk-analytics-ml-scoring/dashboard/dashboard_page_05.png?v=canvas155",
     "Thanh toán",
     "Payment behavior"
    ],
    [
-    "showcase/credit-risk-analytics-ml-scoring/dashboard/dashboard_page_06.png?v=frame574",
+    "showcase/credit-risk-analytics-ml-scoring/dashboard/dashboard_page_06.png?v=canvas155",
     "Ưu tiên rà soát",
     "Review priorities"
    ]
@@ -705,47 +705,47 @@ const reports = {
   "Credit Policy Lab",
   [
    [
-    "showcase/risk-system-rule-implementation/powerbi/01.png?v=frame574",
+    "showcase/risk-system-rule-implementation/powerbi/01.png?v=canvas155",
     "Tổng quan",
     "Overview"
    ],
    [
-    "showcase/risk-system-rule-implementation/powerbi/02.png?v=frame574",
+    "showcase/risk-system-rule-implementation/powerbi/02.png?v=canvas155",
     "Phân luồng",
     "Routing"
    ],
    [
-    "showcase/risk-system-rule-implementation/powerbi/03.png?v=frame574",
+    "showcase/risk-system-rule-implementation/powerbi/03.png?v=canvas155",
     "Mô phỏng",
     "Simulation"
    ],
    [
-    "showcase/risk-system-rule-implementation/powerbi/04.png?v=frame574",
+    "showcase/risk-system-rule-implementation/powerbi/04.png?v=canvas155",
     "Rủi ro",
     "Risk"
    ],
    [
-    "showcase/risk-system-rule-implementation/powerbi/05.png?v=frame574",
+    "showcase/risk-system-rule-implementation/powerbi/05.png?v=canvas155",
     "Phân khúc",
     "Segments"
    ],
    [
-    "showcase/risk-system-rule-implementation/powerbi/06.png?v=frame574",
+    "showcase/risk-system-rule-implementation/powerbi/06.png?v=canvas155",
     "Tài chính",
     "Economics"
    ],
    [
-    "showcase/risk-system-rule-implementation/powerbi/07.png?v=frame574",
+    "showcase/risk-system-rule-implementation/powerbi/07.png?v=canvas155",
     "Vận hành",
     "Operations"
    ],
    [
-    "showcase/risk-system-rule-implementation/powerbi/08.png?v=frame574",
+    "showcase/risk-system-rule-implementation/powerbi/08.png?v=canvas155",
     "Quản trị",
     "Governance"
    ],
    [
-    "showcase/risk-system-rule-implementation/powerbi/09.png?v=frame574",
+    "showcase/risk-system-rule-implementation/powerbi/09.png?v=canvas155",
     "Chi tiết",
     "Detail"
    ]
@@ -845,27 +845,27 @@ const reports = {
   "Basel III · Capital Planning",
   [
    [
-    "powerbi/capital/01.png?v=frame574",
+    "powerbi/capital/01.png?v=canvas155",
     "Ngân hàng",
     "Ngân hàng"
    ],
    [
-    "powerbi/capital/02.png?v=frame574",
+    "powerbi/capital/02.png?v=canvas155",
     "Cơ cấu",
     "Cơ cấu RWA"
    ],
    [
-    "powerbi/capital/03.png?v=frame574",
+    "powerbi/capital/03.png?v=canvas155",
     "Cơ sở",
     "Cơ sở"
    ],
    [
-    "powerbi/capital/04.png?v=frame574",
+    "powerbi/capital/04.png?v=canvas155",
     "Bất lợi",
     "Bất lợi"
    ],
    [
-    "powerbi/capital/05.png?v=frame574",
+    "powerbi/capital/05.png?v=canvas155",
     "Nghiêm trọng",
     "Nghiêm trọng"
    ]
@@ -875,27 +875,27 @@ const reports = {
   "CreditOptima · Limit Strategy",
   [
    [
-    "powerbi/optima/01.png?v=frame574",
+    "powerbi/optima/01.png?v=canvas155",
     "Nghiên cứu",
     "Benchmark"
    ],
    [
-    "powerbi/optima/02.png?v=frame574",
+    "powerbi/optima/02.png?v=canvas155",
     "Hiệu chuẩn",
     "Calibration"
    ],
    [
-    "powerbi/optima/03.png?v=frame574",
+    "powerbi/optima/03.png?v=canvas155",
     "Hạn mức",
     "Commitment limits"
    ],
    [
-    "powerbi/optima/04.png?v=frame574",
+    "powerbi/optima/04.png?v=canvas155",
     "Chính sách",
     "Policy comparison"
    ],
    [
-    "powerbi/optima/05.png?v=frame574",
+    "powerbi/optima/05.png?v=canvas155",
     "Độ nhạy",
     "Funding sensitivity"
    ]
@@ -905,52 +905,52 @@ const reports = {
   "CreditParam",
   [
    [
-    "powerbi/approved/param/01.png?v=frame574",
+    "powerbi/approved/param/01.png?v=canvas155",
     "Does recalibration hold up?",
     "Does recalibration hold up?"
    ],
    [
-    "powerbi/approved/param/02.png?v=frame574",
+    "powerbi/approved/param/02.png?v=canvas155",
     "When the mortgage cycle turned",
     "When the mortgage cycle turned"
    ],
    [
-    "powerbi/approved/param/03.png?v=frame574",
+    "powerbi/approved/param/03.png?v=canvas155",
     "Ranking versus calibration",
     "Ranking versus calibration"
    ],
    [
-    "powerbi/approved/param/04.png?v=frame574",
+    "powerbi/approved/param/04.png?v=canvas155",
     "Where the forecast misses",
     "Where the forecast misses"
    ],
    [
-    "powerbi/approved/param/05.png?v=frame574",
+    "powerbi/approved/param/05.png?v=canvas155",
     "Delinquency migration",
     "Delinquency migration"
    ],
    [
-    "powerbi/approved/param/06.png?v=frame574",
+    "powerbi/approved/param/06.png?v=canvas155",
     "Mortgage loss under stress",
     "Mortgage loss under stress"
    ],
    [
-    "powerbi/approved/param/07.png?v=frame574",
+    "powerbi/approved/param/07.png?v=canvas155",
     "How much loss can we observe?",
     "How much loss can we observe?"
    ],
    [
-    "powerbi/approved/param/08.png?v=frame574",
+    "powerbi/approved/param/08.png?v=canvas155",
     "Lifetime loss by loan size",
     "Lifetime loss by loan size"
    ],
    [
-    "powerbi/approved/param/09.png?v=frame574",
+    "powerbi/approved/param/09.png?v=canvas155",
     "Collections between snapshots",
     "Collections between snapshots"
    ],
    [
-    "powerbi/approved/param/10.png?v=frame574",
+    "powerbi/approved/param/10.png?v=canvas155",
     "Remaining term and discounting",
     "Remaining term and discounting"
    ]
@@ -960,42 +960,42 @@ const reports = {
   "Credit Model Assurance Lab",
   [
    [
-    "powerbi/approved/assurance/01.png?v=frame574",
+    "powerbi/approved/assurance/01.png?v=canvas155",
     "Can ranking conceal a PD shift?",
     "Can ranking conceal a PD shift?"
    ],
    [
-    "powerbi/approved/assurance/02.png?v=frame574",
+    "powerbi/approved/assurance/02.png?v=canvas155",
     "Review volume at the cutoff",
     "Review volume at the cutoff"
    ],
    [
-    "powerbi/approved/assurance/03.png?v=frame574",
+    "powerbi/approved/assurance/03.png?v=canvas155",
     "Mortgage calibration over time",
     "Mortgage calibration over time"
    ],
    [
-    "powerbi/approved/assurance/04.png?v=frame574",
+    "powerbi/approved/assurance/04.png?v=canvas155",
     "Calibration across score bands",
     "Calibration across score bands"
    ],
    [
-    "powerbi/approved/assurance/05.png?v=frame574",
+    "powerbi/approved/assurance/05.png?v=canvas155",
     "Does the scorecard transfer?",
     "Does the scorecard transfer?"
    ],
    [
-    "powerbi/approved/assurance/06.png?v=frame574",
+    "powerbi/approved/assurance/06.png?v=canvas155",
     "Risk concentration by PD band",
     "Risk concentration by PD band"
    ],
    [
-    "powerbi/approved/assurance/07.png?v=frame574",
+    "powerbi/approved/assurance/07.png?v=canvas155",
     "What changed after recalibration?",
     "What changed after recalibration?"
    ],
    [
-    "powerbi/approved/assurance/08.png?v=frame574",
+    "powerbi/approved/assurance/08.png?v=canvas155",
     "How missing outcomes affect PD",
     "How missing outcomes affect PD"
    ]
@@ -1005,47 +1005,47 @@ const reports = {
   "Basel III & Capital Planning",
   [
    [
-    "basel-iii/capital-01.png?v=frame574",
+    "basel-iii/capital-01.png?v=canvas155",
     "Có thể tăng dư nợ 15%?",
     "Can lending grow by 15%?"
    ],
    [
-    "basel-iii/capital-02.png?v=frame574",
+    "basel-iii/capital-02.png?v=canvas155",
     "RWA tập trung ở đâu?",
     "Where does credit RWA sit?"
    ],
    [
-    "basel-iii/capital-03.png?v=frame574",
+    "basel-iii/capital-03.png?v=canvas155",
     "Yếu tố làm thay đổi RWA",
     "What drove the RWA change?"
    ],
    [
-    "basel-iii/capital-04.png?v=frame574",
+    "basel-iii/capital-04.png?v=canvas155",
     "Lộ trình vốn ba năm",
     "Three-year capital path"
    ],
    [
-    "basel-iii/capital-05.png?v=frame574",
+    "basel-iii/capital-05.png?v=canvas155",
     "Nợ xấu và vốn giữ lại",
     "How arrears consume capital"
    ],
    [
-    "basel-iii/capital-06.png?v=frame574",
+    "basel-iii/capital-06.png?v=canvas155",
     "Giảm tăng trưởng hay tăng vốn?",
     "Growth or fresh equity?"
    ],
    [
-    "basel-iii/capital-07.png?v=frame574",
+    "basel-iii/capital-07.png?v=canvas155",
     "Ngưỡng chịu đựng nợ xấu",
     "Reverse stress threshold"
    ],
    [
-    "basel-iii/capital-08.png?v=frame574",
+    "basel-iii/capital-08.png?v=canvas155",
     "Giá nhà và nhu cầu vốn",
     "Property shock and funding"
    ],
    [
-    "basel-iii/capital-09.png?v=frame574",
+    "basel-iii/capital-09.png?v=canvas155",
     "Đối chiếu công bố ngân hàng",
     "Bank disclosures in context"
    ]
@@ -1055,47 +1055,47 @@ const reports = {
   "CreditOptima",
   [
    [
-    "credit-risk-portfolio/creditoptima/optima-01.png?v=frame574",
+    "credit-risk-portfolio/creditoptima/optima-01.png?v=canvas155",
     "Có nên thay chính sách giữ nguyên hạn mức?",
     "Should we replace unchanged limits?"
    ],
    [
-    "credit-risk-portfolio/creditoptima/optima-02.png?v=frame574",
+    "credit-risk-portfolio/creditoptima/optima-02.png?v=canvas155",
     "Lãi tăng có bù đủ tổn thất?",
     "Why does the optimizer lose?"
    ],
    [
-    "credit-risk-portfolio/creditoptima/optima-03.png?v=frame574",
+    "credit-risk-portfolio/creditoptima/optima-03.png?v=canvas155",
     "Thử nghiệm hạn mức ban đầu",
     "Original limit experiment"
    ],
    [
-    "credit-risk-portfolio/creditoptima/optima-04.png?v=frame574",
+    "credit-risk-portfolio/creditoptima/optima-04.png?v=canvas155",
     "Lịch sử thanh toán có ích đến đâu?",
     "Does payment history help?"
    ],
    [
-    "credit-risk-portfolio/creditoptima/optima-05.png?v=frame574",
+    "credit-risk-portfolio/creditoptima/optima-05.png?v=canvas155",
     "Nhóm nào có rủi ro cao hơn dự báo?",
     "Where does the score miss?"
    ],
    [
-    "credit-risk-portfolio/creditoptima/optima-06.png?v=frame574",
+    "credit-risk-portfolio/creditoptima/optima-06.png?v=canvas155",
     "Ngưỡng 16% chịu được tổn thất đến đâu?",
     "How fragile is the 16% cutoff?"
    ],
    [
-    "credit-risk-portfolio/creditoptima/optima-07.png?v=frame574",
+    "credit-risk-portfolio/creditoptima/optima-07.png?v=canvas155",
     "Mẫu đã giải ngân bỏ sót điều gì?",
     "What is missing from booked loans?"
    ],
    [
-    "credit-risk-portfolio/creditoptima/optima-08.png?v=frame574",
+    "credit-risk-portfolio/creditoptima/optima-08.png?v=canvas155",
     "Lãi suất cao có bù được rủi ro?",
     "Do higher rates offset credit losses?"
    ],
    [
-    "credit-risk-portfolio/creditoptima/optima-09.png?v=frame574",
+    "credit-risk-portfolio/creditoptima/optima-09.png?v=canvas155",
     "Khách hàng phản hồi hay bên cho vay chấp nhận?",
     "Who accepted the offer?"
    ]
@@ -1243,7 +1243,7 @@ const findings = {
   "Kịch bản bất lợi tăng 58,46 triệu USD so với cơ sở. Kịch bản cực đoan đẩy ECL lên 273,95 triệu USD nhưng có trọng số 0%.",
   "Giai đoạn 2 mô phỏng chiếm 48,30% số khoản và 73,17% ECL. Tỷ lệ ECL trong nhóm này vượt 16%.",
   "Khoản vay 60 tháng chiếm 65,42% ECL. Kịch bản bất lợi làm tổn thất nhóm này tăng từ 71,24 lên 108,47 triệu USD.",
-  "Lứa 2016 có nhiều khoản nhất nhưng lứa 2017 mới có ECL cơ sở cao nhất, 37,11 triệu USD.",
+  "Lứa 2016 có nhiều khoản nhất nhưng lứa 2017 mới có ECL cơ sở cao nhất, 37,11 triệu USD. Lứa có nhiều khoản vay nhất chưa chắc tạo ra tổn thất lớn nhất.",
   "Nhóm DTI từ 40% có tỷ lệ ECL cao nhất, nhưng chỉ đóng góp khoảng 2,8% tổn thất. Nhóm 20–30% đóng góp trên 36%.",
   "Nhóm C chiếm khoảng 32% số khoản nhưng gần một nửa ECL. Nhóm điểm khác với hạng tín dụng A đến E trên trang đầu.",
   "EAD làm ECL tăng 53,91 triệu USD theo thứ tự chuẩn, nhưng chỉ 32,66 triệu khi đảo thứ tự. Không gán tác động duy nhất cho từng yếu tố.",
@@ -1262,7 +1262,7 @@ const findings = {
  ],
  "nexus": [
   "Quý III/2026 có 666 tổ chức với 1.198,7 tỷ USD dư nợ thẻ. Tỷ lệ 90+ hoặc ngừng lãi tăng 3,52 điểm cơ bản so với quý trước.",
-  "Trong mức tăng 3,52 điểm cơ bản của quý III/2026, thay đổi tỷ lệ tại từng ngân hàng đóng góp 3,19 điểm, cơ cấu đóng góp 0,33 điểm.",
+  "Trong mức tăng 3,52 điểm cơ bản của quý III/2026, thay đổi tỷ lệ tại từng ngân hàng đóng góp 3,19 điểm, cơ cấu đóng góp 0,33 điểm. Tỷ lệ xấu tăng chủ yếu do chất lượng tín dụng tại từng ngân hàng, ít do thay đổi tỷ trọng dư nợ.",
   "Capital One đóng góp ròng 3,21 điểm cơ bản. Tỷ lệ 90+ tại ngân hàng này tăng từ 1,94% lên 2,10% trong khi thị phần giảm nhẹ.",
   "Quý II/2026 ghép được 308 trong 309 ngân hàng với báo cáo quý sau. Một ngân hàng chưa có nhãn được loại khỏi kiểm định.",
   "Tại quý III/2026, PSI điểm là 0,1376. Tỷ lệ trễ 30–89 ngày dịch chuyển mạnh nhất trong năm biến đầu vào với PSI 0,1888.",
@@ -1308,7 +1308,7 @@ const findings = {
  ],
  "hmc": [
   "Năm 2025 lãi gộp tăng lên 142,8 tỷ đồng. Chi phí bán hàng và quản lý cộng lại đã chiếm 110,8 tỷ đồng.",
-  "Lãi ròng tăng từ 23,9 lên 38,5 tỷ đồng nhưng dòng tiền kinh doanh giảm hơn 435 tỷ đồng so với cùng kỳ.",
+  "Lãi ròng tăng từ 23,9 lên 38,5 tỷ đồng nhưng dòng tiền kinh doanh giảm hơn 435 tỷ đồng so với cùng kỳ. Lợi nhuận tăng chưa chuyển thành tiền sẵn có để trả nợ.",
   "Từ cuối 2025 đến tháng 9/2026, phải trả giảm 216,8 tỷ đồng trong khi phải thu tăng 164,8 tỷ đồng. Hai thay đổi cùng hút vốn.",
   "Cuối tháng 9/2026, dư vay đã vượt 1.100 tỷ đồng, tương đương 2,64 lần vốn chủ. Tiền gửi có kỳ hạn chưa chắc sẵn sàng để trả nợ.",
   "Kịch bản vận hành bất lợi thiếu 343,4 tỷ đồng. Khi nguồn vốn cũng thu hẹp, mức thiếu tăng thêm 115,1 tỷ đồng."
@@ -1332,7 +1332,7 @@ const findings = {
   "Tháng 3/2026 còn 18 khoản D3 trên 9.557 khoản hoạt động. Tỷ lệ D3 theo dư nợ cao hơn khi đếm theo khoản.",
   "Trong 50.000 khoản ban đầu, 48.066 đủ điều kiện. Sau 24 tháng, xác suất trả trước tích lũy là 10,69%, cao hơn nhiều so với D3.",
   "Ở tháng 24, D3 tích lũy của nhóm Relief đạt 1,32%. Khác biệt với nhóm còn lại có thể phản ánh cách chọn khoản vay.",
-  "Ngoài Relief, D3 tích lũy sau 24 tháng chỉ khoảng 0,14%, trong khi xác suất trả trước lên tới 12,64%.",
+  "Ngoài Relief, D3 tích lũy sau 24 tháng chỉ khoảng 0,14%, trong khi xác suất trả trước lên tới 12,64%. Tất toán trước hạn làm giảm số khoản còn được theo dõi đến tháng 24.",
   "Trong 562 khoản có FICO dưới 620, có 549 khoản Relief. Cần tính đến cơ cấu điểm khi so sánh D3 giữa hai nhóm."
  ],
  "vn-mortgage": [
@@ -1352,7 +1352,7 @@ const findings = {
  ],
  "policy": [
   [
-   "Trên 1.291.521 khoản vay đã đủ thời gian quan sát, hạ ngưỡng PD từ 25% xuống 20% giúp tỷ lệ xấu của nhóm tự duyệt giảm từ 17,64% xuống 14,64%. Đổi lại, lượng hồ sơ cần thẩm định tăng 150,02%, gấp ba mức tăng cho phép. Tôi đề xuất giữ nguyên chính sách trong khi kiểm tra năng lực xử lý.",
+   "Hạ ngưỡng PD từ 25% xuống 20% làm tỷ lệ xấu của nhóm tự duyệt giảm từ 17,64% xuống 14,64%. Trên 1.291.521 khoản đã đủ thời gian quan sát, lượng hồ sơ cần thẩm định tăng 150,02%, gấp ba mức tăng cho phép. Nên giữ chính sách hiện tại và kiểm tra năng lực xử lý.",
    "Across 1,291,521 mature booked loans, lowering the PD cutoff from 25% to 20% brings the auto-approved bad rate down from 17.64% to 14.64%. Review volume rises 150.02%, three times the permitted increase. I would keep the current policy in place while assessing capacity."
   ],
   [
@@ -1384,63 +1384,81 @@ const findings = {
    "BR2 covers PD bands and BR4 covers additional criteria. A case with PD of 18.5% falls within the 20% automatic approval cutoff. With the overlay enabled, a DTI of 38% and FICO of 645 move the case to review."
   ],
   [
-   "Có 93.556 khoản xấu trong 638.936 khoản tự duyệt. Tính bổ sung ngoài ảnh, khoảng tin cậy Wilson 95% là 14,55–14,73%, nằm dưới trần 16%. Tuy nhiên, tỷ lệ xấu ở giai đoạn sau lên tới 17,02%. Tỷ trọng tự duyệt giảm 30,32 điểm phần trăm và lượng thẩm định tăng 150,02%. Cần kiểm định lại theo thời gian trước khi xem xét triển khai.",
-   "There were 93,556 bad outcomes among 638,936 auto approvals. A supplementary calculation gives a 95% Wilson interval of 14.55–14.73%, below the 16% cap. Yet the later period reaches 17.02%. Automatic approval share drops 30.32 percentage points and reviews rise 150.02%. Revalidate over time before reconsidering rollout."
+   "Tỷ lệ xấu năm 2017 đạt 17,02%, vượt trần 16%. Trên 638.936 khoản tự duyệt, tỷ lệ chung là 14,64%. Khoảng 95% từ 2.000 lượt mô phỏng là 14,55–14,73%, nhưng kết quả gộp che khuất mức tăng trong năm 2017.",
+   "The 2017 bad rate reached 17.02%, above the 16% cap. Across 638,936 auto approvals the rate was 14.64%. The 95% interval from 2,000 simulated draws is 14.55–14.73%. The pooled result masks the increase in 2017. Revalidate on a later cohort before rollout."
   ]
  ],
  "monitor": [
   [
-   "Nhóm giải ngân tháng 12/2017 vượt ngưỡng cảnh báo đỏ 3,35 điểm phần trăm Tôi đề xuất tách mức tăng theo hạng rủi ro và mục đích vay, sau đó kiểm tra FICO và tỷ lệ nợ trên thu nhập. Kết quả sẽ cho biết nên điều chỉnh chính sách ở phân khúc nào.",
+   "Nhóm giải ngân tháng 12/2017 vượt ngưỡng cảnh báo đỏ 3,35 điểm phần trăm. Mức vượt ngưỡng tập trung ở một lứa giải ngân. Số liệu toàn danh mục có thể che khuất vấn đề này. Tôi đề xuất tách mức tăng theo hạng rủi ro và mục đích vay, sau đó kiểm tra FICO và tỷ lệ nợ trên thu nhập. Kết quả sẽ cho biết nên điều chỉnh chính sách ở phân khúc nào.",
    "The December 2017 bad rate exceeded the red threshold by 3.35 percentage points I would break down the increase by grade and loan purpose, then check FICO and debt-to-income ratios to identify where a policy change would have the most impact."
   ],
   [
-   "Mô hình phân hạng kém hơn và dự báo rủi ro thấp hơn thực tế Tôi đề xuất Model Risk kiểm tra thay đổi cơ cấu điểm tín dụng, FICO, tỷ lệ nợ trên thu nhập và dữ liệu thiếu. Cần xác định nguyên nhân trước khi quyết định hiệu chỉnh mô hình.",
+   "AUC tháng 12/2017 còn 59,68%. Số ca xấu thực tế gấp 1,16 lần dự báo. Tôi đề xuất Model Risk kiểm tra thay đổi cơ cấu điểm tín dụng, FICO, tỷ lệ nợ trên thu nhập và dữ liệu thiếu. Cần xác định nguyên nhân trước khi quyết định hiệu chỉnh mô hình.",
    "The model ranked borrowers less effectively and underestimated risk I would ask Model Risk to check shifts in score bands, FICO, debt-to-income ratios and missing values before deciding whether to recalibrate."
   ],
   [
-   "93,39% lượt giữ nguyên nhóm, nhưng rủi ro tập trung ở các khoản đã quá hạn Tôi đề xuất kiểm thử phương án liên hệ khách hàng từ nhóm 30–59 ngày và theo dõi tỷ lệ chuyển nhóm ở kỳ sau. Trước khi áp dụng, cần đối chiếu với lịch sử thu hồi nợ thực tế.",
+   "93,39% lượt giữ nguyên nhóm, nhưng rủi ro tập trung ở các khoản đã quá hạn. Tỷ lệ ổn định chung chưa phản ánh đầy đủ khả năng chuyển xấu của nhóm chậm trả. Tôi đề xuất kiểm thử phương án liên hệ khách hàng từ nhóm 30–59 ngày và theo dõi tỷ lệ chuyển nhóm ở kỳ sau. Trước khi áp dụng, cần đối chiếu với lịch sử thu hồi nợ thực tế.",
    "A 93.39% stability rate masks risk in already overdue accounts I would test earlier outreach at 30–59 days past due and track next-period migration. The collections team should validate the simulated transitions against actual servicing records before rollout."
   ],
   [
-   "Tỷ lệ quá hạn toàn danh mục giảm nhẹ trong khi kênh đối tác xấu đi Tôi đề xuất giữ trần dư nợ kênh đối tác, tạm hoãn mở rộng cho vay với tỷ lệ khoản vay trên giá trị tài sản (LTV) vượt 75% và rà soát các khoản vừa chuyển sang nhóm quá hạn từ 90 ngày.",
+   "Tỷ lệ quá hạn toàn danh mục giảm nhẹ trong khi kênh đối tác xấu đi. Nếu chỉ nhìn số chung, ngân hàng có thể mở rộng nhầm kênh đang có dấu hiệu suy giảm. Tôi đề xuất giữ trần dư nợ kênh đối tác, tạm hoãn mở rộng cho vay với tỷ lệ khoản vay trên giá trị tài sản (LTV) vượt 75% và rà soát các khoản vừa chuyển sang nhóm quá hạn từ 90 ngày.",
    "Overall mortgage arrears eased, but the partner channel deteriorated I would keep the partner exposure cap, pause expansion above 75% loan-to-value and review loans that just crossed 90 days past due."
   ],
   [
-   "P1 giảm tỷ lệ hồ sơ xấu trong nhóm duyệt tự động nhưng cần thẩm định thêm 391.570 hồ sơ Tôi đề xuất chạy thử P1 trên phạm vi hẹp. Trước khi mở rộng, cần đo thời gian xử lý, tỷ lệ duyệt sau thẩm định và tổng tổn thất của hai nhóm duyệt tự động và duyệt thủ công.",
+   "P1 giảm tỷ lệ hồ sơ xấu trong nhóm duyệt tự động nhưng cần thẩm định thêm 391.570 hồ sơ. Lượng hồ sơ tăng thêm có thể kéo dài thời gian duyệt và làm tăng chi phí xử lý. Tôi đề xuất chạy thử P1 trên phạm vi hẹp. Trước khi mở rộng, cần đo thời gian xử lý, tỷ lệ duyệt sau thẩm định và tổng tổn thất của hai nhóm duyệt tự động và duyệt thủ công.",
    "P1 lowers the bad rate on automatic approvals but sends 391,570 more cases to review I would pilot P1 on a limited scale and measure turnaround time, approval after review and losses across both approval routes before expanding."
   ],
   [
-   "Giả định về thời hạn tính tổn thất làm ECL tăng 35,62% Tôi đề xuất kiểm chứng dấu hiệu gia tăng đáng kể rủi ro tín dụng của nhóm Stage 2 và đánh giá nhu cầu dự phòng bổ sung. Các con số trên là kết quả phân tích độ nhạy, chưa phải số dự phòng đã hạch toán.",
+   "Giả định về thời hạn tính tổn thất làm ECL tăng 35,62%. Một phần mức tăng đến từ thời hạn đo lường, chưa đủ để kết luận chất lượng khoản vay suy giảm. Tôi đề xuất kiểm chứng dấu hiệu gia tăng đáng kể rủi ro tín dụng của nhóm Stage 2 và đánh giá nhu cầu dự phòng bổ sung. Các con số trên là kết quả phân tích độ nhạy, chưa phải số dự phòng đã hạch toán.",
    "Extending the loss horizon raises estimated ECL by 35.62% I would verify evidence of a significant increase in credit risk for the Stage 2 accounts and assess the need for a buffer. These figures measure sensitivity and do not represent a booked allowance."
   ],
   [
-   "Báo cáo SME đã đủ điều kiện phát hành, khoản vượt hạn mức 5 tỷ đồng vẫn còn Tôi đề xuất phát hành bản dữ liệu đã đối soát và tiếp tục xử lý vi phạm F001. Bộ phận vận hành cần xác minh lần giải ngân ngày 23/11 trước khi đề nghị đóng cảnh báo.",
+   "Báo cáo SME đã đủ điều kiện phát hành, khoản vượt hạn mức 5 tỷ đồng vẫn còn. Đối soát xong báo cáo và xử lý xong vi phạm là hai việc cần theo dõi riêng. Tôi đề xuất phát hành bản dữ liệu đã đối soát và tiếp tục xử lý vi phạm F001. Bộ phận vận hành cần xác minh lần giải ngân ngày 23/11 trước khi đề nghị đóng cảnh báo.",
    "The SME report is ready for release, but a VND 5 billion breach remains I would release the reconciled figures and keep the F001 breach open. Operations should verify the 23 November drawdown before recommending closure."
   ],
   [
-   "Bảy cảnh báo đã có người phụ trách, cả bảy vẫn đang mở Tôi đề xuất Hội đồng Rủi ro yêu cầu từng nhóm trình bằng chứng chậm nhất ngày 15/08/2026. Chỉ đóng cảnh báo khi đáp ứng tiêu chí hoặc có ngoại lệ được phê duyệt theo quy định của từng chỉ số.",
+   "Bảy cảnh báo đã có người phụ trách, cả bảy vẫn đang mở. Phân công người phụ trách chưa chứng minh rủi ro đã được xử lý. Tôi đề xuất Hội đồng Rủi ro yêu cầu từng nhóm trình bằng chứng chậm nhất ngày 15/08/2026. Chỉ đóng cảnh báo khi đáp ứng tiêu chí hoặc có ngoại lệ được phê duyệt theo quy định của từng chỉ số.",
    "Seven alerts have owners and all seven remain open I would ask each owner to bring evidence to the Risk Committee by the 15 August 2026 review deadline. Close each item only when its criteria are met or a permitted exception has been approved."
   ]
  ],
  "ml": [
-  "Baseline risk, portfolio size and the first view of default concentration.",
-  "Borrower demographics and customer composition used for descriptive context.",
-  "Credit size, income and repayment-burden ratios by risk segment.",
-  "Bureau exposure, overdue accounts and prior application outcomes.",
-  "Late payment, underpayment and revolving credit utilization signals.",
-  "Rule-based risk bands translated into review priorities for operations."
+  [
+   "Tỷ lệ vỡ nợ toàn mẫu là 8,07%. Trong nhóm trả chậm trên 30% số kỳ, tỷ lệ này đạt 13,35%, so với 6,80% ở nhóm không trả chậm.",
+   "Baseline risk, portfolio size and the first view of default concentration."
+  ],
+  [
+   "Tỷ lệ vỡ nợ là 11,44% ở nhóm 20–30 tuổi và 4,92% ở nhóm từ 61 tuổi. Đây là khác biệt mô tả trong mẫu, chưa tách ảnh hưởng của thu nhập và lịch sử tín dụng.",
+   "Borrower demographics and customer composition used for descriptive context."
+  ],
+  [
+   "Nhóm vay gấp 2–4 lần thu nhập có tỷ lệ vỡ nợ 8,73%. Tỷ lệ này cao hơn nhóm vay trên 6 lần thu nhập, nên không thể suy ra rủi ro chỉ từ quy mô khoản vay.",
+   "Credit size, income and repayment-burden ratios by risk segment."
+  ],
+  [
+   "Tỷ lệ vỡ nợ lên tới 36,80% ở nhóm có ít nhất hai khoản quá hạn. Con số tương ứng ở nhóm không có khoản quá hạn tại tổ chức khác là 7,98%.",
+   "Bureau exposure, overdue accounts and prior application outcomes."
+  ],
+  [
+   "Nhóm sử dụng vượt hạn mức thẻ có tỷ lệ vỡ nợ 25,50%. Cần phân biệt mức sử dụng cao với tình trạng trả thiếu khi phân tích hành vi.",
+   "Late payment, underpayment and revolving credit utilization signals."
+  ],
+  [
+   "Nhóm tín hiệu rất cao có tỷ lệ vỡ nợ 15,06%, so với 4,66% ở nhóm thấp. Hai nhóm rủi ro cao nhất chiếm 29,62% số khách hàng.",
+   "Rule-based risk bands translated into review priorities for operations."
+  ]
  ],
  "capital-vn": [
   "CTG có RWA lớn nhất, gần 2.388 nghìn tỷ đồng, nhưng CAR ở mức 9,89%. TCB đạt 14,61% trên quy mô RWA thấp hơn.",
   "Tín dụng trực tiếp chiếm phần lớn RWA của cả bốn ngân hàng. Xem riêng rủi ro đối tác để tránh tính hai lần khi so cơ cấu.",
   "Đến tháng 9/2029, CAR cơ sở đạt 14,37%, CET1 đạt 11,40%. Các tỷ lệ này thuộc danh mục giả định.",
-  "CAR cuối kỳ bất lợi còn 10,86%, thấp hơn kịch bản cơ sở khoảng 3,51 điểm phần trăm.",
+  "CAR cuối kỳ bất lợi còn 10,86%, thấp hơn kịch bản cơ sở khoảng 3,51 điểm phần trăm. Khoảng đệm vốn thu hẹp sẽ làm giảm khả năng mở rộng tín dụng.",
   "CET1 âm 1,66% ở cuối kỳ nghiêm trọng. Phương án chưa bổ sung vốn không đủ hấp thụ tổn thất mô phỏng."
  ],
  "optima-lab": [
   "Thêm lịch sử giúp AUC của logistic tăng từ 0,7085 lên 0,7210. Không chọn mô hình chỉ dựa vào tập đã dùng để so sánh.",
   "Boosting dùng lịch sử có AUC 0,7717 và O/E 1,0264. Số biến cố quan sát cao hơn dự báo khoảng 2,64%.",
-  "Khi trần cam kết tăng từ 0 lên 800 nghìn đồng, giá trị ròng trung bình tăng từ 114,8 lên 189,3 nghìn đồng.",
+  "Khi trần cam kết tăng từ 0 lên 800 nghìn đồng, giá trị ròng trung bình tăng từ 114,8 lên 189,3 nghìn đồng. Giá trị tăng thêm đi kèm nghĩa vụ cấp vốn lớn hơn nếu khách hàng rút hết hạn mức.",
   "Không kịch bản nào có khoảng 95% nằm hoàn toàn trên 0. S2 có chênh giá trị ước tính âm lớn nhất, khoảng 31,7 nghìn đồng.",
   "Ở 600 điểm cơ bản, chênh lệch đổi dấu khi hệ số nhu cầu từ 1 lên 1,5. Không ô nào vượt ngưỡng 10 nghìn đồng."
  ],
@@ -1454,7 +1472,7 @@ const findings = {
    "2020Q1 recorded 16,197 D3 events against 867 expected. Reassess calibration across cycles."
   ],
   [
-   "Khả năng xếp hạng tốt hơn ở tập kiểm định theo thời gian, nhưng O/E giảm từ 0,998 xuống 0,893.",
+   "Khả năng xếp hạng tốt hơn ở tập kiểm định theo thời gian, nhưng O/E giảm từ 0,998 xuống 0,893. Thứ hạng tốt hơn vẫn có thể đi cùng dự báo số ca xấu cao hơn thực tế.",
    "Later AUC reached 0.7415 while the model predicted 1,037 defaults against 926 observed."
   ],
   [
@@ -1470,7 +1488,7 @@ const findings = {
    "2021Q2 loss rises from USD 581m to USD 1,345m in recession. The macro coefficients are assumed."
   ],
   [
-   "Dữ liệu đối soát chỉ bao phủ khoảng 0,25% dư nợ đủ điều kiện của 2020Q1.",
+   "Dữ liệu đối soát chỉ bao phủ khoảng 0,25% dư nợ đủ điều kiện của 2020Q1. Phần đối soát được quá nhỏ để đại diện cho tổn thất của toàn bộ lứa vay.",
    "Only 36 of 12,041 eligible 2020Q1 balances reconcile. Each assumed loss point changes the total by USD 37.59m."
   ],
   [
@@ -1492,7 +1510,7 @@ const findings = {
    "Halving odds leaves AUC unchanged but raises O/E to 1.677. Validate calibration separately."
   ],
   [
-   "Cùng thêm 101 hồ sơ nhưng ở ngưỡng 20% có 7 trường hợp xấu, còn ở ngưỡng 25% có 28. Nên so sánh xác suất trước khi làm tròn.",
+   "Cùng thêm 101 hồ sơ nhưng ở ngưỡng 20% có 7 trường hợp xấu, còn ở ngưỡng 25% có 28. Cùng một lượng hồ sơ cần thẩm định, hai ngưỡng nhận diện số ca xấu rất khác nhau. Nên so sánh xác suất trước khi làm tròn.",
    "Both cutoffs add 101 reviews. Only seven additional events appear at 20% versus 28 at 25%."
   ],
   [
@@ -1530,7 +1548,7 @@ const findings = {
    "SMEs contribute VND 487.30bn of customer credit RWA. Separate exposure size from risk density."
   ],
   [
-   "RWA tăng 37,14 tỷ đồng. Thay đổi trọng số đóng góp 20,12 tỷ, tăng dư nợ đóng góp 7,94 tỷ và phần còn lại do khoản mới trừ khoản rời danh mục.",
+   "RWA tăng ròng 37,14 tỷ đồng. Thay đổi trọng số đóng góp 20,12 tỷ, tăng dư nợ đóng góp 7,94 tỷ. Phần còn lại đến từ khoản mới sau khi trừ khoản rời danh mục.",
    "Risk weights explain VND 20.12bn of the VND 37.14bn net increase. Trace the largest moves to individual loans."
   ],
   [
@@ -1560,11 +1578,11 @@ const findings = {
  ],
  "optima": [
   [
-   "Giữ nguyên hạn mức. Phương án tối ưu làm giảm giá trị bình quân 33.121 đồng ở kịch bản cơ sở và 68.465 đồng khi chịu áp lực. Cả hai khoảng tin cậy 95% đều nằm dưới 0.",
+   "Phương án tối ưu làm giảm giá trị bình quân. Mỗi tài khoản mất 33.121 đồng ở kịch bản cơ sở và 68.465 đồng khi chịu áp lực. Cả hai khoảng tin cậy 95% đều dưới 0.",
    "Both 95% intervals are below zero. Keep limits unchanged in this simulation."
   ],
   [
-   "So với quy tắc đối chứng, phần lãi tăng 5.801 đồng ở kịch bản cơ sở không đủ bù chi phí tăng 3.188 đồng và tổn thất tăng 19.796 đồng.",
+   "So với quy tắc đối chứng, phần lãi tăng 5.801 đồng ở kịch bản cơ sở không đủ bù chi phí tăng 3.188 đồng và tổn thất tăng 19.796 đồng. Khoản lãi tăng thêm chưa đủ bù tổn thất và chi phí phát sinh.",
    "Neither interval clears the required 10,000 VND lower bound against the champion."
   ],
   [
@@ -1580,11 +1598,11 @@ const findings = {
    "The second band has about 49 more defaults than predicted. Review calibration near the cutoff."
   ],
   [
-   "Với 3.709 tài khoản được chọn, giá trị mô phỏng giảm từ 83,30 xuống 1,70 đơn vị khi LGD tăng từ 55% lên 75%.",
+   "Với 3.709 tài khoản được chọn, giá trị mô phỏng giảm từ 83,30 xuống 1,70 đơn vị khi LGD tăng từ 55% lên 75%. Lợi ích mô phỏng gần như mất hết khi tổn thất trên mỗi ca vỡ nợ tăng.",
    "At 75% LGD, four extra defaults in place of good payments would erase the remaining margin."
   ],
   [
-   "Trong phép thử che kết quả có chủ đích trên khoản vay 36 tháng năm 2014, tỷ lệ suy ra là 7,96% trong khi nhóm bị che thực tế đạt 27,38%.",
+   "Trong phép thử che kết quả có chủ đích trên khoản vay 36 tháng năm 2014, tỷ lệ suy ra là 7,96% trong khi nhóm bị che thực tế đạt 27,38%. Kết quả trên nhóm quan sát được có thể đánh giá thấp rủi ro của nhóm bị che.",
    "A separate masking test shows selection bias. Actual outcomes for rejected applications remain unknown."
   ],
   [
@@ -1597,12 +1615,12 @@ const findings = {
   ]
  ],
  "sec": [
-  "Có 649 giá trị ngày đáo hạn cần xác minh. Trong 1.906 dòng, 1.257 dòng còn thiếu ngày đáo hạn. Chưa có bằng chứng gốc cho ngày đáo hạn hoặc lãi suất toàn phần.",
-  "Ngay cả khi xác minh đủ 986 ô, vẫn còn thiếu 4.753 ô. Xác minh 649 ngày đáo hạn và 337 giá trị PIK có thể nâng độ phủ lên 37,66%. Lãi suất toàn phần vẫn cần nguồn bổ sung."
+  "649 giá trị ngày đáo hạn cần được xác minh. Trong 1.906 dòng, 1.257 dòng thiếu ngày đáo hạn. Chưa có tài liệu gốc để đối chiếu ngày đáo hạn và lãi suất toàn phần.",
+  "Xác minh đủ 986 ô vẫn để lại 4.753 ô trống. Đối chiếu 649 ngày đáo hạn và 337 giá trị PIK có thể nâng độ phủ lên 37,66%. Lãi suất toàn phần cần thêm nguồn dữ liệu."
  ],
  "marginflow": [
   "Giao sau một tuần, MF23 tăng đáp ứng 8,92 điểm % nhưng cần thêm 61,45% tồn và hàng đang về. Chưa rõ ROI.",
-  "MF23 giảm thiếu mạnh ở tuần 5 nhưng kém hơn đặt định kỳ ở tuần 7 khi thời gian giao là một tuần.",
+  "MF23 giảm thiếu mạnh ở tuần 5 nhưng kém hơn đặt định kỳ ở tuần 7 khi thời gian giao là một tuần. Ưu thế của phương án đặt hàng thay đổi theo tuần, nên mức bình quân dễ che khuất các tuần thiếu hàng.",
   "MA8 có WAPE thấp hơn mốc tuần cuối ở cả bốn kỳ. Ở kỳ bốn tuần, bộ chọn tăng tổn thất so với MA8.",
   "Có 10 trong 173 dòng giao trễ, 4 dòng trễ trên 14 ngày. Đọc tỷ lệ cùng quy mô từng tuần."
  ],
@@ -1650,7 +1668,7 @@ const findings = {
   "Các khoản vay gộp nợ chiếm 64% vốn xấu. Nhóm Q4 chiếm 45,5% vốn xấu dù chỉ chiếm 21,66% số khoản."
  ],
  "aegis": [
-  "Trên mẫu năm 2025, mô hình logistic đạt AUC 0,6514 nhưng O/E chỉ đạt 77,3%. Nên giữ khâu phê duyệt thủ công và kiểm tra hiệu chỉnh.",
+  "Trên mẫu năm 2025, mô hình logistic đạt AUC 0,6514 nhưng O/E chỉ đạt 77,3%. Số ca xấu thực tế thấp hơn dự báo. Khả năng phân hạng chưa bảo đảm xác suất dự báo chính xác. Nên giữ khâu phê duyệt thủ công và kiểm tra hiệu chỉnh.",
   "Nhóm 10% hồ sơ có PD cao nhất chứa 51 trong 200 ca xấu. Tỷ lệ xấu trong nhóm này là 18,28%, gấp 2,55 lần bình quân.",
   "Ở ngưỡng 12,47%, mô phỏng duyệt 2.509 hồ sơ và để lọt 149 ca xấu. Đây là ngưỡng có giá trị giả định cao nhất trong 33 mức thử.",
   "Stage 3 chiếm 9,88% số khoản nhưng tạo ra 96,07% ECL. Cần rà soát các khoản tồn đọng và lịch thu hồi trước khi ngoại suy.",
@@ -1672,7 +1690,7 @@ const findings = {
   "Trong tình huống minh họa, vấn đề được mở lại ở tháng thứ năm. Cả bảy hành động trong hồ sơ lịch sử vẫn chưa đóng."
  ],
  "experiment": [
-  "Tỷ lệ được tính trên các tài khoản đã giải ngân. Đến ngày 120, ba kỳ thanh toán đầu tiên mới có đủ thời gian quan sát.",
+  "FPD30 của Challenger thấp hơn 0,30 điểm phần trăm. Tỷ lệ duyệt cũng giảm từ 63,62% xuống 49,59%. Chỉ tính rủi ro trên tài khoản đã giải ngân. Đến ngày 120 mới đủ thời gian quan sát ba kỳ đầu.",
   "Hạn mức thay đổi khi gia hạn. Quyết định chỉ sử dụng thông tin đã có đến ngày 180.",
   "Các mức lãi suất là giả định theo năm. Giá trị ròng ước tính cho thấy độ nhạy trên từng hồ sơ.",
   "Cả hai gói mô phỏng đều chưa đạt đủ điều kiện để triển khai. Không cộng dòng tổng vào số liệu của từng phân khúc.",
@@ -1684,6 +1702,7 @@ const findings = {
   "Các cảnh báo tồn đọng cần được chuyển cấp xử lý. Không tự động đưa ra quyết định bất lợi với người vay chỉ dựa trên cảnh báo."
  ]
 }
+const actions = {"ecl": ["Rà soát hạng D và E trước khi điều chỉnh dự phòng.", "Đối chiếu trọng số các kịch bản trước khi chọn mức đệm.", "Kiểm chứng dấu hiệu tăng rủi ro trước khi xếp giai đoạn 2.", "Kiểm tra độ nhạy của kỳ hạn 60 tháng khi kinh tế xấu đi.", "So sánh các lứa tại cùng tuổi khoản vay.", "Xem cả tỷ lệ và số tiền tổn thất khi chọn nhóm DTI ưu tiên.", "Kiểm tra độ tập trung dư nợ ở hạng C.", "Đổi thứ tự các yếu tố để kiểm tra độ bền của kết quả.", "Thử đồng thời cú sốc dư nợ và tỷ lệ tổn thất.", "Đối chiếu ngưỡng mô phỏng với khẩu vị rủi ro trước khi hành động."], "score": ["Tách nhóm có nhiều ca xấu khỏi nhóm có tỷ lệ xấu cao.", "Đối chiếu tổn thất với dư nợ từng hạng.", "Thử ngưỡng duyệt trên một kỳ dữ liệu độc lập.", "So sánh các mô hình trên cùng tập kiểm thử.", "Kiểm tra sai lệch dự báo theo dải điểm.", "So sánh theo năm sau khi cố định thời gian quan sát.", "Thử tăng đồng thời xác suất vỡ nợ và tỷ lệ tổn thất.", "Đối chiếu lãi ròng với tổn thất và chi phí vốn."], "nexus": ["So sánh tỷ lệ quá hạn trên cùng nhóm ngân hàng qua các quý.", "Ưu tiên kiểm tra các ngân hàng có tỷ lệ xấu tăng.", "Đối chiếu mức đóng góp với tỷ trọng dư nợ của từng ngân hàng.", "Kiểm tra các tổ chức thiếu kỳ báo cáo trước khi suy rộng.", "Tách thay đổi cơ cấu khỏi thay đổi chất lượng tín dụng.", "Xác định nhóm đóng góp nhiều nhất vào PSI.", "Kiểm tra độ ổn định của thứ hạng qua nhiều quý.", "So sánh dự báo với số thực tế ở kỳ kế tiếp."], "creditscope": ["Đối chiếu lợi nhuận với tiền thực thu trước khi đề xuất hạn mức.", "Tách tác động của doanh thu và biên lợi nhuận.", "Kiểm tra chất lượng tài sản có thể chuyển thành tiền.", "Lập lịch trả nợ theo tuần và đối chiếu với tiền sẵn có.", "Xác minh tuổi nợ phải thu và tốc độ luân chuyển tồn kho.", "Đối chiếu nợ đến hạn với kế hoạch tái cấp vốn.", "Xác định nguồn bù đắp phần đầu tư vượt dòng tiền kinh doanh.", "So sánh vòng quay tài sản với các doanh nghiệp cùng ngành."], "merchant": ["Xem phân bố DSCR của từng hộ trước khi đặt hạn mức theo ngành.", "Kiểm tra quy mô mẫu từng địa bàn.", "Đối chiếu các cảnh báo với dòng tiền bán hàng.", "Thử kịch bản doanh thu giảm trong tháng thấp điểm.", "So sánh các hộ có doanh thu và ngành nghề tương đồng.", "Xác định mức sụt doanh thu khiến dòng tiền không đủ trả nợ.", "Kiểm định mô hình trên nhóm hộ chưa dùng để xây dựng.", "Đối chiếu số ca xấu thực tế với dự báo theo dải điểm."], "fraud": ["Theo dõi cả giá trị thiệt hại và số giao dịch gian lận.", "Điều chỉnh ngưỡng cảnh báo theo lưu lượng từng kênh.", "So sánh tổn thất ngăn chặn được với chi phí kiểm tra.", "Kiểm tra số giao dịch trước khi xếp hạng ngành.", "Điều tra chênh lệch giữa hai mẫu trước khi triển khai.", "Thử thêm các mức công suất rà soát khác nhau.", "Cân đối tổn thất tránh được với số khách hàng bị chặn nhầm.", "Chỉ so sánh các kỳ đã đủ thời gian xác nhận gian lận."], "atlas": ["Dùng chỉ số vùng khi đánh giá tài sản cụ thể.", "Đối chiếu biến động vùng với tỷ trọng tài sản bảo đảm.", "Kiểm tra độ nhạy với cú sốc giá tại từng khu vực.", "Xác minh từng trường dữ liệu với hồ sơ gốc."], "hmc": ["Kiểm tra chi phí bán hàng và quản lý trước khi dự phóng lợi nhuận.", "Đối chiếu dòng tiền với lịch thu tiền khách hàng.", "Lập lại dự báo vốn lưu động theo kỳ thanh toán.", "Xác định thời điểm cần bổ sung thanh khoản.", "Thử đồng thời kịch bản thu chậm và chi phí vốn tăng."], "review": ["Ước tính mức đệm cần thiết trong kịch bản kết hợp.", "Đặt các lứa vay trên cùng số tháng kể từ giải ngân.", "Đánh giá lại sai lệch trên kỳ độc lập.", "Tách trường hợp tất toán sớm khỏi vỡ nợ.", "So sánh dòng tiền thu hồi sau chi phí và chiết khấu.", "Ghi rõ điều kiện cần kiểm chứng trước khi phê duyệt."], "underwriting": ["Yêu cầu dự báo dòng tiền dưới kịch bản biên lợi nhuận giảm.", "Kiểm tra tính pháp lý và giá trị thanh lý sau chi phí.", "Thử mức thu hồi thấp hơn trước khi chốt hạn mức.", "So sánh hồ sơ được chọn và bị loại khỏi mẫu.", "Kiểm định lại với dữ liệu phát sinh sau thời điểm ra quyết định."], "strategy-lab": ["Theo dõi đồng thời số khoản và dư nợ quá hạn.", "Tính riêng tác động của tất toán trước hạn.", "So sánh các khoản có rủi ro ban đầu tương đồng.", "Kiểm tra ảnh hưởng của trả trước lên thời gian chịu rủi ro.", "So sánh tỷ lệ trong cùng dải FICO và cùng tuổi vay."], "vn-mortgage": ["Đối chiếu giải ngân mới với gốc thu về trong tháng.", "Theo dõi dư nợ mới quá hạn tách khỏi nợ tồn từ kỳ trước.", "Rà soát chi nhánh theo cả tỷ lệ và dư nợ quá hạn.", "Đối chiếu tỷ lệ cho vay trên giá trị tài sản theo từng đối tác.", "Theo dõi nhóm chuyển xấu tại kỳ kế tiếp."], "vn-asset-quality": ["Rà soát riêng nợ nhóm 2 trước khi kết luận về xu hướng.", "Đối chiếu dự phòng với quy mô nợ xấu từng ngân hàng.", "Tách biến động nợ xấu khỏi tăng trưởng dư nợ.", "So sánh nợ nhóm 2 với nợ xấu theo từng mã.", "Kiểm tra khả năng bao phủ nếu nợ nhóm 2 chuyển xấu.", "So sánh cùng ngân hàng tại hai ngày chốt."], "capital-vn": ["Đặt CAR cạnh quy mô tài sản có rủi ro khi so sánh ngân hàng.", "Xác định danh mục chiếm dụng nhiều vốn nhất.", "Đối chiếu tốc độ tăng RWA với lợi nhuận giữ lại.", "Ước tính vốn cần bổ sung nếu CAR giảm dưới mục tiêu.", "Xác định thời điểm cần giảm tăng trưởng hoặc bổ sung vốn."], "optima-lab": ["Kiểm tra lợi ích của lịch sử tín dụng trên mẫu mới.", "Đánh giá sai lệch dự báo ở các dải điểm sát ngưỡng.", "So sánh giá trị tăng thêm với mức cam kết vốn.", "Giữ cố định cơ cấu mẫu khi so sánh hai chính sách.", "Xác định mức chi phí khiến phương án mất lợi thế."], "param": ["Kiểm tra sai lệch theo dải điểm trước khi mở rộng.", "Tách tất toán sớm khỏi các hình thức kết thúc khoản vay khác.", "Đối chiếu tỷ lệ thực tế trên dự báo theo từng lứa.", "Xác định nhóm gây sai lệch lớn nhất trước khi hiệu chỉnh tiếp.", "Phân biệt lượt chuyển nhóm và số tài khoản duy nhất.", "Kiểm tra độ nhạy với giá nhà và tỷ lệ thu hồi.", "Mở rộng đối soát dư nợ trước khi suy rộng tổn thất.", "So sánh các lứa tại cùng thời gian quan sát.", "Đối chiếu khoản thu giữa hai kỳ với sổ thu nợ.", "Kiểm tra kết quả khi thay đổi kỳ hạn còn lại và lãi suất chiết khấu."], "assurance": ["Kiểm định đồng thời khả năng xếp hạng và độ chính xác của xác suất.", "So sánh số hồ sơ cần xem xét với công suất thực tế.", "Đối chiếu sai lệch theo lứa vay và kỳ quan sát.", "Ưu tiên kiểm tra dải điểm gần ngưỡng duyệt.", "Kiểm định độc lập trước khi chuyển thẻ điểm sang mẫu mới.", "Xác nhận quy mô từng nhóm trước khi thay đổi chính sách.", "So sánh mô hình trước và sau hiệu chỉnh trên cùng mẫu.", "Thử nhiều giả định cho nhóm thiếu kết quả trả nợ."], "capital": ["Đánh giá thêm nhu cầu vốn trong ba năm trước khi tăng dư nợ.", "Tách tác động quy mô khỏi mật độ RWA.", "Truy ngược biến động lớn đến từng khoản vay.", "Lập lịch bổ sung vốn trước kỳ dự kiến thiếu hụt.", "Thử mức lợi nhuận giữ lại thấp hơn khi nợ xấu tăng.", "So sánh chi phí tăng vốn với lợi nhuận bị mất khi giảm dư nợ.", "Đặt mức cảnh báo sớm trước điểm vi phạm giới hạn.", "Cập nhật giá tài sản bảo đảm và tính lại tỷ lệ cho vay.", "Đối chiếu phạm vi hợp nhất và ngày chốt trước khi so sánh."], "optima": ["Giữ nguyên hạn mức và kiểm định trên mẫu mới.", "Đánh giá phần lãi tăng thêm sau chi phí và tổn thất.", "Kiểm tra tác động theo từng nhóm khách hàng trước khi mở rộng.", "So sánh mô hình có và không có lịch sử trên cùng kỳ.", "Đối chiếu tỷ lệ xấu với số khách hàng từng nhóm.", "Kiểm tra điểm hòa vốn khi tỷ lệ tổn thất tiếp tục tăng.", "Báo cáo riêng độ nhạy với kết quả bị thiếu.", "Đánh giá giá trị sau tổn thất theo từng mức lãi suất.", "Kiểm tra tác động của phản hồi khách hàng trước khi áp dụng."], "monitor": ["Phân tích riêng nhóm giải ngân tháng 12/2017.", "Kiểm tra cả thứ hạng và độ lệch xác suất theo kỳ.", "Ưu tiên thử nghiệm ở nhóm quá hạn 30–59 ngày.", "Đánh giá riêng danh mục nhận qua đối tác.", "Đo thời gian xử lý của cả hai luồng duyệt.", "Xác minh lại điều kiện chuyển giai đoạn.", "Theo dõi đến khi khoản vượt hạn mức được xử lý.", "Giao người phụ trách và ngày kiểm tra lại từng cảnh báo."], "policy": ["Chưa hạ ngưỡng khi chưa kiểm chứng công suất thẩm định.", "Đối chiếu lượng hồ sơ tăng thêm với số giờ làm việc.", "Kiểm tra mã kết quả sau mỗi lần đổi cấu hình.", "Giữ các giới hạn hiện tại khi so sánh phương án.", "Kiểm tra riêng từng phân khúc trên cùng thời kỳ.", "Thử tăng chi phí vốn và chi phí thẩm định.", "Ước tính nhân lực cần thêm vào ngày cao điểm.", "Lưu bằng chứng kiểm tra cho từng yêu cầu.", "Kiểm định lại trên kỳ sau trước khi xem xét triển khai."], "ml": ["Ưu tiên kiểm tra nhóm có nhiều khoản vỡ nợ.", "Kiểm tra cỡ mẫu và độ đại diện của từng nhóm.", "Xác minh thu nhập trước khi đánh giá khả năng trả nợ.", "Rà soát riêng các trường hợp có lịch sử quá hạn.", "Đối chiếu số tiền đến hạn với số tiền thực trả.", "Kiểm tra khả năng xử lý của nhóm thẩm định."], "sec": ["Đối chiếu 649 giá trị với hợp đồng và phụ lục gốc.", "Tìm thêm nguồn dữ liệu cho các trường chưa được xác nhận."], "marginflow": ["So sánh chi phí giữ hàng với mức cải thiện dịch vụ.", "Kiểm tra các tuần có nhu cầu tăng đột biến.", "Đối chiếu sai số với dự báo hiện hành theo tuần.", "Ưu tiên đơn hàng có nguy cơ trễ cao nhất."], "creditline": ["Lập lịch tiền vào và ra theo ngày trước khi rút vốn.", "Kiểm tra số dư thấp nhất trong ngày.", "Thử kịch bản khách hàng thanh toán muộn hơn dự kiến.", "Đối chiếu số tiền cần rút với hạn mức còn lại."], "vietgreen": ["Kiểm tra lại lợi suất vốn chủ trước khi quyết định đầu tư."], "dmx": ["Thử kịch bản lợi nhuận trên vốn mới giảm nhanh hơn."], "finsight": ["So sánh sai số với phương án giữ nguyên CFO ở kỳ tiếp theo."], "vietnova": ["Kiểm tra khoảng trống hạn mức trước khi triển khai cả hai kênh."], "harbour": ["Xác định nguồn tiền dự phòng cho các ngày còn thiếu hụt."], "delta": ["Kiểm tra giả định doanh thu theo từng nhóm sản phẩm."], "atlas-fhfa": ["So sánh tốc độ tăng theo quý với cùng kỳ.", "Đối chiếu mức tăng vùng với tỷ trọng tài sản tại đó.", "Kiểm tra tác động của các vùng giảm giá.", "Đặt tăng trưởng hiện tại trong chu kỳ dài hơn."], "ccci": ["Chỉ trình lại sau khi xác minh nguồn trả nợ.", "Đối chiếu dòng tiền trả nợ với lịch gốc và lãi.", "Xác nhận thời gian tái cấp vốn trước tuần thiếu hụt.", "Kiểm tra các kịch bản có thiếu hụt kéo dài.", "Tính lại mức giá tối thiểu sau chi phí tín dụng."], "crdpi": ["Kiểm tra sai lệch dự báo theo quý.", "Theo dõi các dải điểm có biến động mạnh.", "So sánh theo cùng tuổi khoản vay.", "Ước tính tổn thất nếu nhóm tập trung nhất chuyển xấu."], "aegis": ["Kiểm tra lại hiệu chuẩn trước khi dùng xác suất dự báo.", "Xem tỷ lệ thực tế ở các dải PD sát ngưỡng.", "Tính thêm số hồ sơ cần chuyển thẩm định.", "Đối chiếu tổn thất với dư nợ từng nhóm.", "Thử cú sốc đồng thời lên xác suất vỡ nợ và mức thu hồi."], "sme-limits": ["Xác minh khoản vượt hạn mức trước lần giải ngân tiếp theo.", "Kiểm tra mức tập trung theo nhóm khách hàng liên quan.", "Giao người xử lý và thời hạn cho từng vi phạm.", "Đối chiếu số dư với sổ giải ngân trước khi phát hành."], "collections": ["Tách tỷ lệ liên hệ đúng người khỏi tỷ lệ hứa trả.", "So sánh chi phí trên mỗi khoản trở lại trạng thái bình thường.", "Kiểm tra độ tương đồng của hai nhóm trước thử nghiệm.", "Phân bổ lại hồ sơ theo số giờ xử lý sẵn có.", "Loại phương án vượt giới hạn chính sách.", "Đối chiếu từng nguyên nhân với lịch sử liên hệ.", "Theo dõi khoản thu ròng sau chi phí."], "experiment": ["So sánh hai phương án trên cùng phân khúc trước khi đổi chính sách.", "Chỉ dùng thông tin đã có tại ngày xét hạn mức.", "Thử độ nhạy với chi phí vốn.", "Kiểm tra riêng từng điều kiện triển khai.", "Chờ đủ thời gian quan sát trước khi so sánh."], "origination": ["Loại thông tin phát sinh sau ngày quyết định khỏi đầu vào.", "Kiểm tra tỷ lệ báo động nhầm của từng quy tắc.", "So sánh lượng cảnh báo với công suất xác minh."]}
 const contextNotes = {
  "ccci": [
   "Đề nghị giả định. Kỳ tái cấp vốn là 9 và 7 tuần. Mỗi kịch bản dùng 20.000 đường mô phỏng với cùng cú sốc.",
@@ -1857,36 +1876,64 @@ dialog .crContext{color:#bdd2e5;border-color:#385470;margin-top:7px;padding-top:
 dialog .finding:not([hidden]){max-height:29dvh}
 @media(max-width:600px){.crContext{font-size:13px}dialog .finding:not([hidden]){max-height:42dvh}}
 
+.finding:not([hidden]),#cp-comment:has(.crBrief){container-type:inline-size;display:block;padding:0;border:0;background:#fff;margin:0;border-radius:0}
+.crBrief,dialog .crBrief{display:block;background:white;padding:0;letter-spacing:normal;overflow-wrap:anywhere;border-top:1px solid #dce5ef;text-align:left}
+.crBody{display:grid;grid-template-columns:var(--tracks);padding:22px 0;max-width:none;gap:0;align-items:stretch}
+.crCell{min-width:0;padding:0 clamp(16px,2cqw,28px);border-left:1px solid #dce5ef}
+.crCell:first-child{border:0}
+.crCell .crTag{display:flex;align-items:center;gap:9px;margin:0 0 8px;font:700 12px/1.5 "Segoe UI",system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#245678}
+.crTag:before{display:block;content:"";width:14px;height:3px;border-radius:3px;background:currentColor}
+.crTextBox .crTag{color:#5953a9}
+.crActionBox .crTag{color:#007567}
+.crCell .crLead,.crCell .crAction,.crCell .crText{margin:0;padding:0;font:400 16px/1.5 "Segoe UI",system-ui,sans-serif;letter-spacing:normal;color:#364e67;text-wrap:pretty}
+.crCell .crLead{font-weight:650;color:#132e4a;font-size:17px;line-height:1.42}
+.crCell .crLead span{color:#007569;font-weight:700}
+.crCell .crAction{color:#174c4a;font-weight:500}
+.crBody .crContext{grid-column:1/-1;border-top:1px solid #dce5ef;padding:11px 0 0;margin:17px 2cqw -5px;font:400 14px/1.5 "Segoe UI",system-ui,sans-serif;color:#53677d}
+dialog .crBody{padding:14px 0}
+dialog .finding:not([hidden]){max-height:36dvh;overflow:auto}
+dialog .crBrief{border-top:0}
+@container(max-width:780px){
+ .crBody,dialog .crBody{grid-template-columns:1fr;padding:16px 18px;gap:13px}
+ .crCell{padding:0;border:0}
+ .crCell .crTag{margin-bottom:4px;font-size:11px}
+ .crCell .crLead,.crCell .crText,.crCell .crAction{font-size:15px}
+ .crBody .crContext{margin:0;font-size:13px}
+}
 @media print{ :host{display:none} }
 `
 function paintFinding(el,raw,label,page,detail=''){
+ const en=label==='Key finding'
  const panel=document.createElement('div')
  panel.className='crBrief'
- const flag=document.createElement('div')
- flag.className='crFlag'
- flag.innerHTML='<svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20h18M4 15l6-6 4 4 6-8m-5 0h5v5"/></svg>'
- const tag=document.createElement('div')
- tag.className='crTag'
- tag.textContent=label
- const text=document.createElement('div')
- text.className='crBody'
+ const body=document.createElement('div')
+ body.className='crBody'
  const t=raw.trim().replace(/([^.!?]) (Tôi đề xuất|Tôi sẽ|I would |I recommend )/g,'$1. $2')
  const end=t.search(/[.!?]\s+(?=[A-ZÀ-Ỹ0-9])/u)
  const lead=end>0?t.slice(0,end+1):t
- const tail=[end>0?t.slice(end+1).trim():'',detail.trim()].filter(Boolean).join(' ')
- const title=document.createElement('div')
- title.className='crLead'
- const pattern=/(?:\b\d[\d.,]*(?= (?:giá trị|ngày đáo hạn|ô|hồ sơ|khoản vay|tuần|ca xấu|dòng)\b)|[+−-]?\d+(?:[.,]\d+)*(?:%|×|x\b| bp[s]?\b| điểm phần trăm| nghìn tỷ đồng| triệu USD| tỷ đồng| triệu đồng| đồng)|\$[\d.,]+[MBK]?)/gu
- let offset=0
- for(const match of lead.matchAll(pattern)){
-  title.append(lead.slice(offset,match.index))
-  const value=document.createElement('span');value.textContent=match[0];title.append(value)
-  offset=match.index+match[0].length
+ let tail=end>0?t.slice(end+1).trim():''
+ const rec=tail.search(/(?:^|(?<=[.!?]\s))(?:Tôi đề xuất|Tôi sẽ|Nên |Cần kiểm định lại|I would |I recommend )/u)
+ if(rec>=0){detail=tail.slice(rec).replace(/^Tôi đề xuất /,'').trim(); detail=detail.charAt(0).toUpperCase()+detail.slice(1);tail=tail.slice(0,rec).trim()}
+ function cell(cls,title,str){
+  const box=document.createElement('div'),tag=document.createElement('div'),value=document.createElement('div')
+  box.className='crCell '+cls+'Box';tag.className='crTag';tag.textContent=title
+  value.className=cls
+  const pattern=/[+−-]?\d+(?:[.,]\d+)*(?:%|×|x\b| bp[s]?\b|(?= (?:giá trị|ngày đáo hạn|ô|hồ sơ|khoản vay|tuần|ca xấu|dòng)(?:\s|[.,]|$)))|\$[\d.,]+[MBK]?/gu
+  let i=0
+  for(const m of str.matchAll(pattern)){
+   value.append(str.slice(i,m.index))
+   const num=document.createElement('span');num.textContent=m[0];value.append(num);i=m.index+m[0].length
+  }
+  value.append(str.slice(i));box.append(tag,value);body.append(box)
  }
- title.append(lead.slice(offset));text.append(tag,title)
- if(tail){const body=document.createElement('div');body.className='crText';body.textContent=tail;text.append(body)}
- panel.append(flag,text);el.replaceChildren(panel)
+ cell('crLead',en?'Key finding':'Phát hiện chính',lead)
+ if(tail)cell('crText',en?'Business context':'Ý nghĩa',tail)
+ if(detail)cell('crAction',en?'Next step':'Đề xuất',detail)
+ const cells=[...body.children]
+ body.style.setProperty('--tracks',cells.map((c,i)=>Math.max(.88,Math.min(1.38,Math.sqrt(c.lastChild.textContent.length/75)*(i===0?1.13:1))).toFixed(2)+'fr').join(' '))
+ panel.append(body);el.replaceChildren(panel)
 }
+
 
 class Gallery extends HTMLElement {
   connectedCallback(){
@@ -1991,7 +2038,7 @@ class Gallery extends HTMLElement {
     this.shadowRoot.querySelectorAll('.finding').forEach(el=>{
       el.hidden=!finding
       if(!finding)return
-      paintFinding(el,Array.isArray(finding)?tr(...finding):finding,tr('Nhận định','Key finding'),this.index+1)
+      paintFinding(el,Array.isArray(finding)?tr(...finding):finding,Array.isArray(finding)?tr('Nhận định','Key finding'):'Nhận định',this.index+1,Array.isArray(finding)?tr(actions[this.key][this.index],''):actions[this.key][this.index])
       if(detail){
         const extra=document.createElement('div')
         extra.className='crContext'
